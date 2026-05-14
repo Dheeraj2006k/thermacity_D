@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ThermaCity | Scientific Thermal Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Inter', sans-serif;
+        background-color: #040811;
+        overflow-x: hidden;
+        color: #e2e8f0;
+      }
+      h1, h2, h3, .font-montserrat {
+        font-family: 'Montserrat', sans-serif;
+      }
+      
+      .bg-entry-gradient {
+        background: linear-gradient(135deg, #020617 0%, #08306B 50%, #1e1b4b 100%);
+        background-size: 200% 200%;
+        animation: gradient-flow 10s ease infinite;
+      }
+
+      @keyframes gradient-flow {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+
+      @keyframes fade-out-special {
+        0% { opacity: 0; transform: scale(0.99); }
+        20% { opacity: 1; transform: scale(1); }
+        80% { opacity: 1; transform: scale(1); }
+        100% { opacity: 0; transform: scale(1.01); }
+      }
+
+      .animate-splash-title {
+        animation: fade-out-special 3.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+      }
+
+      .sidebar-matte {
+        background: #0A0F1A;
+        border-right: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .heat-wave {
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.02) 0%, transparent 70%);
+        pointer-events: none;
+      }
+
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #040811;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #334155;
+        border-radius: 10px;
+      }
+      
+      .map-grid {
+        background-image: radial-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+        background-size: 50px 50px;
+      }
+
+      /* Visualize Workspace Styles */
+      .canvas-container canvas {
+        cursor: crosshair;
+      }
+      .selection-rect {
+        position: absolute;
+        border: 2px solid #3b82f6;
+        background: rgba(59, 130, 246, 0.1);
+        pointer-events: none;
+        z-index: 100;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "react": "https://esm.sh/react@^19.2.4",
+        "d3": "https://esm.sh/d3@^7.9.0",
+        "three": "https://esm.sh/three@0.150.0",
+        "@react-three/fiber": "https://esm.sh/@react-three/fiber@8.13.0?deps=three@0.150.0",
+        "@react-three/drei": "https://esm.sh/@react-three/drei@9.70.0?deps=three@0.150.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
