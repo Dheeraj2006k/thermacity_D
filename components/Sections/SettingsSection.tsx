@@ -4,7 +4,7 @@ import { Settings, Shield, Bell, Cpu, Database, Eye } from 'lucide-react';
 
 const SettingsSection: React.FC = () => {
   const sections = [
-    { name: 'Telemetry Config', icon: <Cpu className="w-5 h-5" />, desc: 'Configure Landsat-9 sensor polling frequency.' },
+    { name: 'Weather Config', icon: <Cpu className="w-5 h-5" />, desc: 'Configure live weather refresh and modeled indicator settings.' },
     { name: 'Boundary Sets', icon: <Database className="w-5 h-5" />, desc: 'Switch between UN-GIS and Natural Earth datasets.' },
     { name: 'Privacy & Security', icon: <Shield className="w-5 h-5" />, desc: 'Manage role permissions and identity encryption.' },
     { name: 'Alert Thresholds', icon: <Bell className="w-5 h-5" />, desc: 'Set thermal anomaly triggers for region alerts.' },

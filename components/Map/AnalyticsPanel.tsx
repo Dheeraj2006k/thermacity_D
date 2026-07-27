@@ -17,7 +17,7 @@ const AnalyticsPanel: React.FC<AnalyticsPanelProps> = ({ onClose }) => {
             </div>
             <div>
               <h3 className="text-xl font-black text-white uppercase tracking-tighter">Global Thermal Analytics</h3>
-              <p className="text-[10px] font-black text-white/30 uppercase tracking-widest">Aggregate Telemetry Stream</p>
+              <p className="text-[10px] font-black text-white/30 uppercase tracking-widest">Modeled Thermal Indicators</p>
             </div>
           </div>
           <button onClick={onClose} className="p-3 hover:bg-white/5 rounded-full text-white/40 hover:text-white transition-all">
@@ -47,7 +47,7 @@ const AnalyticsPanel: React.FC<AnalyticsPanelProps> = ({ onClose }) => {
 
           <div className="p-8 bg-blue-600/5 border border-blue-500/10 rounded-[2rem]">
              <p className="text-sm text-slate-400 leading-relaxed italic">
-               "Cross-referenced analysis of MODIS LST and GHSL Built-Up layers reveals a strong correlation (r=0.82) between urban morphology and nighttime thermal retention. Current trends suggest an additional 0.4°C increase by 2030 without radical cool-roof implementation."
+               "Prototype analysis combines static administrative data with modeled LST, NDVI, and built-up indicators to estimate urban heat sensitivity. Live weather is shown separately where Open-Meteo data is available."
              </p>
           </div>
         </div>

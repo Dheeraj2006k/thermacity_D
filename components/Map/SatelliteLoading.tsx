@@ -15,10 +15,10 @@ const SatelliteLoading: React.FC = () => {
       </div>
       
       <div className="text-center space-y-2">
-        <h3 className="text-sm font-black text-white uppercase tracking-[0.4em]">Synchronizing Satellite Uplink</h3>
+        <h3 className="text-sm font-black text-white uppercase tracking-[0.4em]">Loading Administrative Layer</h3>
         <div className="flex items-center justify-center gap-3 text-[10px] text-orange-400 font-bold uppercase tracking-widest">
           <Zap className="w-3 h-3 animate-pulse" />
-          <span>Retrieving Landsat-9 LST Raster Data</span>
+          <span>Fetching boundary geometry and modeled heat index</span>
         </div>
       </div>
 

@@ -29,6 +29,36 @@ const VERIFIED_DB: Record<string, VerifiedRegistryEntry> = {
   'Telangana': { pop: 35.19, area: 112077, elev: 420, ndvi: 0.38, urban: 38.9, lstBase: 32.8 },
 };
 
+const COUNTRY_ALIASES: Record<string, { id: string; name: string }> = {
+  ind: { id: 'IND', name: 'India' },
+  india: { id: 'IND', name: 'India' },
+  usa: { id: 'USA', name: 'United States' },
+  'united states': { id: 'USA', name: 'United States' },
+  'united states of america': { id: 'USA', name: 'United States' },
+  chn: { id: 'CHN', name: 'China' },
+  china: { id: 'CHN', name: 'China' },
+  bra: { id: 'BRA', name: 'Brazil' },
+  brazil: { id: 'BRA', name: 'Brazil' },
+  egy: { id: 'EGY', name: 'Egypt' },
+  egypt: { id: 'EGY', name: 'Egypt' },
+  jpn: { id: 'JPN', name: 'Japan' },
+  japan: { id: 'JPN', name: 'Japan' },
+};
+
+export const normalizeCountryId = (idOrName: string): string => {
+  return COUNTRY_ALIASES[idOrName.trim().toLowerCase()]?.id || idOrName;
+};
+
+export const getCountryDisplayName = (idOrName: string): string => {
+  return COUNTRY_ALIASES[idOrName.trim().toLowerCase()]?.name || idOrName;
+};
+
+const seededNoise = (key: string, min: number, max: number): number => {
+  const hash = key.split('').reduce((acc, char) => ((acc << 5) - acc) + char.charCodeAt(0), 0);
+  const normalized = Math.abs(Math.sin(hash) * 10000) % 1;
+  return min + normalized * (max - min);
+};
+
 /**
  * DETERMINISTIC ENVIRONMENTAL DERIVATION MODEL (V2.5)
  * Optimized for Andhra Pradesh (Coastal/Rayalaseema/Ghats Logic)
@@ -41,10 +71,10 @@ const deriveAndhraPradeshEnvironmentalMetrics = (density: number, name: string, 
   let urban = density > 500 ? 55 + ((density - 500) / 400) * 20 : (density >= 250 ? 35 + ((density - 250) / 250) * 20 : 15 + (density / 250) * 20);
   urban = Math.min(80, urban);
 
-  let ndvi = isHill ? 0.5 + (Math.random() * 0.2) : (isRayalaseema ? 0.2 + (Math.random() * 0.2) : 0.45 + (Math.random() * 0.2));
-  let lst = isHill ? 24 + (Math.random() * 6) : (isRayalaseema ? 35 + (Math.random() * 7) : 30 + (Math.random() * 6));
+  let ndvi = isHill ? 0.5 + seededNoise(`${name}-ndvi`, 0, 0.2) : (isRayalaseema ? 0.2 + seededNoise(`${name}-ndvi`, 0, 0.2) : 0.45 + seededNoise(`${name}-ndvi`, 0, 0.2));
+  let lst = isHill ? 24 + seededNoise(`${name}-lst`, 0, 6) : (isRayalaseema ? 35 + seededNoise(`${name}-lst`, 0, 7) : 30 + seededNoise(`${name}-lst`, 0, 6));
 
-  let uhiBase = isUrbanCoastal ? 7 + (Math.random() * 2) : (isRayalaseema ? 5 + (Math.random() * 2) : (isHill ? 2 + (Math.random() * 2) : 4 + (Math.random() * 2)));
+  let uhiBase = isUrbanCoastal ? 7 + seededNoise(`${name}-uhi`, 0, 2) : (isRayalaseema ? 5 + seededNoise(`${name}-uhi`, 0, 2) : (isHill ? 2 + seededNoise(`${name}-uhi`, 0, 2) : 4 + seededNoise(`${name}-uhi`, 0, 2)));
   const risk = Math.round(uhiBase * 10);
 
   return { urban, ndvi, lst, risk: Math.min(100, risk) };
@@ -54,8 +84,8 @@ const deriveKeralaEnvironmentalMetrics = (density: number, name: string, elevRan
   const avgElev = elevRange.includes('–') ? (parseInt(elevRange.split('–')[0].replace('~', '')) + parseInt(elevRange.split('–')[1])) / 2 : 50;
   let urban = density > 1200 ? 60 + ((density - 1200) / 400) * 15 : (density >= 800 ? 45 + ((density - 800) / 400) * 15 : 25 + (density / 800) * 20);
   urban = Math.min(80, urban);
-  let ndvi = avgElev > 500 ? 0.6 + (Math.random() * 0.2) : (density > 1000 ? 0.4 + (Math.random() * 0.2) : 0.5 + (Math.random() * 0.2));
-  let lst = avgElev > 600 ? 20 + (Math.random() * 8) : (density > 1200 ? 30 + (Math.random() * 6) : 28 + (Math.random() * 6));
+  let ndvi = avgElev > 500 ? 0.6 + seededNoise(`${name}-ndvi`, 0, 0.2) : (density > 1000 ? 0.4 + seededNoise(`${name}-ndvi`, 0, 0.2) : 0.5 + seededNoise(`${name}-ndvi`, 0, 0.2));
+  let lst = avgElev > 600 ? 20 + seededNoise(`${name}-lst`, 0, 8) : (density > 1200 ? 30 + seededNoise(`${name}-lst`, 0, 6) : 28 + seededNoise(`${name}-lst`, 0, 6));
   const risk = Math.round(((lst - 20) / 16 * 35) + (urban / 100 * 45) + ((1 - ndvi) * 20));
   return { urban, ndvi, lst, risk: Math.min(100, risk) };
 };
@@ -63,7 +93,7 @@ const deriveKeralaEnvironmentalMetrics = (density: number, name: string, elevRan
 const deriveMeghalayaEnvironmentalMetrics = (density: number, name: string, elev: number): { urban: number, ndvi: number, lst: number, risk: number } => {
   let urban = density > 250 ? 30 + ((density - 250) / 100) * 15 : (density >= 100 ? 15 + ((density - 100) / 150) * 15 : 5 + (density / 100) * 10);
   urban = Math.min(65, urban);
-  let ndvi = density > 250 ? 0.3 + (Math.random() * 0.15) : (density >= 100 ? 0.45 + (Math.random() * 0.2) : 0.6 + (Math.random() * 0.2));
+  let ndvi = density > 250 ? 0.3 + seededNoise(`${name}-ndvi`, 0, 0.15) : (density >= 100 ? 0.45 + seededNoise(`${name}-ndvi`, 0, 0.2) : 0.6 + seededNoise(`${name}-ndvi`, 0, 0.2));
   const altitudeCooling = (1500 - elev) / 100 * 0.5; 
   let baseTemp = elev > 1000 ? 20 : 26;
   let lst = baseTemp + (urban / 100) * 6 + altitudeCooling;
@@ -76,8 +106,8 @@ const deriveRajasthanEnvironmentalMetrics = (density: number, name: string): { u
   const isDesert = density < 100 || ["Jaisalmer", "Bikaner", "Barmer", "Churu"].includes(name);
   let urban = density > 500 ? 55 + ((density - 500) / 200) * 20 : (density >= 200 ? 30 + ((density - 200) / 300) * 25 : 10 + (density / 200) * 20);
   urban = Math.min(85, urban);
-  let ndvi = isDesert ? 0.1 + (Math.random() * 0.15) : (isForested ? 0.4 + (Math.random() * 0.2) : 0.25 + (Math.random() * 0.2));
-  let lst = isDesert ? 38 + (Math.random() * 7) : (isForested ? 30 + (Math.random() * 6) : (density > 300 ? 36 + (Math.random() * 6) : 34 + (Math.random() * 4)));
+  let ndvi = isDesert ? 0.1 + seededNoise(`${name}-ndvi`, 0, 0.15) : (isForested ? 0.4 + seededNoise(`${name}-ndvi`, 0, 0.2) : 0.25 + seededNoise(`${name}-ndvi`, 0, 0.2));
+  let lst = isDesert ? 38 + seededNoise(`${name}-lst`, 0, 7) : (isForested ? 30 + seededNoise(`${name}-lst`, 0, 6) : (density > 300 ? 36 + seededNoise(`${name}-lst`, 0, 6) : 34 + seededNoise(`${name}-lst`, 0, 4)));
   const risk = Math.round(((lst - 30) / 15 * 40) + (urban / 100 * 40) + ((1 - ndvi) * 20));
   return { urban, ndvi, lst, risk: Math.min(100, risk) };
 };
@@ -106,15 +136,17 @@ export const fetchAdministrativeMetrics = (id: string, level: string, name: stri
 };
 
 export const getCountryData = (id: string, name: string): CountryData => {
-  const metrics = fetchAdministrativeMetrics(id, "L0", name);
+  const canonicalId = normalizeCountryId(id);
+  const displayName = name && name !== id ? name : getCountryDisplayName(id);
+  const metrics = fetchAdministrativeMetrics(canonicalId, "L0", canonicalId);
   const uhiDelta = parseFloat(((metrics.builtUpPercentage / 10) + (1 - metrics.avgNdvi) * 4.8).toFixed(1));
-  return { id, name: name || id, temp: metrics.historicalAvgTemp + uhiDelta, uhiDelta, metrics, weather: { condition: 'Admin Verified', humidity: id === 'IND' || id === 'BRA' ? 65 : 15, windSpeed: 14, feelsLike: Math.round(metrics.historicalAvgTemp + uhiDelta + 2) } };
+  return { id: canonicalId, name: displayName || canonicalId, temp: metrics.historicalAvgTemp + uhiDelta, uhiDelta, metrics, weather: { condition: 'Modeled Estimate', humidity: canonicalId === 'IND' || canonicalId === 'BRA' ? 65 : 15, windSpeed: 14, feelsLike: Math.round(metrics.historicalAvgTemp + uhiDelta + 2) } };
 };
 
 export const getStateData = (name: string, countryId: string): StateData => {
   const metrics = fetchAdministrativeMetrics(name, "L1", name);
   const uhiDelta = parseFloat(((metrics.builtUpPercentage / 8.2) + (1 - metrics.avgNdvi) * 5.4).toFixed(1));
-  return { id: name, name, countryId, temp: metrics.historicalAvgTemp + uhiDelta, uhiDelta, metrics, weather: { condition: 'Regional Sync', humidity: 38, windSpeed: 11, feelsLike: Math.round(metrics.historicalAvgTemp + uhiDelta + 3) } };
+  return { id: name, name, countryId, temp: metrics.historicalAvgTemp + uhiDelta, uhiDelta, metrics, weather: { condition: 'Modeled Regional Estimate', humidity: 38, windSpeed: 11, feelsLike: Math.round(metrics.historicalAvgTemp + uhiDelta + 3) } };
 };
 
 const ANDHRA_PRADESH_DISTRICTS_BASE = [
@@ -256,20 +288,27 @@ export const getDistrictDataForState = (stateId: string): DistrictData[] => {
 };
 
 export const getStatesForCountry = (countryId: string) => {
+  const canonicalId = normalizeCountryId(countryId);
   const admin1Map: Record<string, string[]> = {
-    'IND': ['Andhra Pradesh', 'Kerala', 'Meghalaya', 'Rajasthan', 'Delhi', 'Telangana', 'Maharashtra', 'Uttar Pradesh', 'Tamil Nadu', 'West Bengal', 'Karnataka', 'Gujarat', 'Madhya Pradesh'],
+    'IND': ['Andhra Pradesh', 'Arunachal Pradesh', 'Assam', 'Bihar', 'Chhattisgarh', 'Delhi', 'Goa', 'Gujarat', 'Haryana', 'Himachal Pradesh', 'Jharkhand', 'Karnataka', 'Kerala', 'Madhya Pradesh', 'Maharashtra', 'Manipur', 'Meghalaya', 'Mizoram', 'Nagaland', 'Odisha', 'Punjab', 'Rajasthan', 'Sikkim', 'Tamil Nadu', 'Telangana', 'Tripura', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal', 'Andaman and Nicobar Islands', 'Chandigarh', 'Dadra and Nagar Haveli and Daman and Diu', 'Jammu and Kashmir', 'Ladakh', 'Lakshadweep', 'Puducherry'],
     'USA': ['California', 'Texas', 'New York', 'Florida'],
+    'JPN': ['Hokkaido', 'Aomori', 'Iwate', 'Miyagi', 'Akita', 'Yamagata', 'Fukushima', 'Ibaraki', 'Tochigi', 'Gunma', 'Saitama', 'Chiba', 'Tokyo', 'Kanagawa', 'Niigata', 'Toyama', 'Ishikawa', 'Fukui', 'Yamanashi', 'Nagano', 'Gifu', 'Shizuoka', 'Aichi', 'Mie', 'Shiga', 'Kyoto', 'Osaka', 'Hyogo', 'Nara', 'Wakayama', 'Tottori', 'Shimane', 'Okayama', 'Hiroshima', 'Yamaguchi', 'Tokushima', 'Kagawa', 'Ehime', 'Kochi', 'Fukuoka', 'Saga', 'Nagasaki', 'Kumamoto', 'Oita', 'Miyazaki', 'Kagoshima', 'Okinawa'],
+    'Japan': ['Hokkaido', 'Aomori', 'Iwate', 'Miyagi', 'Akita', 'Yamagata', 'Fukushima', 'Ibaraki', 'Tochigi', 'Gunma', 'Saitama', 'Chiba', 'Tokyo', 'Kanagawa', 'Niigata', 'Toyama', 'Ishikawa', 'Fukui', 'Yamanashi', 'Nagano', 'Gifu', 'Shizuoka', 'Aichi', 'Mie', 'Shiga', 'Kyoto', 'Osaka', 'Hyogo', 'Nara', 'Wakayama', 'Tottori', 'Shimane', 'Okayama', 'Hiroshima', 'Yamaguchi', 'Tokushima', 'Kagawa', 'Ehime', 'Kochi', 'Fukuoka', 'Saga', 'Nagasaki', 'Kumamoto', 'Oita', 'Miyazaki', 'Kagoshima', 'Okinawa'],
   };
-  return (admin1Map[countryId] || ['Region Alpha']).map(name => ({ id: name, name }));
+  return (admin1Map[canonicalId] || []).map(name => ({ id: name, name }));
 };
 
 export const mockCountries = ['IND', 'USA', 'CHN', 'BRA', 'EGY'].map(id => getCountryData(id, ''));
 
-export const globalSearchIndex: SearchResult[] = [...mockCountries.map(c => ({ id: c.id, name: c.name, type: 'Country' as const, route: 'home' })), { id: 'risk', name: 'Climate Risk Inventory', type: 'Page', route: 'risk' }];
+export const globalSearchIndex: SearchResult[] = [
+  ...mockCountries.map(c => ({ id: c.id, name: c.name, type: 'Country' as const, route: 'home' })),
+  { id: 'risk', name: 'Climate Risk Inventory', type: 'Page', route: 'risk' },
+  { id: 'methodology', name: 'Sources & Methodology', type: 'Page', route: 'methodology' }
+];
 
 /**
  * DYNAMIC DISASTER RISK SCORING ENGINE (V1.0)
- * Weighted parameter model based on environmental telemetry.
+ * Weighted parameter model based on modeled environmental indicators.
  */
 export const getDisasterRanking = (type: string): DisasterRank[] => {
   return mockCountries.map(c => {
@@ -315,7 +354,7 @@ export const getDisasterRanking = (type: string): DisasterRank[] => {
       riskScore: Math.min(100, finalScore),
       vulnerability: vulnerability as any,
       factors,
-      dataSources: ['Landsat-9', 'MODIS-Terra', 'GHSL-2025']
+      dataSources: ['Static administrative dataset', 'Modeled LST/NDVI indicators', 'GHSL-style built-up estimate']
     };
   }).sort((a, b) => b.riskScore - a.riskScore);
 };

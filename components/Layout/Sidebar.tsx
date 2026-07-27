@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Home, BookOpen, AlertCircle, Settings, User, Globe, Layout, Construction, Eye, LogOut, UserPlus } from 'lucide-react';
+import { Home, BookOpen, AlertCircle, Settings, Globe, Layout, Construction, Eye, LogOut, UserPlus, Database } from 'lucide-react';
 
 interface SidebarProps {
   activeView: string;
@@ -15,6 +15,7 @@ const Sidebar: React.FC<SidebarProps> = ({ activeView, onNavigate, isLoggedIn })
     { id: 'home', label: 'Home', icon: <Home className="w-5 h-5" /> },
     { id: 'contents', label: 'Contents', icon: <BookOpen className="w-5 h-5" /> },
     { id: 'risk', label: 'Risk Areas', icon: <AlertCircle className="w-5 h-5" /> },
+    { id: 'methodology', label: 'Methodology', icon: <Database className="w-5 h-5" /> },
   ];
 
   const authItems = [

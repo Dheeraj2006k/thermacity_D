@@ -6,13 +6,23 @@ import { SearchResult } from '../../types';
 
 interface HeaderProps {
   onCountrySelect: (id: string | null) => void;
+  countries?: SearchResult[];
 }
 
-const Header: React.FC<HeaderProps> = ({ onCountrySelect }) => {
+const Header: React.FC<HeaderProps> = ({ onCountrySelect, countries = [] }) => {
   const [search, setSearch] = useState('');
   const [showResults, setShowResults] = useState(false);
 
-  const filtered = GlobalSearchIndex.search(search);
+  const localFiltered = GlobalSearchIndex.search(search);
+  const mapFiltered = search.trim().length > 1
+    ? countries.filter(country =>
+        country.name.toLowerCase().includes(search.toLowerCase()) ||
+        country.id.toLowerCase().includes(search.toLowerCase())
+      )
+    : [];
+  const filtered = [...localFiltered, ...mapFiltered]
+    .filter((result, index, list) => list.findIndex(item => item.id === result.id && item.type === result.type) === index)
+    .slice(0, 20);
 
   const handleResultClick = (res: SearchResult) => {
     if (res.type === 'Continent') {

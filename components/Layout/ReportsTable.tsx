@@ -14,7 +14,10 @@ import {
   Zap, 
   CheckCircle2,
   AlertCircle,
-  LucideIcon
+  LucideIcon,
+  Database,
+  FlaskConical,
+  SlidersHorizontal
 } from 'lucide-react';
 import { MitigationFactors } from '../../types';
 
@@ -43,6 +46,12 @@ const ReportsTable: React.FC<ReportsTableProps> = ({ countryId, stateId, mitigat
           <h3 className="text-xl font-black text-white uppercase tracking-tighter">
             {stateId ? 'State' : 'National'} Specification Report
           </h3>
+        </div>
+
+        <div className="flex flex-wrap gap-3 mb-8">
+          <SourceBadge Icon={Database} label="Population / Area" value="Static dataset" />
+          <SourceBadge Icon={FlaskConical} label="LST / NDVI / UHI" value="Modeled estimate" />
+          <SourceBadge Icon={SlidersHorizontal} label="Mitigation impact" value="Scenario model" />
         </div>
         
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
@@ -190,6 +199,16 @@ const SpecCard = ({ Icon, label, value }: { Icon: LucideIcon, label: string, val
       <span className="text-[9px] font-black uppercase tracking-widest">{label}</span>
     </div>
     <p className="text-xl font-black text-white tracking-tight">{value}</p>
+  </div>
+);
+
+const SourceBadge = ({ Icon, label, value }: { Icon: LucideIcon, label: string, value: string }) => (
+  <div className="px-4 py-3 bg-white/5 border border-white/10 rounded-2xl flex items-center gap-3">
+    <Icon className="w-4 h-4 text-blue-400" />
+    <div>
+      <p className="text-[8px] font-black uppercase tracking-widest text-white/30">{label}</p>
+      <p className="text-[10px] font-black uppercase tracking-widest text-white">{value}</p>
+    </div>
   </div>
 );
 

@@ -165,7 +165,7 @@ const RiskAreasSection: React.FC<RiskAreasSectionProps> = ({ onNavigate }) => {
               <ShieldCheck className="w-4 h-4 text-emerald-500" /> UN-GIS Registry
             </span>
             <span className="text-[9px] font-bold text-white flex items-center gap-3">
-              <Database className="w-4 h-4 text-blue-500" /> NASA L3 Verification
+              <Database className="w-4 h-4 text-blue-500" /> Modeled LST/NDVI Inputs
             </span>
             <span className="text-[9px] font-bold text-white flex items-center gap-3">
               <Info className="w-4 h-4 text-white/40" /> Weighted Model LST-GHSL

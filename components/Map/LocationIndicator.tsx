@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { MapPin, ChevronRight } from 'lucide-react';
-import { mockCountries, getStatesForCountry, getDistrictDataForState } from '../../services/data';
+import { mockCountries, getStatesForCountry, getDistrictDataForState, getCountryDisplayName, normalizeCountryId } from '../../services/data';
 
 interface LocationIndicatorProps {
   selectedCountryId: string | null;
@@ -10,8 +10,9 @@ interface LocationIndicatorProps {
 }
 
 const LocationIndicator: React.FC<LocationIndicatorProps> = ({ selectedCountryId, selectedStateId, selectedDistrictId }) => {
-  const country = mockCountries.find(c => c.id === selectedCountryId);
-  const states = selectedCountryId ? getStatesForCountry(selectedCountryId) : [];
+  const canonicalCountryId = selectedCountryId ? normalizeCountryId(selectedCountryId) : null;
+  const country = mockCountries.find(c => c.id === canonicalCountryId);
+  const states = canonicalCountryId ? getStatesForCountry(canonicalCountryId) : [];
   const state = states.find(s => s.id === selectedStateId || s.name === selectedStateId);
   
   const districts = selectedStateId ? getDistrictDataForState(selectedStateId) : [];
@@ -27,7 +28,7 @@ const LocationIndicator: React.FC<LocationIndicatorProps> = ({ selectedCountryId
         <span className="text-[10px] uppercase font-black text-orange-400 tracking-[0.4em] leading-none mb-1.5 opacity-60">Precision Geotrack</span>
         <div className="flex items-center gap-3">
           <span className="text-sm md:text-base font-black text-white font-montserrat tracking-tight leading-none uppercase">
-            {country?.name || selectedCountryId}
+            {country?.name || getCountryDisplayName(selectedCountryId)}
           </span>
           {selectedStateId && (
             <>

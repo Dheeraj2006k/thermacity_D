@@ -10,6 +10,7 @@ import ContentsSection from './Sections/ContentsSection';
 import RiskAreasSection from './Sections/RiskAreasSection';
 import LoginSection from './Sections/LoginSection';
 import SettingsSection from './Sections/SettingsSection';
+import MethodologySection from './Sections/MethodologySection';
 import UserDashboard from './Sections/UserDashboard';
 import ProblemSection from './Sections/ProblemSection';
 import ImpactSection from './Sections/ImpactSection';
@@ -21,10 +22,10 @@ import ReportsTable from './Layout/ReportsTable';
 import MapTooltip from './Map/MapTooltip';
 import VisualiseWorkspace from './Visualise/VisualiseWorkspace';
 import { Bot, BarChart2, Zap } from 'lucide-react';
-import { UserSession, MitigationFactors, UserProfile } from '../types';
+import { UserSession, MitigationFactors, UserProfile, SearchResult } from '../types';
 import { AuthService } from '../services/auth';
 
-type ViewState = 'home' | 'contents' | 'risk' | 'settings' | 'login' | 'dashboard' | 'build' | 'visualise';
+type ViewState = 'home' | 'contents' | 'risk' | 'settings' | 'login' | 'dashboard' | 'build' | 'visualise' | 'methodology';
 
 const Dashboard: React.FC = () => {
   const [view, setView] = useState<ViewState>('home');
@@ -38,6 +39,7 @@ const Dashboard: React.FC = () => {
   const [showAnalytics, setShowAnalytics] = useState(false);
   const [reportGenerated, setReportGenerated] = useState(false);
   const [hoveredData, setHoveredData] = useState<{ data: any, pos: [number, number] } | null>(null);
+  const [mapCountries, setMapCountries] = useState<SearchResult[]>([]);
 
   // Persistence: Check session on mount
   useEffect(() => {
@@ -140,7 +142,7 @@ const Dashboard: React.FC = () => {
       />
 
       <main className={`flex-1 ml-20 relative transition-all duration-700 h-screen overflow-y-auto scroll-smooth`}>
-        {view === 'home' && !selectedCountry && <Header onCountrySelect={handleCountrySelect} />}
+        {view === 'home' && !selectedCountry && <Header onCountrySelect={handleCountrySelect} countries={mapCountries} />}
 
         <div className={`relative w-full transition-all duration-700 bg-[#040811] ${isSearchFocused ? 'h-[75vh]' : 'h-screen'}`}>
           {view === 'home' && (
@@ -158,6 +160,7 @@ const Dashboard: React.FC = () => {
                 mitigation={mitigation}
                 is3DMode={false}
                 mode="global"
+                onCountryRegistryLoad={setMapCountries}
               />
               
               <div className="absolute top-8 left-8 z-20 pointer-events-none">
@@ -214,6 +217,7 @@ const Dashboard: React.FC = () => {
                {view === 'login' && <LoginSection onLoginSuccess={handleLoginSuccess} />}
                {view === 'dashboard' && <UserDashboard session={session} onNavigate={handleNavigate} onCountrySelect={handleCountrySelect} />}
                {view === 'settings' && <SettingsSection />}
+               {view === 'methodology' && <MethodologySection />}
                {view === 'visualise' && (
                  session.isLoggedIn ? (
                    <VisualiseWorkspace session={session} />

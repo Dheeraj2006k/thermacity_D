@@ -4,8 +4,11 @@ import * as d3 from 'd3';
 import { 
   Activity
 } from 'lucide-react';
-import { getCountryData, getStateData, getDistrictDataForState } from '../../services/data';
+import { getCountryData, getStateData, getDistrictDataForState, getStatesForCountry, normalizeCountryId } from '../../services/data';
+import { fetchLiveWeatherCached, resolveLocationCoordinate, LiveWeatherResult } from '../../services/liveWeather';
 import { MitigationFactors } from '../../types';
+import { SearchResult } from '../../types';
+import { COUNTRIES } from '../../services/geography';
 
 interface WorldMapProps {
   onCountrySelect: (id: string | null) => void;
@@ -18,6 +21,7 @@ interface WorldMapProps {
   mitigation: MitigationFactors;
   is3DMode?: boolean;
   mode?: 'physical' | 'political' | 'global';
+  onCountryRegistryLoad?: (countries: SearchResult[]) => void;
 }
 
 const WorldMap: React.FC<WorldMapProps> = ({ 
@@ -28,7 +32,8 @@ const WorldMap: React.FC<WorldMapProps> = ({
   selectedCountryId, 
   selectedStateId, 
   selectedDistrictId,
-  mitigation
+  mitigation,
+  onCountryRegistryLoad
 }) => {
   const svgRef = useRef<SVGSVGElement>(null);
   const gRef = useRef<SVGGElement | null>(null);
@@ -37,6 +42,8 @@ const WorldMap: React.FC<WorldMapProps> = ({
   const [worldData, setWorldData] = useState<any>(null);
   const [provincesData, setProvincesData] = useState<any>(null);
   const [districtsData, setDistrictsData] = useState<any>(null);
+  const [liveClimateById, setLiveClimateById] = useState<Record<string, LiveWeatherResult>>({});
+  const [isGeoLoading, setIsGeoLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
   /**
@@ -65,8 +72,79 @@ const WorldMap: React.FC<WorldMapProps> = ({
     return Math.max(0.1, uhi - reduction);
   };
 
+  const getLiveClimate = (id?: string, name?: string): LiveWeatherResult | undefined => {
+    return (id && liveClimateById[id]) || (name && liveClimateById[name]) || undefined;
+  };
+
+  const normalizeKey = (value?: string | number | null) => String(value || '').trim().toLowerCase();
+
+  const getKnownCountryName = (idOrName?: string | null) => {
+    const key = normalizeKey(idOrName);
+    return COUNTRIES.find(country => normalizeKey(country.id) === key || normalizeKey(country.name) === key)?.name;
+  };
+
+  const getKnownCountryIso = (idOrName?: string | null) => {
+    const key = normalizeKey(idOrName);
+    return COUNTRIES.find(country => normalizeKey(country.id) === key || normalizeKey(country.name) === key)?.id;
+  };
+
+  const getCountryFeatureName = (feature: any) => feature.properties?.name || feature.properties?.NAME || feature.properties?.admin;
+
+  const getCountryFeatureIso = (feature: any) => {
+    const props = feature.properties || {};
+    return props.ISO_A3 || props.iso_a3 || props.ADM0_A3 || props.adm0_a3 || props.SOV_A3 || props.sov_a3;
+  };
+
+  const getCountryFeatureId = (feature: any) => {
+    return getCountryFeatureIso(feature) || getCountryFeatureName(feature) || feature.id;
+  };
+
+  const isSelectedCountryFeature = (feature: any, selected: string) => {
+    const selectedKey = normalizeKey(selected);
+    const selectedName = getKnownCountryName(selected);
+    const selectedIso = getKnownCountryIso(selected);
+    const featureKeys = [
+      feature.id,
+      getCountryFeatureIso(feature),
+      getCountryFeatureName(feature),
+      getKnownCountryIso(getCountryFeatureName(feature)),
+      getKnownCountryName(getCountryFeatureIso(feature)),
+    ].map(normalizeKey);
+
+    return featureKeys.includes(selectedKey) ||
+      Boolean(selectedName && featureKeys.includes(normalizeKey(selectedName))) ||
+      Boolean(selectedIso && featureKeys.includes(normalizeKey(selectedIso)));
+  };
+
+  const getProvinceCountryName = (feature: any) => feature.properties?.admin || feature.properties?.adm0_name;
+  const getProvinceCountryIso = (feature: any) => feature.properties?.adm0_a3 || feature.properties?.iso_a3 || feature.properties?.iso_a2;
+
+  const getVisibleProvinceNames = (countryId: string): string[] => {
+    if (!provincesData || !worldData) return [];
+    const countryGeo = worldData.features.find((feature: any) => isSelectedCountryFeature(feature, countryId));
+    if (!countryGeo) return [];
+
+    const targetName = getCountryFeatureName(countryGeo);
+    const targetKnownName = getKnownCountryName(countryId);
+    const targetIso = getCountryFeatureIso(countryGeo) || getKnownCountryIso(countryId);
+
+    return provincesData.features
+      .filter((feature: any) => {
+        const provinceCountryName = getProvinceCountryName(feature);
+        const provinceCountryIso = getProvinceCountryIso(feature);
+        return provinceCountryName === targetName ||
+          provinceCountryName === targetKnownName ||
+          provinceCountryIso === targetIso ||
+          provinceCountryIso === targetIso?.substring(0, 2);
+      })
+      .map((feature: any) => feature.properties?.name || feature.properties?.name_en)
+      .filter(Boolean);
+  };
+
   useEffect(() => {
     const loadGeoData = async () => {
+      setIsGeoLoading(true);
+      setError(null);
       try {
         const [world, provinces, districts] = await Promise.all([
           fetch("https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson").then(res => res.json()),
@@ -76,12 +154,63 @@ const WorldMap: React.FC<WorldMapProps> = ({
         setWorldData(world);
         setProvincesData(provinces);
         setDistrictsData(districts);
+        const countries = (world.features || [])
+          .map((feature: any) => {
+            const name = getCountryFeatureName(feature);
+            const id = getCountryFeatureIso(feature) || name || feature.id;
+            if (!id || !name) return null;
+            return { id, name, type: 'Country' as const, route: 'home' };
+          })
+          .filter(Boolean)
+          .sort((a: SearchResult, b: SearchResult) => a.name.localeCompare(b.name));
+        onCountryRegistryLoad?.(countries as SearchResult[]);
       } catch (err: any) {
-        setError("Establishing Satellite Uplink for Administrative Registry...");
+        setError("Loading administrative boundary registry...");
+      } finally {
+        setIsGeoLoading(false);
       }
     };
     loadGeoData();
-  }, []);
+  }, [onCountryRegistryLoad]);
+
+  useEffect(() => {
+    let isActive = true;
+    const canonicalCountryId = selectedCountryId ? normalizeCountryId(selectedCountryId) : null;
+    const visibleProvinceNames = canonicalCountryId ? getVisibleProvinceNames(canonicalCountryId) : [];
+    const ids = selectedStateId
+      ? getDistrictDataForState(selectedStateId).map(district => district.name)
+      : canonicalCountryId
+        ? [canonicalCountryId, ...(visibleProvinceNames.length ? visibleProvinceNames : getStatesForCountry(canonicalCountryId).map(state => state.name))]
+        : ['IND', 'USA', 'CHN', 'BRA', 'EGY'];
+    const uniqueIds = Array.from(new Set(ids));
+
+    if (uniqueIds.length === 0) {
+      setLiveClimateById({});
+      return;
+    }
+
+    Promise.allSettled(
+      uniqueIds.map(async id => {
+        const location = await resolveLocationCoordinate(id, { state: selectedStateId, countryId: canonicalCountryId });
+        if (!location) return null;
+        const weather = await fetchLiveWeatherCached(location);
+        return { id, weather };
+      })
+    ).then(results => {
+      if (!isActive) return;
+      const next: Record<string, LiveWeatherResult> = {};
+      results.forEach(result => {
+        if (result.status === 'fulfilled' && result.value) {
+          next[result.value.id] = result.value.weather;
+        }
+      });
+      setLiveClimateById(next);
+    });
+
+    return () => {
+      isActive = false;
+    };
+  }, [selectedCountryId, selectedStateId, provincesData, worldData]);
 
   useEffect(() => {
     if (!svgRef.current || !worldData) return;
@@ -108,22 +237,27 @@ const WorldMap: React.FC<WorldMapProps> = ({
       .attr("class", "country cursor-pointer transition-all duration-500 hover:brightness-110")
       .attr("d", path as any)
       .attr("fill", (d: any) => {
-        const id = d.id || d.properties?.name || d.properties?.ISO_A3;
-        const data = getCountryData(id, d.properties?.name);
+        const id = getCountryFeatureId(d);
+        const name = getCountryFeatureName(d);
+        const liveClimate = getLiveClimate(id, name);
+        if (liveClimate) return colorScale(liveClimate.heatRisk.score);
+        const data = getCountryData(id, name);
         return colorScale(applyMitigation(data.uhiDelta));
       })
       .attr("stroke", "rgba(255,255,255,0.08)")
       .attr("stroke-width", 0.5)
       .on("click", (event, d: any) => {
-        const id = d.id || d.properties?.name || d.properties?.ISO_A3;
+        const id = getCountryFeatureId(d);
         onCountrySelect(id);
         event.stopPropagation();
       })
       .on("mousemove", (event, d: any) => {
         if (selectedCountryId) return;
-        const id = d.id || d.properties?.name || d.properties?.ISO_A3;
-        const data = getCountryData(id, d.properties?.name);
-        onHover?.({ ...data, level: 'National Node' }, [event.clientX, event.clientY]);
+        const id = getCountryFeatureId(d);
+        const name = getCountryFeatureName(d);
+        const data = getCountryData(id, name);
+        const liveClimate = getLiveClimate(id, name);
+        onHover?.({ ...data, liveClimate, level: liveClimate ? 'National Live Weather Node' : 'National Modeled Node' }, [event.clientX, event.clientY]);
         d3.select(event.currentTarget).attr("stroke", "white").attr("stroke-width", 1).raise();
       })
       .on("mouseleave", (event) => {
@@ -132,7 +266,7 @@ const WorldMap: React.FC<WorldMapProps> = ({
         d3.select(event.currentTarget).attr("stroke", "rgba(255,255,255,0.08)").attr("stroke-width", 0.5);
       });
 
-  }, [worldData, mitigation]);
+  }, [worldData, mitigation, liveClimateById]);
 
   useEffect(() => {
     if (!svgRef.current || !gRef.current || !worldData || !zoomRef.current || !provincesData || !districtsData) return;
@@ -144,9 +278,13 @@ const WorldMap: React.FC<WorldMapProps> = ({
     const path = d3.geoPath().projection(projection);
 
     g.selectAll(".state-outline, .district-node, .district-border, .province").remove();
+    g.selectAll(".country")
+      .style("pointer-events", selectedCountryId ? "none" : "auto")
+      .attr("aria-hidden", selectedCountryId ? "true" : null);
+    if (selectedCountryId) onHover?.(null, null);
 
     if (selectedCountryId) {
-      const countryGeo = worldData.features.find((f: any) => f.id === selectedCountryId || f.properties?.name === selectedCountryId || f.properties?.ISO_A3 === selectedCountryId);
+      const countryGeo = worldData.features.find((f: any) => isSelectedCountryFeature(f, selectedCountryId));
       
       if (countryGeo) {
         g.selectAll(".country").transition().duration(500).attr("opacity", 0.04);
@@ -182,13 +320,16 @@ const WorldMap: React.FC<WorldMapProps> = ({
               .attr("d", path as any)
               .attr("fill", (d: any, i) => {
                 const name = d.properties?.name || d.properties?.NAME_2 || d.properties?.name_en;
+                const liveClimate = getLiveClimate(name);
+                if (liveClimate) return colorScale(liveClimate.heatRisk.score);
                 const data = districtMetrics.find(dm => dm.name === name) || districtMetrics[i % districtMetrics.length];
                 return colorScale(applyMitigation(data.uhiDelta));
               })
               .on("mousemove", (event, d: any) => {
                 const name = d.properties?.name || d.properties?.NAME_2 || d.properties?.name_en;
                 const data = districtMetrics.find(dm => dm.name === name) || districtMetrics[0];
-                onHover?.({ ...data, level: 'District Administration' }, [event.clientX, event.clientY]);
+                const liveClimate = getLiveClimate(name);
+                onHover?.({ ...data, liveClimate, level: liveClimate ? 'District Live Weather Node' : 'District Modeled Node' }, [event.clientX, event.clientY]);
                 d3.select(event.currentTarget).attr("stroke", "white").attr("stroke-width", 2.0/scale).raise();
               })
               .on("mouseleave", (event) => {
@@ -234,11 +375,11 @@ const WorldMap: React.FC<WorldMapProps> = ({
           );
 
           const filteredProvinces = provincesData.features.filter((f: any) => {
-            const pName = f.properties?.admin || f.properties?.adm0_name;
-            const pISO = f.properties?.adm0_a3 || f.properties?.iso_a2;
-            const tName = countryGeo.properties?.name;
-            const tISO = countryGeo.id || countryGeo.properties?.ISO_A3;
-            return pName === tName || pISO === tISO || pISO === tISO?.substring(0, 2);
+            const pName = getProvinceCountryName(f);
+            const pISO = getProvinceCountryIso(f);
+            const tName = getCountryFeatureName(countryGeo);
+            const tISO = getCountryFeatureIso(countryGeo) || getKnownCountryIso(selectedCountryId);
+            return pName === tName || pName === getKnownCountryName(selectedCountryId) || pISO === tISO || pISO === tISO?.substring(0, 2);
           }) || [];
 
           g.selectAll(".province")
@@ -248,6 +389,8 @@ const WorldMap: React.FC<WorldMapProps> = ({
             .attr("d", path as any)
             .attr("fill", (d: any) => {
               const name = d.properties?.name || d.properties?.name_en;
+              const liveClimate = getLiveClimate(name);
+              if (liveClimate) return colorScale(liveClimate.heatRisk.score);
               const data = getStateData(name, selectedCountryId);
               return colorScale(applyMitigation(data.uhiDelta));
             })
@@ -261,7 +404,8 @@ const WorldMap: React.FC<WorldMapProps> = ({
             .on("mousemove", (event, d: any) => {
               const name = d.properties?.name || d.properties?.name_en;
               const data = getStateData(name, selectedCountryId);
-              onHover?.({ ...data, level: 'State Administration' }, [event.clientX, event.clientY]);
+              const liveClimate = getLiveClimate(name);
+              onHover?.({ ...data, liveClimate, level: liveClimate ? 'State Live Weather Node' : 'State Modeled Node' }, [event.clientX, event.clientY]);
               d3.select(event.currentTarget).attr("stroke", "white").attr("stroke-width", 1.8/scale).raise();
             })
             .on("mouseleave", (event) => {
@@ -271,10 +415,15 @@ const WorldMap: React.FC<WorldMapProps> = ({
         }
       }
     } else {
-      g.selectAll(".country").transition().duration(800).attr("opacity", 1);
+      g.selectAll(".country")
+        .style("pointer-events", "auto")
+        .attr("aria-hidden", null)
+        .transition()
+        .duration(800)
+        .attr("opacity", 1);
       svg.transition().duration(1200).call(zoomRef.current.transform, d3.zoomIdentity);
     }
-  }, [selectedCountryId, selectedStateId, worldData, provincesData, districtsData, mitigation]);
+  }, [selectedCountryId, selectedStateId, worldData, provincesData, districtsData, mitigation, liveClimateById]);
 
   return (
     <div className={`w-full h-full relative bg-[#040811] overflow-hidden map-grid`}>
@@ -283,6 +432,15 @@ const WorldMap: React.FC<WorldMapProps> = ({
           <Activity className="w-16 h-16 text-blue-500 mx-auto mb-6 animate-pulse" />
           <p className="text-white font-black uppercase tracking-[0.4em] text-xs max-w-sm leading-relaxed">
             {error}
+          </p>
+        </div>
+      )}
+      {isGeoLoading && !error && (
+        <div className="absolute inset-0 z-50 flex flex-col items-center justify-center bg-black/70 backdrop-blur-md p-10 text-center">
+          <Activity className="w-14 h-14 text-blue-500 mx-auto mb-6 animate-pulse" />
+          <h3 className="text-sm font-black text-white uppercase tracking-[0.4em] mb-3">Loading World Map</h3>
+          <p className="text-[10px] font-black uppercase tracking-[0.3em] text-blue-400">
+            Fetching country, state, and district boundaries
           </p>
         </div>
       )}
