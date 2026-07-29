@@ -1,6 +1,6 @@
 import React, { useRef, useMemo, useState, useEffect } from 'react';
-import { Canvas, useFrame, useThree, ThreeElements } from '@react-three/fiber';
-import { OrbitControls, PerspectiveCamera, Grid, Stars, Edges, Text } from '@react-three/drei';
+import { Canvas, useThree, ThreeElements } from '@react-three/fiber';
+import { OrbitControls, Grid, Stars, Edges } from '@react-three/drei';
 import * as THREE from 'three';
 
 // Fix for JSX intrinsic element errors in TypeScript for React Three Fiber core elements.
@@ -125,8 +125,7 @@ const SelectionBox = ({ onSelect, active }: { onSelect: (ids: string[]) => void,
 
 const DigitalTwinScene: React.FC<DigitalTwinSceneProps> = ({ isRotateMode, onSelect, selectedIds, mitigationState }) => {
   return (
-    <Canvas shadows className="w-full h-full">
-      <PerspectiveCamera makeDefault position={[30, 30, 30]} fov={45} />
+    <Canvas shadows camera={{ position: [30, 30, 30], fov: 45 }} className="w-full h-full">
       <ambientLight intensity={0.5} />
       <pointLight position={[10, 20, 10]} intensity={1} castShadow />
       <Stars radius={100} depth={50} count={5000} factor={4} saturation={0} fade speed={1} />

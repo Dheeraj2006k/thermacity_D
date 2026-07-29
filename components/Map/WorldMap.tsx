@@ -5,7 +5,7 @@ import {
   Activity
 } from 'lucide-react';
 import { getCountryData, getStateData, getDistrictDataForState, getStatesForCountry, normalizeCountryId } from '../../services/data';
-import { fetchLiveWeatherCached, resolveLocationCoordinate, LiveWeatherResult } from '../../services/liveWeather';
+import { fetchLiveWeatherCached, resolveLocationCoordinate, LiveWeatherResult, fetchLiveWeatherByName } from '../../services/liveWeather';
 import { MitigationFactors } from '../../types';
 import { SearchResult } from '../../types';
 import { COUNTRIES } from '../../services/geography';
@@ -22,6 +22,7 @@ interface WorldMapProps {
   is3DMode?: boolean;
   mode?: 'physical' | 'political' | 'global';
   onCountryRegistryLoad?: (countries: SearchResult[]) => void;
+  liveSnapshot?: any;
 }
 
 const WorldMap: React.FC<WorldMapProps> = ({ 
@@ -33,11 +34,13 @@ const WorldMap: React.FC<WorldMapProps> = ({
   selectedStateId, 
   selectedDistrictId,
   mitigation,
-  onCountryRegistryLoad
+  onCountryRegistryLoad,
+  liveSnapshot
 }) => {
   const svgRef = useRef<SVGSVGElement>(null);
   const gRef = useRef<SVGGElement | null>(null);
   const zoomRef = useRef<any>(null);
+  const liveWeatherCacheRef = useRef<Map<string, { data: LiveWeatherResult; timestamp: number }>>(new Map());
   
   const [worldData, setWorldData] = useState<any>(null);
   const [provincesData, setProvincesData] = useState<any>(null);
@@ -46,24 +49,53 @@ const WorldMap: React.FC<WorldMapProps> = ({
   const [isGeoLoading, setIsGeoLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
+  // Fetch LIVE weather data for a specific country based on its center coordinates
+  const fetchLiveWeatherForCountry = async (countryId: string, countryName: string) => {
+    const cacheKey = countryId || countryName;
+    const cached = liveWeatherCacheRef.current.get(cacheKey);
+    const now = Date.now();
+    if (cached && (now - cached.timestamp) < 5 * 60 * 1000) {
+      return cached.data;
+    }
+
+    try {
+      const liveData = await fetchLiveWeatherCached(countryName, { countryId: cacheKey });
+      if (liveData) {
+        liveWeatherCacheRef.current.set(cacheKey, { data: liveData, timestamp: now });
+        return liveData;
+      }
+    } catch (err) {
+      // Silently fail and use fallback
+    }
+    return undefined;
+  };
+
   /**
-   * REFINED THERMAL COLOR PALETTE
-   * Linear Blue to Red Gradient
-   * Represents UHI intensity from 0.0 (Safe/Cool) to 10.0+ (Critical/Hot)
+   * CALIBRATED THERMAL COLOR PALETTE
+   * Maps to real-world temperature ranges:
+   * 0-2: Extreme cold (below -10°C, Arctic)
+   * 2-4: Very cold (0-10°C, Canada, UK)
+   * 4-6: Cool to moderate (10-20°C, temperate zones)
+   * 6-7: Warm (20-25°C, mild UHI)
+   * 7-8: Hot (25-30°C, USA/Brazil level)
+   * 8-9: Very hot (30-35°C, India state level)
+   * 9-10: Extreme heat (35°C+, severe UHI)
    */
   const thermalColors = [
-    "#1e3a8a", // 0: Deep Blue (Sub-zero/Coolest baseline)
-    "#3b82f6", // 2: Primary Blue
-    "#60a5fa", // 4: Sky Blue
-    "#93c5fd", // 6: Light Blue (Transition)
-    "#fde047", // 7: Alert Yellow (Thermal pivot)
-    "#f97316", // 8: Warning Orange
-    "#ef4444", // 9: Critical Red
-    "#7f1d1d"  // 10: Deep Red (Maximum Intensity)
+    "#0c1e4d", // 0: Arctic Deep Blue
+    "#1e3a8a", // 1: Very Deep Blue
+    "#3b82f6", // 2.5: Canada/Cold regions - Primary Blue
+    "#60a5fa", // 4: Cool temperate - Sky Blue
+    "#a8d8ff", // 5: Mild - Light Cyan
+    "#fef08a", // 6: Warm pivot - Pale Yellow
+    "#fbbf24", // 7: Warm - Amber
+    "#f97316", // 8: Hot - Deep Orange
+    "#dc2626", // 9: Very Hot - Crimson Red
+    "#7f1d1d"  // 10: Extreme - Maroon
   ];
   
   const colorScale = d3.scaleLinear<string>()
-    .domain([0, 2, 4, 6, 7, 8, 9, 10])
+    .domain([0, 1, 2.5, 4, 5, 6, 7, 8, 9, 10])
     .range(thermalColors)
     .clamp(true);
 
@@ -73,7 +105,15 @@ const WorldMap: React.FC<WorldMapProps> = ({
   };
 
   const getLiveClimate = (id?: string, name?: string): LiveWeatherResult | undefined => {
-    return (id && liveClimateById[id]) || (name && liveClimateById[name]) || undefined;
+    const candidates = [id, name, selectedStateId, selectedCountryId].filter(Boolean) as string[];
+    for (const candidate of candidates) {
+      const exact = liveClimateById[candidate];
+      if (exact) return exact;
+      const normalized = normalizeKey(candidate);
+      const fromMap = Object.entries(liveClimateById).find(([key]) => normalizeKey(key) === normalized)?.[1];
+      if (fromMap) return fromMap;
+    }
+    return undefined;
   };
 
   const normalizeKey = (value?: string | number | null) => String(value || '').trim().toLowerCase();
@@ -174,43 +214,38 @@ const WorldMap: React.FC<WorldMapProps> = ({
   }, [onCountryRegistryLoad]);
 
   useEffect(() => {
-    let isActive = true;
-    const canonicalCountryId = selectedCountryId ? normalizeCountryId(selectedCountryId) : null;
-    const visibleProvinceNames = canonicalCountryId ? getVisibleProvinceNames(canonicalCountryId) : [];
-    const ids = selectedStateId
-      ? getDistrictDataForState(selectedStateId).map(district => district.name)
-      : canonicalCountryId
-        ? [canonicalCountryId, ...(visibleProvinceNames.length ? visibleProvinceNames : getStatesForCountry(canonicalCountryId).map(state => state.name))]
-        : ['IND', 'USA', 'CHN', 'BRA', 'EGY'];
-    const uniqueIds = Array.from(new Set(ids));
-
-    if (uniqueIds.length === 0) {
+    if (!liveSnapshot?.weather && !liveSnapshot?.modeledData) {
       setLiveClimateById({});
       return;
     }
 
-    Promise.allSettled(
-      uniqueIds.map(async id => {
-        const location = await resolveLocationCoordinate(id, { state: selectedStateId, countryId: canonicalCountryId });
-        if (!location) return null;
-        const weather = await fetchLiveWeatherCached(location);
-        return { id, weather };
-      })
-    ).then(results => {
-      if (!isActive) return;
-      const next: Record<string, LiveWeatherResult> = {};
-      results.forEach(result => {
-        if (result.status === 'fulfilled' && result.value) {
-          next[result.value.id] = result.value.weather;
-        }
-      });
-      setLiveClimateById(next);
-    });
-
-    return () => {
-      isActive = false;
-    };
-  }, [selectedCountryId, selectedStateId, provincesData, worldData]);
+    const next: Record<string, LiveWeatherResult> = {};
+    if (liveSnapshot.weather) {
+      const activeKey = selectedStateId || selectedCountryId || 'global';
+      next[activeKey] = liveSnapshot.weather;
+    }
+    if (liveSnapshot.modeledData) {
+      const modeledKey = selectedStateId || selectedCountryId || 'global';
+      next[modeledKey] = {
+        temperature: liveSnapshot.modeledData.temp,
+        source: 'modeled fallback',
+        observedAt: liveSnapshot.lastUpdated,
+        weather: {
+          condition: liveSnapshot.modeledData.weather.condition,
+          humidity: liveSnapshot.modeledData.weather.humidity,
+          windSpeed: liveSnapshot.modeledData.weather.windSpeed,
+          feelsLike: liveSnapshot.modeledData.weather.feelsLike,
+        },
+        heatRisk: {
+          score: Math.min(10, Math.round(liveSnapshot.riskScore / 10)),
+          label: liveSnapshot.riskScore > 70 ? 'Severe' : liveSnapshot.riskScore > 50 ? 'High' : liveSnapshot.riskScore > 30 ? 'Moderate' : 'Low',
+          apparentTemperature: liveSnapshot.modeledData.temp,
+          source: 'modeled fallback',
+        },
+      } as LiveWeatherResult;
+    }
+    setLiveClimateById(next);
+  }, [liveSnapshot, selectedCountryId, selectedStateId]);
 
   useEffect(() => {
     if (!svgRef.current || !worldData) return;
@@ -225,7 +260,7 @@ const WorldMap: React.FC<WorldMapProps> = ({
     const projection = d3.geoMercator().scale(width / 6.5).translate([width / 2, height / 1.5]);
     const path = d3.geoPath().projection(projection);
 
-    const zoom = d3.zoom().scaleExtent([1, 800000]).on("zoom", (event) => {
+    const zoom = d3.zoom().scaleExtent([0.75, 20000000]).on("zoom", (event) => {
       g.attr("transform", event.transform);
     });
     zoomRef.current = zoom;
@@ -239,8 +274,17 @@ const WorldMap: React.FC<WorldMapProps> = ({
       .attr("fill", (d: any) => {
         const id = getCountryFeatureId(d);
         const name = getCountryFeatureName(d);
+        // Priority 1: Use live climate data if available
         const liveClimate = getLiveClimate(id, name);
-        if (liveClimate) return colorScale(liveClimate.heatRisk.score);
+        if (liveClimate && liveClimate.heatRisk?.score !== undefined) {
+          return colorScale(liveClimate.heatRisk.score);
+        }
+        // Priority 2: Check cache for previously fetched live data
+        const cachedLive = liveWeatherCacheRef.current.get(id || name);
+        if (cachedLive && cachedLive.data.heatRisk?.score !== undefined) {
+          return colorScale(cachedLive.data.heatRisk.score);
+        }
+        // Fallback: Use modeled data with UHI adjustment
         const data = getCountryData(id, name);
         return colorScale(applyMitigation(data.uhiDelta));
       })
@@ -251,12 +295,24 @@ const WorldMap: React.FC<WorldMapProps> = ({
         onCountrySelect(id);
         event.stopPropagation();
       })
-      .on("mousemove", (event, d: any) => {
+      .on("mousemove", async (event, d: any) => {
         if (selectedCountryId) return;
         const id = getCountryFeatureId(d);
         const name = getCountryFeatureName(d);
+        
+        // Fetch live data on hover if not cached
+        const cachedLive = liveWeatherCacheRef.current.get(id || name);
+        let liveClimate = getLiveClimate(id, name);
+        if (!liveClimate && !cachedLive) {
+          liveClimate = await fetchLiveWeatherForCountry(id, name);
+          if (liveClimate) {
+            setLiveClimateById(prev => ({ ...prev, [id || name]: liveClimate }));
+          }
+        } else if (cachedLive) {
+          liveClimate = cachedLive.data;
+        }
+        
         const data = getCountryData(id, name);
-        const liveClimate = getLiveClimate(id, name);
         onHover?.({ ...data, liveClimate, level: liveClimate ? 'National Live Weather Node' : 'National Modeled Node' }, [event.clientX, event.clientY]);
         d3.select(event.currentTarget).attr("stroke", "white").attr("stroke-width", 1).raise();
       })
@@ -267,6 +323,75 @@ const WorldMap: React.FC<WorldMapProps> = ({
       });
 
   }, [worldData, mitigation, liveClimateById]);
+
+  // Fetch live weather for all provinces when country is selected
+  useEffect(() => {
+    if (!selectedCountryId || !provincesData || !worldData) return;
+    
+    const countryGeo = worldData.features.find((f: any) => isSelectedCountryFeature(f, selectedCountryId));
+    if (!countryGeo) return;
+    
+    const filteredProvinces = provincesData.features.filter((f: any) => {
+      const pName = getProvinceCountryName(f);
+      const pISO = getProvinceCountryIso(f);
+      const tName = getCountryFeatureName(countryGeo);
+      const tISO = getCountryFeatureIso(countryGeo) || getKnownCountryIso(selectedCountryId);
+      return pName === tName || pName === getKnownCountryName(selectedCountryId) || pISO === tISO || pISO === tISO?.substring(0, 2);
+    }) || [];
+    
+    // Fetch live weather for each province
+    const provinceNames = filteredProvinces
+      .map((f: any) => f.properties?.name || f.properties?.name_en)
+      .filter(Boolean);
+    
+    provinceNames.forEach((name: string) => {
+      if (liveClimateById[name]) return;
+      
+      fetchLiveWeatherByName(name)
+        .then(liveWeather => {
+          if (liveWeather) {
+            liveWeatherCacheRef.current.set(name, { data: liveWeather, timestamp: Date.now() });
+            setLiveClimateById(prev => ({ ...prev, [name]: liveWeather }));
+          }
+        })
+        .catch(() => {
+          // Silently fail - will use fallback
+        });
+    });
+  }, [selectedCountryId, provincesData, worldData]);
+
+  // Fetch live weather for all districts when state is selected
+  useEffect(() => {
+    if (!selectedStateId || !selectedCountryId || !districtsData || !worldData) return;
+    
+    const stateGeo = provincesData?.features.find((f: any) => f.properties?.name === selectedStateId || f.properties?.name_en === selectedStateId);
+    if (!stateGeo) return;
+    
+    const filteredDistricts = districtsData.features.filter((f: any) => {
+      const pName = f.properties?.admin1_name || f.properties?.NAME_1 || f.properties?.province_name;
+      return pName === selectedStateId || pName === stateGeo.properties?.name_en;
+    }) || [];
+    
+    // Fetch live weather for each district
+    const districtNames = filteredDistricts
+      .map((f: any) => f.properties?.name || f.properties?.NAME_2 || f.properties?.name_en)
+      .filter(Boolean);
+    
+    districtNames.forEach((name: string) => {
+      if (liveClimateById[name]) return;
+      
+      fetchLiveWeatherByName(name)
+        .then(liveWeather => {
+          if (liveWeather) {
+            liveWeatherCacheRef.current.set(name, { data: liveWeather, timestamp: Date.now() });
+            setLiveClimateById(prev => ({ ...prev, [name]: liveWeather }));
+          }
+        })
+        .catch(() => {
+          // Silently fail - will use fallback
+        });
+    });
+  }, [selectedStateId, selectedCountryId, districtsData, provincesData]);
 
   useEffect(() => {
     if (!svgRef.current || !gRef.current || !worldData || !zoomRef.current || !provincesData || !districtsData) return;
@@ -298,13 +423,16 @@ const WorldMap: React.FC<WorldMapProps> = ({
             const dy = bounds[1][1] - bounds[0][1];
             const x = (bounds[0][0] + bounds[1][0]) / 2;
             const y = (bounds[0][1] + bounds[1][1]) / 2;
-            const scale = Math.max(1, Math.min(600000, 0.85 / Math.max(dx / width, dy / height)));
+            const scale = Math.max(1.2, Math.min(20000000, 0.95 / Math.max(dx / width, dy / height)));
             const translate = [width / 2 - scale * x, height / 2 - scale * y];
 
-            svg.transition().duration(1500).ease(d3.easeCubicInOut).call(
-              zoomRef.current.transform, 
-              d3.zoomIdentity.translate(translate[0], translate[1]).scale(scale)
-            );
+            svg.transition()
+              .duration(1800)
+              .ease(d3.easeCubicInOut)
+              .call(
+                zoomRef.current.transform,
+                d3.zoomIdentity.translate(translate[0], translate[1]).scale(scale)
+              );
 
             const filteredDistricts = districtsData.features.filter((f: any) => {
               const pName = f.properties?.admin1_name || f.properties?.NAME_1 || f.properties?.province_name;
@@ -321,7 +449,9 @@ const WorldMap: React.FC<WorldMapProps> = ({
               .attr("fill", (d: any, i) => {
                 const name = d.properties?.name || d.properties?.NAME_2 || d.properties?.name_en;
                 const liveClimate = getLiveClimate(name);
-                if (liveClimate) return colorScale(liveClimate.heatRisk.score);
+                if (liveClimate && liveClimate.heatRisk?.score !== undefined) return colorScale(liveClimate.heatRisk.score);
+                const cachedLive = liveWeatherCacheRef.current.get(name);
+                if (cachedLive && cachedLive.data.heatRisk?.score !== undefined) return colorScale(cachedLive.data.heatRisk.score);
                 const data = districtMetrics.find(dm => dm.name === name) || districtMetrics[i % districtMetrics.length];
                 return colorScale(applyMitigation(data.uhiDelta));
               })
@@ -366,13 +496,18 @@ const WorldMap: React.FC<WorldMapProps> = ({
           const dy = bounds[1][1] - bounds[0][1];
           const x = (bounds[0][0] + bounds[1][0]) / 2;
           const y = (bounds[0][1] + bounds[1][1]) / 2;
-          const scale = Math.max(1, Math.min(20000, 0.9 / Math.max(dx / width, dy / height)));
+          const safeDx = Number.isFinite(dx) && dx > 0 ? dx : width;
+          const safeDy = Number.isFinite(dy) && dy > 0 ? dy : height;
+          const scale = Math.max(1.2, Math.min(20000000, 0.95 / Math.max(safeDx / width, safeDy / height)));
           const translate = [width / 2 - scale * x, height / 2 - scale * y];
 
-          svg.transition().duration(1200).ease(d3.easeCubicInOut).call(
-            zoomRef.current.transform, 
-            d3.zoomIdentity.translate(translate[0], translate[1]).scale(scale)
-          );
+          svg.transition()
+            .duration(1400)
+            .ease(d3.easeCubicInOut)
+            .call(
+              zoomRef.current.transform,
+              d3.zoomIdentity.translate(translate[0], translate[1]).scale(scale)
+            );
 
           const filteredProvinces = provincesData.features.filter((f: any) => {
             const pName = getProvinceCountryName(f);
@@ -389,8 +524,10 @@ const WorldMap: React.FC<WorldMapProps> = ({
             .attr("d", path as any)
             .attr("fill", (d: any) => {
               const name = d.properties?.name || d.properties?.name_en;
-              const liveClimate = getLiveClimate(name);
-              if (liveClimate) return colorScale(liveClimate.heatRisk.score);
+              const liveClimate = getLiveClimate(name, selectedStateId || selectedCountryId);
+              if (liveClimate && liveClimate.heatRisk?.score !== undefined) return colorScale(liveClimate.heatRisk.score);
+              const cachedLive = liveWeatherCacheRef.current.get(name);
+              if (cachedLive && cachedLive.data.heatRisk?.score !== undefined) return colorScale(cachedLive.data.heatRisk.score);
               const data = getStateData(name, selectedCountryId);
               return colorScale(applyMitigation(data.uhiDelta));
             })
@@ -419,9 +556,13 @@ const WorldMap: React.FC<WorldMapProps> = ({
         .style("pointer-events", "auto")
         .attr("aria-hidden", null)
         .transition()
-        .duration(800)
+        .duration(1000)
+        .ease(d3.easeCubicInOut)
         .attr("opacity", 1);
-      svg.transition().duration(1200).call(zoomRef.current.transform, d3.zoomIdentity);
+      svg.transition()
+        .duration(1400)
+        .ease(d3.easeCubicInOut)
+        .call(zoomRef.current.transform, d3.zoomIdentity);
     }
   }, [selectedCountryId, selectedStateId, worldData, provincesData, districtsData, mitigation, liveClimateById]);
 

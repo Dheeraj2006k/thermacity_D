@@ -31,11 +31,14 @@ export interface LiveHeatRisk {
 }
 
 const LOCATION_COORDINATES: Record<string, LocationCoordinate> = {
+  // Countries
   IND: { name: 'India', latitude: 22.9734, longitude: 78.6569 },
   India: { name: 'India', latitude: 22.9734, longitude: 78.6569 },
   USA: { name: 'United States', latitude: 39.8283, longitude: -98.5795 },
   'United States': { name: 'United States', latitude: 39.8283, longitude: -98.5795 },
   'United States of America': { name: 'United States', latitude: 39.8283, longitude: -98.5795 },
+  CAN: { name: 'Canada', latitude: 56.1304, longitude: -106.3468 },
+  Canada: { name: 'Canada', latitude: 56.1304, longitude: -106.3468 },
   CHN: { name: 'China', latitude: 35.8617, longitude: 104.1954 },
   China: { name: 'China', latitude: 35.8617, longitude: 104.1954 },
   BRA: { name: 'Brazil', latitude: -14.2350, longitude: -51.9253 },
@@ -44,6 +47,11 @@ const LOCATION_COORDINATES: Record<string, LocationCoordinate> = {
   Egypt: { name: 'Egypt', latitude: 26.8206, longitude: 30.8025 },
   JPN: { name: 'Japan', latitude: 36.2048, longitude: 138.2529 },
   Japan: { name: 'Japan', latitude: 36.2048, longitude: 138.2529 },
+  AUS: { name: 'Australia', latitude: -27.0, longitude: 133.7751 },
+  Australia: { name: 'Australia', latitude: -27.0, longitude: 133.7751 },
+  GBR: { name: 'United Kingdom', latitude: 54.5260, longitude: -3.2191 },
+  'United Kingdom': { name: 'United Kingdom', latitude: 54.5260, longitude: -3.2191 },
+  // Indian States
   'Andhra Pradesh': { name: 'Andhra Pradesh', latitude: 15.9129, longitude: 79.7400 },
   Kerala: { name: 'Kerala', latitude: 10.8505, longitude: 76.2711 },
   Meghalaya: { name: 'Meghalaya', latitude: 25.4670, longitude: 91.3662 },
@@ -57,10 +65,36 @@ const LOCATION_COORDINATES: Record<string, LocationCoordinate> = {
   Karnataka: { name: 'Karnataka', latitude: 15.3173, longitude: 75.7139 },
   Gujarat: { name: 'Gujarat', latitude: 22.2587, longitude: 71.1924 },
   'Madhya Pradesh': { name: 'Madhya Pradesh', latitude: 22.9734, longitude: 78.6569 },
+  Bihar: { name: 'Bihar', latitude: 25.8761, longitude: 85.2245 },
+  Assam: { name: 'Assam', latitude: 26.2006, longitude: 92.9376 },
+  Punjab: { name: 'Punjab', latitude: 31.5204, longitude: 74.3587 },
+  Haryana: { name: 'Haryana', latitude: 29.2183, longitude: 77.7471 },
+  Goa: { name: 'Goa', latitude: 15.3667, longitude: 73.8333 },
+  'Himachal Pradesh': { name: 'Himachal Pradesh', latitude: 32.2396, longitude: 77.0405 },
+  'Jammu and Kashmir': { name: 'Jammu and Kashmir', latitude: 34.0837, longitude: 74.7973 },
+  // USA States
   California: { name: 'California', latitude: 36.7783, longitude: -119.4179 },
   Texas: { name: 'Texas', latitude: 31.9686, longitude: -99.9018 },
   'New York': { name: 'New York', latitude: 43.2994, longitude: -74.2179 },
   Florida: { name: 'Florida', latitude: 27.6648, longitude: -81.5158 },
+  Illinois: { name: 'Illinois', latitude: 40.6331, longitude: -89.3985 },
+  Pennsylvania: { name: 'Pennsylvania', latitude: 41.2033, longitude: -77.1945 },
+  Ohio: { name: 'Ohio', latitude: 40.3896, longitude: -82.9649 },
+  Georgia: { name: 'Georgia', latitude: 32.9866, longitude: -83.6487 },
+  'North Carolina': { name: 'North Carolina', latitude: 35.6301, longitude: -79.8064 },
+  Michigan: { name: 'Michigan', latitude: 45.6945, longitude: -84.6760 },
+  // Canadian Provinces
+  Ontario: { name: 'Ontario', latitude: 54.0, longitude: -95.0 },
+  Quebec: { name: 'Quebec', latitude: 53.0, longitude: -68.0 },
+  'British Columbia': { name: 'British Columbia', latitude: 54.7254, longitude: -127.6476 },
+  Alberta: { name: 'Alberta', latitude: 54.8019, longitude: -114.5082 },
+  Manitoba: { name: 'Manitoba', latitude: 56.1304, longitude: -98.2671 },
+  // Australian States
+  'New South Wales': { name: 'New South Wales', latitude: -33.5149, longitude: 143.2093 },
+  Victoria: { name: 'Victoria', latitude: -37.4713, longitude: 144.7852 },
+  Queensland: { name: 'Queensland', latitude: -23.6345, longitude: 133.8871 },
+  'South Australia': { name: 'South Australia', latitude: -30.0, longitude: 135.0 },
+  'Western Australia': { name: 'Western Australia', latitude: -27.0, longitude: 121.0 },
 };
 
 const geocodingCache = new Map<string, LocationCoordinate | null>();
@@ -240,4 +274,15 @@ export const fetchLiveWeatherCached = async (location: LocationCoordinate): Prom
 
   weatherInFlight.set(key, request);
   return request;
+};
+
+// Fetch live weather by location name (state/region name)
+export const fetchLiveWeatherByName = async (name: string): Promise<LiveWeatherResult | null> => {
+  const coord = getLocationCoordinate(name);
+  if (!coord) return null;
+  try {
+    return await fetchLiveWeatherCached(coord);
+  } catch {
+    return null;
+  }
 };

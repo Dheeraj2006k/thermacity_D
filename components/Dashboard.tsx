@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import Header from './Layout/Header';
 import Sidebar from './Layout/Sidebar';
 import WorldMap from './Map/WorldMap';
+import { fetchLiveDataRecord } from '../services/liveDataApi';
 import LocationIndicator from './Map/LocationIndicator';
 import SatelliteLoading from './Map/SatelliteLoading';
 import ControlPanel from './Map/ControlPanel';
@@ -40,6 +41,8 @@ const Dashboard: React.FC = () => {
   const [reportGenerated, setReportGenerated] = useState(false);
   const [hoveredData, setHoveredData] = useState<{ data: any, pos: [number, number] } | null>(null);
   const [mapCountries, setMapCountries] = useState<SearchResult[]>([]);
+  const [liveSnapshot, setLiveSnapshot] = useState<any>(null);
+  const [isRefreshingLiveData, setIsRefreshingLiveData] = useState(false);
 
   // Persistence: Check session on mount
   useEffect(() => {
@@ -48,6 +51,33 @@ const Dashboard: React.FC = () => {
       setSession({ isLoggedIn: true, user: profile });
     }
   }, []);
+
+  useEffect(() => {
+    if (!selectedCountry) {
+      setLiveSnapshot(null);
+      return;
+    }
+
+    let cancelled = false;
+    const loadSnapshot = async (forceRefresh = false) => {
+      if (forceRefresh) setIsRefreshingLiveData(true);
+      const snapshot = await fetchLiveDataRecord(selectedCountry, { state: selectedState, countryId: selectedCountry }, mitigation, forceRefresh);
+      if (!cancelled) {
+        setLiveSnapshot(snapshot);
+        if (forceRefresh) setIsRefreshingLiveData(false);
+      }
+    };
+
+    loadSnapshot();
+    const interval = window.setInterval(() => {
+      loadSnapshot(true);
+    }, 300000);
+
+    return () => {
+      cancelled = true;
+      window.clearInterval(interval);
+    };
+  }, [selectedCountry, selectedState, mitigation]);
 
   const handleCountrySelect = (id: string | null) => {
     if (id && id !== selectedCountry) {
@@ -133,6 +163,11 @@ const Dashboard: React.FC = () => {
 
   const isSearchFocused = !!selectedCountry && view === 'home';
 
+  const handleRefreshLiveData = () => {
+    if (!selectedCountry) return;
+    void fetchLiveDataRecord(selectedCountry, { state: selectedState, countryId: selectedCountry }, mitigation, true).then(setLiveSnapshot);
+  };
+
   return (
     <div className="relative min-h-screen bg-[#040811] flex overflow-hidden">
       <Sidebar 
@@ -161,6 +196,7 @@ const Dashboard: React.FC = () => {
                 is3DMode={false}
                 mode="global"
                 onCountryRegistryLoad={setMapCountries}
+                liveSnapshot={liveSnapshot}
               />
               
               <div className="absolute top-8 left-8 z-20 pointer-events-none">
@@ -172,7 +208,14 @@ const Dashboard: React.FC = () => {
               </div>
 
               {session.isLoggedIn && view === 'home' && (
-                <div className="absolute top-8 right-8 z-50">
+                <div className="absolute top-8 right-8 z-50 flex gap-3">
+                   <button 
+                    onClick={handleRefreshLiveData}
+                    className="w-12 h-12 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/10 flex items-center justify-center text-emerald-400 hover:text-white hover:bg-emerald-600 transition-all shadow-2xl"
+                    title="Refresh live data"
+                   >
+                     {isRefreshingLiveData ? '⟳' : '↺'}
+                   </button>
                    <button 
                     onClick={() => setShowAnalytics(!showAnalytics)}
                     className="w-12 h-12 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/10 flex items-center justify-center text-blue-400 hover:text-white hover:bg-blue-600 transition-all shadow-2xl"

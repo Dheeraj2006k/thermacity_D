@@ -73,6 +73,21 @@
         background-size: 50px 50px;
       }
 
+      .glass-card-scientific {
+        background: rgba(2, 6, 23, 0.8);
+        backdrop-filter: blur(24px);
+        -webkit-backdrop-filter: blur(24px);
+      }
+
+      .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+
       /* Visualize Workspace Styles */
       .canvas-container canvas {
         cursor: crosshair;
@@ -99,7 +114,6 @@
       }
     }
     </script>
-  <link rel="stylesheet" href="/index.css">
 </head>
   <body>
     <div id="root"></div>
