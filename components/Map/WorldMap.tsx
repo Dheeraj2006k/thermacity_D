@@ -59,7 +59,10 @@ const WorldMap: React.FC<WorldMapProps> = ({
     }
 
     try {
-      const liveData = await fetchLiveWeatherCached(countryName, { countryId: cacheKey });
+      const location = await resolveLocationCoordinate(countryName || countryId, { countryId: cacheKey });
+      if (!location) return undefined;
+
+      const liveData = await fetchLiveWeatherCached(location);
       if (liveData) {
         liveWeatherCacheRef.current.set(cacheKey, { data: liveData, timestamp: now });
         return liveData;
@@ -82,26 +85,48 @@ const WorldMap: React.FC<WorldMapProps> = ({
    * 9-10: Extreme heat (35°C+, severe UHI)
    */
   const thermalColors = [
-    "#0c1e4d", // 0: Arctic Deep Blue
-    "#1e3a8a", // 1: Very Deep Blue
-    "#3b82f6", // 2.5: Canada/Cold regions - Primary Blue
-    "#60a5fa", // 4: Cool temperate - Sky Blue
-    "#a8d8ff", // 5: Mild - Light Cyan
-    "#fef08a", // 6: Warm pivot - Pale Yellow
-    "#fbbf24", // 7: Warm - Amber
-    "#f97316", // 8: Hot - Deep Orange
-    "#dc2626", // 9: Very Hot - Crimson Red
-    "#7f1d1d"  // 10: Extreme - Maroon
+    "#0c1e4d", // -10°C and below: Arctic Deep Blue
+    "#1e3a8a", // 0°C: Very Deep Blue
+    "#3b82f6", // 10°C: Primary Blue
+    "#60a5fa", // 20°C: Cool temperate - Sky Blue
+    "#a8d8ff", // 25°C: Mild - Light Cyan
+    "#fef08a", // 30°C: Warm pivot - Pale Yellow
+    "#fbbf24", // 35°C: Amber
+    "#f97316", // 40°C: Deep Orange
+    "#dc2626", // 45°C: Crimson Red
+    "#7f1d1d"  // 50°C+: Maroon
   ];
   
-  const colorScale = d3.scaleLinear<string>()
-    .domain([0, 1, 2.5, 4, 5, 6, 7, 8, 9, 10])
+  const temperatureScale = d3.scaleLinear<string>()
+    .domain([-10, 0, 10, 20, 25, 30, 35, 40, 45, 50])
     .range(thermalColors)
     .clamp(true);
 
   const applyMitigation = (uhi: number) => {
     const reduction = (mitigation.treeCover / 55) + (mitigation.coolRoofs / 110);
     return Math.max(0.1, uhi - reduction);
+  };
+
+  const getTemperatureValue = (liveClimate?: LiveWeatherResult | null, fallbackTemp?: number) => {
+    const directTemperature = Number(liveClimate?.temperature);
+    if (Number.isFinite(directTemperature)) return directTemperature;
+
+    const apparentTemperature = Number(liveClimate?.heatRisk?.apparentTemperature);
+    if (Number.isFinite(apparentTemperature)) return apparentTemperature;
+
+    const feelsLikeTemperature = Number(liveClimate?.weather?.feelsLike);
+    if (Number.isFinite(feelsLikeTemperature)) return feelsLikeTemperature;
+
+    if (Number.isFinite(fallbackTemp)) return fallbackTemp;
+    return undefined;
+  };
+
+  const getFeatureFillColor = (liveClimate?: LiveWeatherResult | null, fallbackTemp?: number) => {
+    const temperatureValue = getTemperatureValue(liveClimate, fallbackTemp);
+    if (typeof temperatureValue === 'number' && Number.isFinite(temperatureValue)) {
+      return temperatureScale(temperatureValue);
+    }
+    return temperatureScale(0);
   };
 
   const getLiveClimate = (id?: string, name?: string): LiveWeatherResult | undefined => {
@@ -274,19 +299,12 @@ const WorldMap: React.FC<WorldMapProps> = ({
       .attr("fill", (d: any) => {
         const id = getCountryFeatureId(d);
         const name = getCountryFeatureName(d);
-        // Priority 1: Use live climate data if available
         const liveClimate = getLiveClimate(id, name);
-        if (liveClimate && liveClimate.heatRisk?.score !== undefined) {
-          return colorScale(liveClimate.heatRisk.score);
-        }
-        // Priority 2: Check cache for previously fetched live data
         const cachedLive = liveWeatherCacheRef.current.get(id || name);
-        if (cachedLive && cachedLive.data.heatRisk?.score !== undefined) {
-          return colorScale(cachedLive.data.heatRisk.score);
-        }
-        // Fallback: Use modeled data with UHI adjustment
-        const data = getCountryData(id, name);
-        return colorScale(applyMitigation(data.uhiDelta));
+        const fallbackData = getCountryData(id, name);
+        const resolvedLiveClimate = liveClimate || cachedLive?.data;
+
+        return getFeatureFillColor(resolvedLiveClimate, fallbackData.temp);
       })
       .attr("stroke", "rgba(255,255,255,0.08)")
       .attr("stroke-width", 0.5)
@@ -412,7 +430,7 @@ const WorldMap: React.FC<WorldMapProps> = ({
       const countryGeo = worldData.features.find((f: any) => isSelectedCountryFeature(f, selectedCountryId));
       
       if (countryGeo) {
-        g.selectAll(".country").transition().duration(500).attr("opacity", 0.04);
+        g.selectAll(".country").attr("opacity", 0.04);
 
         if (selectedStateId) {
           const stateGeo = provincesData.features.find((f: any) => f.properties?.name === selectedStateId || f.properties?.name_en === selectedStateId);
@@ -449,11 +467,9 @@ const WorldMap: React.FC<WorldMapProps> = ({
               .attr("fill", (d: any, i) => {
                 const name = d.properties?.name || d.properties?.NAME_2 || d.properties?.name_en;
                 const liveClimate = getLiveClimate(name);
-                if (liveClimate && liveClimate.heatRisk?.score !== undefined) return colorScale(liveClimate.heatRisk.score);
                 const cachedLive = liveWeatherCacheRef.current.get(name);
-                if (cachedLive && cachedLive.data.heatRisk?.score !== undefined) return colorScale(cachedLive.data.heatRisk.score);
                 const data = districtMetrics.find(dm => dm.name === name) || districtMetrics[i % districtMetrics.length];
-                return colorScale(applyMitigation(data.uhiDelta));
+                return getFeatureFillColor(liveClimate || cachedLive?.data, data.temp);
               })
               .on("mousemove", (event, d: any) => {
                 const name = d.properties?.name || d.properties?.NAME_2 || d.properties?.name_en;
@@ -525,11 +541,9 @@ const WorldMap: React.FC<WorldMapProps> = ({
             .attr("fill", (d: any) => {
               const name = d.properties?.name || d.properties?.name_en;
               const liveClimate = getLiveClimate(name, selectedStateId || selectedCountryId);
-              if (liveClimate && liveClimate.heatRisk?.score !== undefined) return colorScale(liveClimate.heatRisk.score);
               const cachedLive = liveWeatherCacheRef.current.get(name);
-              if (cachedLive && cachedLive.data.heatRisk?.score !== undefined) return colorScale(cachedLive.data.heatRisk.score);
               const data = getStateData(name, selectedCountryId);
-              return colorScale(applyMitigation(data.uhiDelta));
+              return getFeatureFillColor(liveClimate || cachedLive?.data, data.temp);
             })
             .attr("stroke", "rgba(255,255,255,0.3)")
             .attr("stroke-width", 0.6 / scale)
@@ -555,9 +569,6 @@ const WorldMap: React.FC<WorldMapProps> = ({
       g.selectAll(".country")
         .style("pointer-events", "auto")
         .attr("aria-hidden", null)
-        .transition()
-        .duration(1000)
-        .ease(d3.easeCubicInOut)
         .attr("opacity", 1);
       svg.transition()
         .duration(1400)
