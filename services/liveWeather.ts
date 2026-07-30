@@ -133,43 +133,53 @@ export const resolveLocationCoordinate = async (
   if (staticLocation) return staticLocation;
 
   const countryCode = context?.countryId === 'IND' || context?.state ? 'IN' : undefined;
-  const query = [id, context?.state, countryCode === 'IN' ? 'India' : undefined].filter(Boolean).join(', ');
-  const cacheKey = `${query}|${countryCode || ''}`;
-  if (geocodingCache.has(cacheKey)) return geocodingCache.get(cacheKey) || null;
+  const queryVariants = [
+    id,
+    context?.state ? `${id}, ${context.state}` : undefined,
+    context?.countryId ? `${id}, ${context.countryId}` : undefined,
+    context?.state && context?.countryId ? `${id}, ${context.state}, ${context.countryId}` : undefined,
+    countryCode === 'IN' ? `${id}, India` : undefined,
+  ].filter(Boolean) as string[];
 
-  const params = new URLSearchParams({
-    name: query,
-    count: '1',
-    language: 'en',
-    format: 'json',
-  });
-  if (countryCode) params.set('countryCode', countryCode);
+  for (const query of queryVariants) {
+    const cacheKey = `${query}|${countryCode || ''}`;
+    if (geocodingCache.has(cacheKey)) return geocodingCache.get(cacheKey) || null;
 
-  try {
-    const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${params.toString()}`);
-    if (!response.ok) {
+    const params = new URLSearchParams({
+      name: query,
+      count: '1',
+      language: 'en',
+      format: 'json',
+    });
+    if (countryCode) params.set('countryCode', countryCode);
+
+    try {
+      const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${params.toString()}`);
+      if (!response.ok) {
+        geocodingCache.set(cacheKey, null);
+        continue;
+      }
+
+      const payload = await response.json();
+      const result = payload.results?.[0];
+      if (!result) {
+        geocodingCache.set(cacheKey, null);
+        continue;
+      }
+
+      const location = {
+        name: result.name,
+        latitude: Number(result.latitude),
+        longitude: Number(result.longitude),
+      };
+      geocodingCache.set(cacheKey, location);
+      return location;
+    } catch {
       geocodingCache.set(cacheKey, null);
-      return null;
     }
-
-    const payload = await response.json();
-    const result = payload.results?.[0];
-    if (!result) {
-      geocodingCache.set(cacheKey, null);
-      return null;
-    }
-
-    const location = {
-      name: result.name,
-      latitude: Number(result.latitude),
-      longitude: Number(result.longitude),
-    };
-    geocodingCache.set(cacheKey, location);
-    return location;
-  } catch {
-    geocodingCache.set(cacheKey, null);
-    return null;
   }
+
+  return null;
 };
 
 const computeLiveHeatRisk = (humidity: number, apparentTemperature: number, airQuality?: AirQualityData): LiveHeatRisk => {
@@ -277,8 +287,11 @@ export const fetchLiveWeatherCached = async (location: LocationCoordinate): Prom
 };
 
 // Fetch live weather by location name (state/region name)
-export const fetchLiveWeatherByName = async (name: string): Promise<LiveWeatherResult | null> => {
-  const coord = getLocationCoordinate(name);
+export const fetchLiveWeatherByName = async (
+  name: string,
+  context?: { state?: string | null; countryId?: string | null }
+): Promise<LiveWeatherResult | null> => {
+  const coord = getLocationCoordinate(name) || await resolveLocationCoordinate(name, context);
   if (!coord) return null;
   try {
     return await fetchLiveWeatherCached(coord);
