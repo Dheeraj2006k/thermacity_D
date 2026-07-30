@@ -10,6 +10,30 @@ interface MapTooltipProps {
 const MapTooltip: React.FC<MapTooltipProps> = ({ data, pos }) => {
   if (!data) return null;
   const liveClimate = data.liveClimate;
+  const liveTemp = Number(liveClimate?.temperature ?? liveClimate?.weather?.feelsLike ?? liveClimate?.heatRisk?.apparentTemperature);
+  const colorBucket = Number.isFinite(liveTemp)
+    ? liveTemp <= -10
+      ? '≤ -10°C'
+      : liveTemp < 0
+        ? '-10 to 0°C'
+        : liveTemp < 10
+          ? '0 to 10°C'
+          : liveTemp < 20
+            ? '10 to 20°C'
+            : liveTemp < 25
+              ? '20 to 25°C'
+              : liveTemp < 30
+                ? '25 to 30°C'
+                : liveTemp < 35
+                  ? '30 to 35°C'
+                  : liveTemp < 40
+                    ? '35 to 40°C'
+                    : liveTemp < 45
+                      ? '40 to 45°C'
+                      : liveTemp < 50
+                        ? '45 to 50°C'
+                        : '≥ 50°C'
+    : 'No live temp';
 
   return (
     <div 
@@ -40,6 +64,13 @@ const MapTooltip: React.FC<MapTooltipProps> = ({ data, pos }) => {
               <div className="flex items-center gap-2">
                 <Thermometer className="w-3.5 h-3.5 text-orange-500" />
                 <span className="text-sm font-black text-white">{liveClimate.temperature?.toFixed(1)}°C</span>
+              </div>
+            </div>
+            <div>
+              <p className="text-[8px] font-black text-white/20 uppercase mb-1.5 tracking-widest">Color Bucket</p>
+              <div className="flex items-center gap-2">
+                <div className="w-3 h-3 rounded-full border border-white/20" style={{ backgroundColor: data.color || 'transparent' }} />
+                <span className="text-[10px] font-black text-white">{colorBucket}</span>
               </div>
             </div>
             <div>
@@ -107,6 +138,11 @@ const MapTooltip: React.FC<MapTooltipProps> = ({ data, pos }) => {
       </div>
 
       <div className="mt-6 pt-5 border-t border-white/10 flex items-center justify-between">
+         {liveClimate && (
+           <div className="text-[8px] font-black text-cyan-400 uppercase tracking-widest">
+             Live source: Open-Meteo
+           </div>
+         )}
          <div className="flex items-center gap-2 text-[8px] font-black text-white/40 uppercase tracking-widest">
             <Navigation className="w-3 h-3" />
             {liveClimate ? 'Live Weather + Modeled Indicators' : 'Static GIS + Modeled Indicators'}

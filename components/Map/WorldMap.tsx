@@ -239,6 +239,57 @@ const WorldMap: React.FC<WorldMapProps> = ({
   }, [onCountryRegistryLoad]);
 
   useEffect(() => {
+    if (!worldData?.features?.length) return;
+
+    const prefetchCountryLiveWeather = async () => {
+      const countries = Array.from(new Map(
+        worldData.features
+          .map((feature: any) => {
+            const id = getCountryFeatureId(feature);
+            const name = getCountryFeatureName(feature);
+            if (!id || !name) return null;
+            return [normalizeKey(id || name), { id, name }];
+          })
+          .filter(Boolean) as Array<[string, { id: string; name: string }]>
+      ).values());
+
+      const limit = Math.min(6, Math.max(1, countries.length));
+      let index = 0;
+
+      const worker = async () => {
+        while (index < countries.length) {
+          const currentIndex = index++;
+          const { id, name } = countries[currentIndex];
+          const cacheKey = id || name;
+
+          if (liveWeatherCacheRef.current.has(cacheKey)) continue;
+
+          try {
+            const location = await resolveLocationCoordinate(name || id, { countryId: id });
+            if (!location) continue;
+
+            const liveData = await fetchLiveWeatherCached(location);
+            if (liveData) {
+              liveWeatherCacheRef.current.set(cacheKey, { data: liveData, timestamp: Date.now() });
+              setLiveClimateById(prev => ({ ...prev, [cacheKey]: liveData }));
+            }
+          } catch {
+            // Silently skip countries that cannot resolve live weather.
+          }
+        }
+      };
+
+      await Promise.allSettled(Array.from({ length: limit }, worker));
+    };
+
+    const timer = window.setTimeout(() => {
+      void prefetchCountryLiveWeather();
+    }, 150);
+
+    return () => window.clearTimeout(timer);
+  }, [worldData]);
+
+  useEffect(() => {
     if (!liveSnapshot?.weather && !liveSnapshot?.modeledData) {
       setLiveClimateById({});
       return;
@@ -331,7 +382,8 @@ const WorldMap: React.FC<WorldMapProps> = ({
         }
         
         const data = getCountryData(id, name);
-        onHover?.({ ...data, liveClimate, level: liveClimate ? 'National Live Weather Node' : 'National Modeled Node' }, [event.clientX, event.clientY]);
+        const fillColor = getFeatureFillColor(liveClimate || cachedLive?.data, data.temp);
+        onHover?.({ ...data, liveClimate, level: liveClimate ? 'National Live Weather Node' : 'National Modeled Node', color: fillColor }, [event.clientX, event.clientY]);
         d3.select(event.currentTarget).attr("stroke", "white").attr("stroke-width", 1).raise();
       })
       .on("mouseleave", (event) => {
@@ -475,7 +527,8 @@ const WorldMap: React.FC<WorldMapProps> = ({
                 const name = d.properties?.name || d.properties?.NAME_2 || d.properties?.name_en;
                 const data = districtMetrics.find(dm => dm.name === name) || districtMetrics[0];
                 const liveClimate = getLiveClimate(name);
-                onHover?.({ ...data, liveClimate, level: liveClimate ? 'District Live Weather Node' : 'District Modeled Node' }, [event.clientX, event.clientY]);
+                const fillColor = getFeatureFillColor(liveClimate || liveWeatherCacheRef.current.get(name)?.data, data.temp);
+                onHover?.({ ...data, liveClimate, level: liveClimate ? 'District Live Weather Node' : 'District Modeled Node', color: fillColor }, [event.clientX, event.clientY]);
                 d3.select(event.currentTarget).attr("stroke", "white").attr("stroke-width", 2.0/scale).raise();
               })
               .on("mouseleave", (event) => {
@@ -556,7 +609,8 @@ const WorldMap: React.FC<WorldMapProps> = ({
               const name = d.properties?.name || d.properties?.name_en;
               const data = getStateData(name, selectedCountryId);
               const liveClimate = getLiveClimate(name);
-              onHover?.({ ...data, liveClimate, level: liveClimate ? 'State Live Weather Node' : 'State Modeled Node' }, [event.clientX, event.clientY]);
+              const fillColor = getFeatureFillColor(liveClimate || liveWeatherCacheRef.current.get(name)?.data, data.temp);
+              onHover?.({ ...data, liveClimate, level: liveClimate ? 'State Live Weather Node' : 'State Modeled Node', color: fillColor }, [event.clientX, event.clientY]);
               d3.select(event.currentTarget).attr("stroke", "white").attr("stroke-width", 1.8/scale).raise();
             })
             .on("mouseleave", (event) => {
