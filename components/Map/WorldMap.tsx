@@ -65,10 +65,11 @@ const WorldMap: React.FC<WorldMapProps> = ({
       const liveData = await fetchLiveWeatherCached(location);
       if (liveData) {
         liveWeatherCacheRef.current.set(cacheKey, { data: liveData, timestamp: now });
+        logMapDiagnostic('country-live-resolved', { cacheKey, temperature: liveData.temperature, source: liveData.source });
         return liveData;
       }
     } catch (err) {
-      // Silently fail and use fallback
+      logMapDiagnostic('country-live-error', { cacheKey, message: err instanceof Error ? err.message : String(err) });
     }
     return undefined;
   };
@@ -129,8 +130,19 @@ const WorldMap: React.FC<WorldMapProps> = ({
     return temperatureScale(0);
   };
 
+  const logMapDiagnostic = (event: string, detail?: unknown) => {
+    if (typeof window === 'undefined') return;
+    const payload = detail === undefined ? '' : typeof detail === 'string' ? detail : JSON.stringify(detail);
+    console.info(`[ThermaCity][${event}]`, payload || '');
+    try {
+      window.localStorage.setItem('thermacity:map-diagnostics', JSON.stringify({ event, detail: payload, timestamp: new Date().toISOString() }));
+    } catch {
+      // Ignore storage failures.
+    }
+  };
+
   const getLiveClimate = (id?: string, name?: string): LiveWeatherResult | undefined => {
-    const candidates = [id, name, selectedStateId, selectedCountryId].filter(Boolean) as string[];
+    const candidates = [id, name].filter(Boolean) as string[];
     for (const candidate of candidates) {
       const exact = liveClimateById[candidate];
       if (exact) return exact;
@@ -423,6 +435,7 @@ const WorldMap: React.FC<WorldMapProps> = ({
           if (liveWeather) {
             liveWeatherCacheRef.current.set(name, { data: liveWeather, timestamp: Date.now() });
             setLiveClimateById(prev => ({ ...prev, [name]: liveWeather }));
+            logMapDiagnostic('state-live-resolved', { name, temperature: liveWeather.temperature, source: liveWeather.source });
           }
         })
         .catch(() => {
@@ -456,6 +469,7 @@ const WorldMap: React.FC<WorldMapProps> = ({
           if (liveWeather) {
             liveWeatherCacheRef.current.set(name, { data: liveWeather, timestamp: Date.now() });
             setLiveClimateById(prev => ({ ...prev, [name]: liveWeather }));
+            logMapDiagnostic('district-live-resolved', { name, temperature: liveWeather.temperature, source: liveWeather.source });
           }
         })
         .catch(() => {
@@ -594,7 +608,7 @@ const WorldMap: React.FC<WorldMapProps> = ({
             .attr("d", path as any)
             .attr("fill", (d: any) => {
               const name = d.properties?.name || d.properties?.name_en;
-              const liveClimate = getLiveClimate(name, selectedStateId || selectedCountryId);
+              const liveClimate = getLiveClimate(name);
               const cachedLive = liveWeatherCacheRef.current.get(name);
               const data = getStateData(name, selectedCountryId);
               return getFeatureFillColor(liveClimate || cachedLive?.data, data.temp);
