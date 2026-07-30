@@ -291,36 +291,37 @@ const WorldMap: React.FC<WorldMapProps> = ({
 
   useEffect(() => {
     if (!liveSnapshot?.weather && !liveSnapshot?.modeledData) {
-      setLiveClimateById({});
       return;
     }
 
-    const next: Record<string, LiveWeatherResult> = {};
-    if (liveSnapshot.weather) {
-      const activeKey = selectedStateId || selectedCountryId || 'global';
-      next[activeKey] = liveSnapshot.weather;
-    }
-    if (liveSnapshot.modeledData) {
-      const modeledKey = selectedStateId || selectedCountryId || 'global';
-      next[modeledKey] = {
-        temperature: liveSnapshot.modeledData.temp,
-        source: 'modeled fallback',
-        observedAt: liveSnapshot.lastUpdated,
-        weather: {
-          condition: liveSnapshot.modeledData.weather.condition,
-          humidity: liveSnapshot.modeledData.weather.humidity,
-          windSpeed: liveSnapshot.modeledData.weather.windSpeed,
-          feelsLike: liveSnapshot.modeledData.weather.feelsLike,
-        },
-        heatRisk: {
-          score: Math.min(10, Math.round(liveSnapshot.riskScore / 10)),
-          label: liveSnapshot.riskScore > 70 ? 'Severe' : liveSnapshot.riskScore > 50 ? 'High' : liveSnapshot.riskScore > 30 ? 'Moderate' : 'Low',
-          apparentTemperature: liveSnapshot.modeledData.temp,
+    setLiveClimateById(prev => {
+      const next: Record<string, LiveWeatherResult> = { ...prev };
+      if (liveSnapshot.weather) {
+        const activeKey = selectedStateId || selectedCountryId || 'global';
+        next[activeKey] = liveSnapshot.weather;
+      }
+      if (liveSnapshot.modeledData) {
+        const modeledKey = selectedStateId || selectedCountryId || 'global';
+        next[modeledKey] = {
+          temperature: liveSnapshot.modeledData.temp,
           source: 'modeled fallback',
-        },
-      } as LiveWeatherResult;
-    }
-    setLiveClimateById(next);
+          observedAt: liveSnapshot.lastUpdated,
+          weather: {
+            condition: liveSnapshot.modeledData.weather.condition,
+            humidity: liveSnapshot.modeledData.weather.humidity,
+            windSpeed: liveSnapshot.modeledData.weather.windSpeed,
+            feelsLike: liveSnapshot.modeledData.weather.feelsLike,
+          },
+          heatRisk: {
+            score: Math.min(10, Math.round(liveSnapshot.riskScore / 10)),
+            label: liveSnapshot.riskScore > 70 ? 'Severe' : liveSnapshot.riskScore > 50 ? 'High' : liveSnapshot.riskScore > 30 ? 'Moderate' : 'Low',
+            apparentTemperature: liveSnapshot.modeledData.temp,
+            source: 'modeled fallback',
+          },
+        } as LiveWeatherResult;
+      }
+      return next;
+    });
   }, [liveSnapshot, selectedCountryId, selectedStateId]);
 
   useEffect(() => {
@@ -417,7 +418,7 @@ const WorldMap: React.FC<WorldMapProps> = ({
     provinceNames.forEach((name: string) => {
       if (liveClimateById[name]) return;
       
-      fetchLiveWeatherByName(name)
+      fetchLiveWeatherByName(name, { countryId: selectedCountryId })
         .then(liveWeather => {
           if (liveWeather) {
             liveWeatherCacheRef.current.set(name, { data: liveWeather, timestamp: Date.now() });
@@ -450,7 +451,7 @@ const WorldMap: React.FC<WorldMapProps> = ({
     districtNames.forEach((name: string) => {
       if (liveClimateById[name]) return;
       
-      fetchLiveWeatherByName(name)
+      fetchLiveWeatherByName(name, { state: selectedStateId, countryId: selectedCountryId })
         .then(liveWeather => {
           if (liveWeather) {
             liveWeatherCacheRef.current.set(name, { data: liveWeather, timestamp: Date.now() });
