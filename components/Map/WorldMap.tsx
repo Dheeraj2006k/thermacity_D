@@ -86,22 +86,25 @@ const WorldMap: React.FC<WorldMapProps> = ({
    * 9-10: Extreme heat (35°C+, severe UHI)
    */
   const thermalColors = [
-    "#0c1e4d", // -10°C and below: Arctic Deep Blue
-    "#1e3a8a", // 0°C: Very Deep Blue
-    "#3b82f6", // 10°C: Primary Blue
-    "#60a5fa", // 20°C: Cool temperate - Sky Blue
-    "#a8d8ff", // 25°C: Mild - Light Cyan
-    "#fef08a", // 30°C: Warm pivot - Pale Yellow
-    "#fbbf24", // 35°C: Amber
-    "#f97316", // 40°C: Deep Orange
-    "#dc2626", // 45°C: Crimson Red
-    "#7f1d1d"  // 50°C+: Maroon
+    "#0c1e4d",
+    "#1e3a8a",
+    "#3b82f6",
+    "#60a5fa",
+    "#93c5fd",
+    "#bfdbfe",
+    "#dbeafe",
+    "#fef3c7",
+    "#fde68a",
+    "#fbbf24",
+    "#f59e0b",
+    "#f97316",
+    "#dc2626",
+    "#7f1d1d"
   ];
-  
-  const temperatureScale = d3.scaleLinear<string>()
-    .domain([-10, 0, 10, 20, 25, 30, 35, 40, 45, 50])
-    .range(thermalColors)
-    .clamp(true);
+
+  const temperatureScale = d3.scaleQuantize<string>()
+    .domain([-10, 50])
+    .range(thermalColors);
 
   const applyMitigation = (uhi: number) => {
     const reduction = (mitigation.treeCover / 55) + (mitigation.coolRoofs / 110);
@@ -166,6 +169,47 @@ const WorldMap: React.FC<WorldMapProps> = ({
   };
 
   const getCountryFeatureName = (feature: any) => feature.properties?.name || feature.properties?.NAME || feature.properties?.admin;
+
+  const getFeatureLocation = (feature: any, fallbackName?: string) => {
+    const fallback = fallbackName || getCountryFeatureName(feature) || feature.id;
+    try {
+      const centroid = d3.geoCentroid(feature as any);
+      if (Array.isArray(centroid) && centroid.length === 2 && Number.isFinite(centroid[0]) && Number.isFinite(centroid[1])) {
+        return {
+          name: fallback,
+          latitude: Number(centroid[1]),
+          longitude: Number(centroid[0]),
+        };
+      }
+    } catch {
+      // Fall back to name-based resolution below.
+    }
+    return null;
+  };
+
+  const resolveFeatureLiveWeather = async (feature: any, fallbackName: string, cacheKey: string, context?: { state?: string | null; countryId?: string | null }) => {
+    const cached = liveWeatherCacheRef.current.get(cacheKey);
+    const now = Date.now();
+    if (cached && (now - cached.timestamp) < 5 * 60 * 1000) {
+      return cached.data;
+    }
+
+    try {
+      const directLocation = getFeatureLocation(feature, fallbackName);
+      const location = directLocation || await resolveLocationCoordinate(fallbackName || cacheKey, context);
+      if (!location) return undefined;
+
+      const liveData = await fetchLiveWeatherCached(location);
+      if (liveData) {
+        liveWeatherCacheRef.current.set(cacheKey, { data: liveData, timestamp: now });
+        setLiveClimateById(prev => ({ ...prev, [cacheKey]: liveData }));
+        return liveData;
+      }
+    } catch (err) {
+      logMapDiagnostic('feature-live-error', { cacheKey, message: err instanceof Error ? err.message : String(err) });
+    }
+    return undefined;
+  };
 
   const getCountryFeatureIso = (feature: any) => {
     const props = feature.properties || {};
@@ -260,30 +304,26 @@ const WorldMap: React.FC<WorldMapProps> = ({
             const id = getCountryFeatureId(feature);
             const name = getCountryFeatureName(feature);
             if (!id || !name) return null;
-            return [normalizeKey(id || name), { id, name }];
+            return [normalizeKey(id || name), { id, name, feature }];
           })
-          .filter(Boolean) as Array<[string, { id: string; name: string }]>
+          .filter(Boolean) as Array<[string, { id: string; name: string; feature: any }]>
       ).values());
 
-      const limit = Math.min(6, Math.max(1, countries.length));
+      const limit = Math.min(10, Math.max(1, countries.length));
       let index = 0;
 
       const worker = async () => {
         while (index < countries.length) {
           const currentIndex = index++;
-          const { id, name } = countries[currentIndex];
+          const { id, name, feature } = countries[currentIndex];
           const cacheKey = id || name;
 
           if (liveWeatherCacheRef.current.has(cacheKey)) continue;
 
           try {
-            const location = await resolveLocationCoordinate(name || id, { countryId: id });
-            if (!location) continue;
-
-            const liveData = await fetchLiveWeatherCached(location);
+            const liveData = await resolveFeatureLiveWeather(feature, name, cacheKey, { countryId: id });
             if (liveData) {
-              liveWeatherCacheRef.current.set(cacheKey, { data: liveData, timestamp: Date.now() });
-              setLiveClimateById(prev => ({ ...prev, [cacheKey]: liveData }));
+              logMapDiagnostic('country-live-resolved', { cacheKey, temperature: liveData.temperature, source: liveData.source });
             }
           } catch {
             // Silently skip countries that cannot resolve live weather.
