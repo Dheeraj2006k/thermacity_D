@@ -130,8 +130,6 @@ export const resolveLocationCoordinate = async (
   context?: { state?: string | null; countryId?: string | null }
 ): Promise<LocationCoordinate | null> => {
   const staticLocation = getLocationCoordinate(id);
-  if (staticLocation) return staticLocation;
-
   const countryLocation = context?.countryId ? getLocationCoordinate(context.countryId) : null;
   const countryName = countryLocation?.name || context?.countryId || undefined;
   const queryVariants = [
@@ -178,7 +176,7 @@ export const resolveLocationCoordinate = async (
     }
   }
 
-  return null;
+  return staticLocation;
 };
 
 const computeLiveHeatRisk = (humidity: number, apparentTemperature: number, airQuality?: AirQualityData): LiveHeatRisk => {

@@ -352,26 +352,6 @@ const WorldMap: React.FC<WorldMapProps> = ({
         const activeKey = selectedStateId || selectedCountryId || 'global';
         next[activeKey] = liveSnapshot.weather;
       }
-      if (liveSnapshot.modeledData) {
-        const modeledKey = selectedStateId || selectedCountryId || 'global';
-        next[modeledKey] = {
-          temperature: liveSnapshot.modeledData.temp,
-          source: 'modeled fallback',
-          observedAt: liveSnapshot.lastUpdated,
-          weather: {
-            condition: liveSnapshot.modeledData.weather.condition,
-            humidity: liveSnapshot.modeledData.weather.humidity,
-            windSpeed: liveSnapshot.modeledData.weather.windSpeed,
-            feelsLike: liveSnapshot.modeledData.weather.feelsLike,
-          },
-          heatRisk: {
-            score: Math.min(10, Math.round(liveSnapshot.riskScore / 10)),
-            label: liveSnapshot.riskScore > 70 ? 'Severe' : liveSnapshot.riskScore > 50 ? 'High' : liveSnapshot.riskScore > 30 ? 'Moderate' : 'Low',
-            apparentTemperature: liveSnapshot.modeledData.temp,
-            source: 'modeled fallback',
-          },
-        } as LiveWeatherResult;
-      }
       return next;
     });
   }, [liveSnapshot, selectedCountryId, selectedStateId]);

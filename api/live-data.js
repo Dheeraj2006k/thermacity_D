@@ -121,19 +121,31 @@ const computeHeatRisk = (humidity, apparentTemperature, airQuality) => {
 const resolveLocationCoordinate = async (id, context) => {
   const locationId = id || context?.countryId || 'IND';
   const staticLocation = STATIC_LOCATIONS[locationId] || STATIC_LOCATIONS[context?.state] || STATIC_LOCATIONS[context?.countryId];
-  if (staticLocation) return staticLocation;
+  const countryLocation = context?.countryId ? STATIC_LOCATIONS[context.countryId] : null;
+  const countryName = countryLocation?.name || context?.countryId || undefined;
+  const queryVariants = [
+    locationId,
+    context?.state ? `${locationId}, ${context.state}` : undefined,
+    countryName ? `${locationId}, ${countryName}` : undefined,
+    context?.state && countryName ? `${locationId}, ${context.state}, ${countryName}` : undefined,
+  ].filter(Boolean);
 
-  const query = [locationId, context?.state, context?.countryId === 'IND' ? 'India' : undefined].filter(Boolean).join(', ');
-  const params = new URLSearchParams({ name: query, count: '1', language: 'en', format: 'json' });
-  try {
-    const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${params.toString()}`);
-    if (!response.ok) return null;
-    const payload = await response.json();
-    const result = payload.results?.[0];
-    return result ? { name: result.name, latitude: Number(result.latitude), longitude: Number(result.longitude) } : null;
-  } catch {
-    return null;
+  for (const query of queryVariants) {
+    const params = new URLSearchParams({ name: query, count: '1', language: 'en', format: 'json' });
+    try {
+      const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${params.toString()}`);
+      if (!response.ok) continue;
+      const payload = await response.json();
+      const result = payload.results?.[0];
+      if (result) {
+        return { name: result.name, latitude: Number(result.latitude), longitude: Number(result.longitude) };
+      }
+    } catch {
+      // Fall back to static coordinates below.
+    }
   }
+
+  return staticLocation || null;
 };
 
 const getModeledData = (locationId, context) => {

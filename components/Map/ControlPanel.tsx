@@ -35,7 +35,9 @@ const ControlPanel: React.FC<ControlPanelProps> = ({
   const filteredStates = states.filter(s => s.name.toLowerCase().includes(stateSearch.toLowerCase()));
   const currentData = selectedStateId ? getStateData(selectedStateId, canonicalCountryId) : country;
   const displayWeather = liveWeather?.weather || currentData?.weather;
-  const displayTemp = liveWeather?.temperature ?? currentData?.temp;
+  const liveTemperature = liveWeather?.temperature;
+  const modeledTemperature = currentData?.temp;
+  const displayTemp = liveTemperature ?? modeledTemperature;
 
   useEffect(() => {
     let isActive = true;
@@ -221,9 +223,22 @@ const ControlPanel: React.FC<ControlPanelProps> = ({
                       <div className="p-3 bg-orange-500/10 rounded-xl text-orange-500">
                         <Thermometer className="w-5 h-5" />
                       </div>
-                      <span className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Ambient Temp</span>
+                      <div>
+                        <span className="block text-[10px] font-black text-slate-400 uppercase tracking-widest">Live Temperature</span>
+                        <span className="block text-[8px] font-black text-white/25 uppercase tracking-widest">Modeled reference below</span>
+                      </div>
                     </div>
                     <span className="text-lg font-black text-white">{displayTemp?.toFixed(1)}°C</span>
+                  </div>
+
+                  <div className="flex items-center justify-between p-5 bg-white/5 rounded-2xl border border-white/5">
+                    <div className="flex items-center gap-4">
+                      <div className="p-3 bg-blue-500/10 rounded-xl text-blue-300">
+                        <Activity className="w-5 h-5" />
+                      </div>
+                      <span className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Modeled Temp</span>
+                    </div>
+                    <span className="text-lg font-black text-blue-300">{modeledTemperature?.toFixed(1)}°C</span>
                   </div>
 
                   <div className="flex items-center justify-between p-5 bg-white/5 rounded-2xl border border-white/5 group hover:border-blue-500/30 transition-all">
