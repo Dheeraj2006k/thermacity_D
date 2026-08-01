@@ -205,6 +205,9 @@ const ControlPanel: React.FC<ControlPanelProps> = ({
                   </div>
                   <p className="text-[10px] font-black text-blue-400 uppercase tracking-[0.4em] mb-2">Climate Condition</p>
                   <h4 className="text-2xl font-black text-white uppercase tracking-tight mb-1">{displayWeather?.condition || 'N/A'}</h4>
+                  <p className="text-[9px] font-black uppercase tracking-[0.35em] text-cyan-300/80">
+                    {liveWeather ? liveWeather.source : 'Modeled fallback'}
+                  </p>
                   <p className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">
                     {weatherStatus === 'loading' && 'Fetching Open-Meteo...'}
                     {weatherStatus === 'live' && `Open-Meteo live: ${liveLocation?.name || 'Selected Area'}`}

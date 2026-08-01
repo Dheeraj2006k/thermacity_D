@@ -167,6 +167,11 @@ const getLiveWeatherPayload = async (location) => {
   };
 };
 
+const parseCoordinate = (value) => {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? parsed : null;
+};
+
 const createServer = (port) => {
   const server = http.createServer(async (req, res) => {
     const url = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`);
@@ -181,13 +186,17 @@ const createServer = (port) => {
       const locationId = url.searchParams.get('locationId') || 'IND';
       const countryId = url.searchParams.get('countryId') || undefined;
       const state = url.searchParams.get('state') || undefined;
+      const latitude = parseCoordinate(url.searchParams.get('latitude'));
+      const longitude = parseCoordinate(url.searchParams.get('longitude'));
       const mitigation = {
         treeCover: Number(url.searchParams.get('treeCover') || 15),
         coolRoofs: Number(url.searchParams.get('coolRoofs') || 10),
       };
 
       try {
-        const location = await resolveLocationCoordinate(locationId, { state, countryId });
+        const location = latitude !== null && longitude !== null
+          ? { name: url.searchParams.get('locationName') || locationId, latitude, longitude }
+          : await resolveLocationCoordinate(locationId, { state, countryId });
         const weather = location ? await getLiveWeatherPayload(location) : null;
         const modeledData = getModeledData(locationId, { state, countryId });
         const riskScore = weather ? Math.min(100, Math.round(weather.heatRisk.score * 10)) : 0;

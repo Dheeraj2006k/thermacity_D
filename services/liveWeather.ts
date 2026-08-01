@@ -132,17 +132,17 @@ export const resolveLocationCoordinate = async (
   const staticLocation = getLocationCoordinate(id);
   if (staticLocation) return staticLocation;
 
-  const countryCode = context?.countryId === 'IND' || context?.state ? 'IN' : undefined;
+  const countryLocation = context?.countryId ? getLocationCoordinate(context.countryId) : null;
+  const countryName = countryLocation?.name || context?.countryId || undefined;
   const queryVariants = [
     id,
     context?.state ? `${id}, ${context.state}` : undefined,
-    context?.countryId ? `${id}, ${context.countryId}` : undefined,
-    context?.state && context?.countryId ? `${id}, ${context.state}, ${context.countryId}` : undefined,
-    countryCode === 'IN' ? `${id}, India` : undefined,
+    countryName ? `${id}, ${countryName}` : undefined,
+    context?.state && countryName ? `${id}, ${context.state}, ${countryName}` : undefined,
   ].filter(Boolean) as string[];
 
   for (const query of queryVariants) {
-    const cacheKey = `${query}|${countryCode || ''}`;
+    const cacheKey = `${query}|${countryName || ''}`;
     if (geocodingCache.has(cacheKey)) return geocodingCache.get(cacheKey) || null;
 
     const params = new URLSearchParams({
@@ -151,7 +151,6 @@ export const resolveLocationCoordinate = async (
       language: 'en',
       format: 'json',
     });
-    if (countryCode) params.set('countryCode', countryCode);
 
     try {
       const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${params.toString()}`);
@@ -198,6 +197,24 @@ const computeLiveHeatRisk = (humidity: number, apparentTemperature: number, airQ
 };
 
 export const fetchLiveWeather = async (location: LocationCoordinate): Promise<LiveWeatherResult> => {
+  const apiParams = new URLSearchParams({
+    latitude: String(location.latitude),
+    longitude: String(location.longitude),
+    locationName: location.name,
+  });
+
+  try {
+    const apiResponse = await fetch(`/api/live-data?${apiParams.toString()}`);
+    if (apiResponse.ok) {
+      const payload = await apiResponse.json();
+      if (payload?.weather) {
+        return payload.weather as LiveWeatherResult;
+      }
+    }
+  } catch {
+    // Fall back to direct Open-Meteo access below.
+  }
+
   const weatherParams = new URLSearchParams({
     latitude: String(location.latitude),
     longitude: String(location.longitude),

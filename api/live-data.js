@@ -208,6 +208,11 @@ const getLiveWeatherPayload = async (location) => {
   };
 };
 
+const parseCoordinate = (value) => {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? parsed : null;
+};
+
 export default async function handler(req, res) {
   res.setHeader('Content-Type', 'application/json');
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -228,12 +233,16 @@ export default async function handler(req, res) {
     const locationId = req.query.locationId || 'IND';
     const countryId = req.query.countryId || undefined;
     const state = req.query.state || undefined;
+    const latitude = parseCoordinate(req.query.latitude);
+    const longitude = parseCoordinate(req.query.longitude);
     const mitigation = {
       treeCover: Number(req.query.treeCover || 15),
       coolRoofs: Number(req.query.coolRoofs || 10),
     };
 
-    const location = await resolveLocationCoordinate(locationId, { state, countryId });
+    const location = latitude !== null && longitude !== null
+      ? { name: req.query.locationName || locationId, latitude, longitude }
+      : await resolveLocationCoordinate(locationId, { state, countryId });
     const weather = location ? await getLiveWeatherPayload(location) : null;
     const modeledData = getModeledData(locationId, { state, countryId });
     const riskScore = weather ? Math.min(100, Math.round(weather.heatRisk.score * 10)) : 0;

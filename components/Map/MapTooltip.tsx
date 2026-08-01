@@ -139,8 +139,9 @@ const MapTooltip: React.FC<MapTooltipProps> = ({ data, pos }) => {
 
       <div className="mt-6 pt-5 border-t border-white/10 flex items-center justify-between">
          {liveClimate && (
-           <div className="text-[8px] font-black text-cyan-400 uppercase tracking-widest">
-             Live source: Open-Meteo
+           <div className="text-[8px] font-black text-cyan-400 uppercase tracking-widest leading-tight">
+             <div>{liveClimate.source}</div>
+             <div>{liveClimate.observedAt}</div>
            </div>
          )}
          <div className="flex items-center gap-2 text-[8px] font-black text-white/40 uppercase tracking-widest">
