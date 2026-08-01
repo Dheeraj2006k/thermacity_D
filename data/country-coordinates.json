@@ -1,0 +1,1767 @@
+{
+  "Afghanistan": {
+    "name": "Afghanistan",
+    "latitude": 33.840347839442124,
+    "longitude": 66.00365046020926
+  },
+  "AFG": {
+    "name": "Afghanistan",
+    "latitude": 33.840347839442124,
+    "longitude": 66.00365046020926
+  },
+  "Angola": {
+    "name": "Angola",
+    "latitude": -12.22589566584763,
+    "longitude": 17.465261523132067
+  },
+  "AGO": {
+    "name": "Angola",
+    "latitude": -12.22589566584763,
+    "longitude": 17.465261523132067
+  },
+  "Albania": {
+    "name": "Albania",
+    "latitude": 41.1342036808188,
+    "longitude": 20.034096429112555
+  },
+  "ALB": {
+    "name": "Albania",
+    "latitude": 41.1342036808188,
+    "longitude": 20.034096429112555
+  },
+  "United Arab Emirates": {
+    "name": "United Arab Emirates",
+    "latitude": 23.871498548859243,
+    "longitude": 54.20067585370457
+  },
+  "ARE": {
+    "name": "United Arab Emirates",
+    "latitude": 23.871498548859243,
+    "longitude": 54.20067585370457
+  },
+  "Argentina": {
+    "name": "Argentina",
+    "latitude": -34.73683212261384,
+    "longitude": -64.75441990490889
+  },
+  "ARG": {
+    "name": "Argentina",
+    "latitude": -34.73683212261384,
+    "longitude": -64.75441990490889
+  },
+  "Armenia": {
+    "name": "Armenia",
+    "latitude": 40.21435349175372,
+    "longitude": 45.0098316336515
+  },
+  "ARM": {
+    "name": "Armenia",
+    "latitude": 40.21435349175372,
+    "longitude": 45.0098316336515
+  },
+  "Antarctica": {
+    "name": "Antarctica",
+    "latitude": -84.96857614346992,
+    "longitude": 82.5070985210782
+  },
+  "ATA": {
+    "name": "Antarctica",
+    "latitude": -84.96857614346992,
+    "longitude": 82.5070985210782
+  },
+  "French Southern and Antarctic Lands": {
+    "name": "French Southern and Antarctic Lands",
+    "latitude": -49.30729944946396,
+    "longitude": 69.53103021250548
+  },
+  "ATF": {
+    "name": "French Southern and Antarctic Lands",
+    "latitude": -49.30729944946396,
+    "longitude": 69.53103021250548
+  },
+  "Australia": {
+    "name": "Australia",
+    "latitude": -25.763095611651583,
+    "longitude": 134.3142864292861
+  },
+  "AUS": {
+    "name": "Australia",
+    "latitude": -25.763095611651583,
+    "longitude": 134.3142864292861
+  },
+  "Austria": {
+    "name": "Austria",
+    "latitude": 47.62101032055001,
+    "longitude": 14.061123412208573
+  },
+  "AUT": {
+    "name": "Austria",
+    "latitude": 47.62101032055001,
+    "longitude": 14.061123412208573
+  },
+  "Azerbaijan": {
+    "name": "Azerbaijan",
+    "latitude": 40.21947891419041,
+    "longitude": 47.55562845848171
+  },
+  "AZE": {
+    "name": "Azerbaijan",
+    "latitude": 40.21947891419041,
+    "longitude": 47.55562845848171
+  },
+  "Burundi": {
+    "name": "Burundi",
+    "latitude": -3.3772273082296804,
+    "longitude": 29.914042635972034
+  },
+  "BDI": {
+    "name": "Burundi",
+    "latitude": -3.3772273082296804,
+    "longitude": 29.914042635972034
+  },
+  "Belgium": {
+    "name": "Belgium",
+    "latitude": 50.65275989423906,
+    "longitude": 4.586919561162993
+  },
+  "BEL": {
+    "name": "Belgium",
+    "latitude": 50.65275989423906,
+    "longitude": 4.586919561162993
+  },
+  "Benin": {
+    "name": "Benin",
+    "latitude": 9.641226394732834,
+    "longitude": 2.3363495323624504
+  },
+  "BEN": {
+    "name": "Benin",
+    "latitude": 9.641226394732834,
+    "longitude": 2.3363495323624504
+  },
+  "Burkina Faso": {
+    "name": "Burkina Faso",
+    "latitude": 12.312755514037208,
+    "longitude": -1.7830523129338094
+  },
+  "BFA": {
+    "name": "Burkina Faso",
+    "latitude": 12.312755514037208,
+    "longitude": -1.7830523129338094
+  },
+  "Bangladesh": {
+    "name": "Bangladesh",
+    "latitude": 23.833588154621374,
+    "longitude": 90.2768037680792
+  },
+  "BGD": {
+    "name": "Bangladesh",
+    "latitude": 23.833588154621374,
+    "longitude": 90.2768037680792
+  },
+  "Bulgaria": {
+    "name": "Bulgaria",
+    "latitude": 42.75583819636511,
+    "longitude": 25.187896600912847
+  },
+  "BGR": {
+    "name": "Bulgaria",
+    "latitude": 42.75583819636511,
+    "longitude": 25.187896600912847
+  },
+  "The Bahamas": {
+    "name": "The Bahamas",
+    "latitude": 25.50628546541551,
+    "longitude": -77.92851892790829
+  },
+  "BHS": {
+    "name": "The Bahamas",
+    "latitude": 25.50628546541551,
+    "longitude": -77.92851892790829
+  },
+  "Bosnia and Herzegovina": {
+    "name": "Bosnia and Herzegovina",
+    "latitude": 44.17870844452459,
+    "longitude": 17.823433662926895
+  },
+  "BIH": {
+    "name": "Bosnia and Herzegovina",
+    "latitude": 44.17870844452459,
+    "longitude": 17.823433662926895
+  },
+  "Belarus": {
+    "name": "Belarus",
+    "latitude": 53.49530754700554,
+    "longitude": 27.964910576949716
+  },
+  "BLR": {
+    "name": "Belarus",
+    "latitude": 53.49530754700554,
+    "longitude": 27.964910576949716
+  },
+  "Belize": {
+    "name": "Belize",
+    "latitude": 17.195100615609103,
+    "longitude": -88.70435450095218
+  },
+  "BLZ": {
+    "name": "Belize",
+    "latitude": 17.195100615609103,
+    "longitude": -88.70435450095218
+  },
+  "Bolivia": {
+    "name": "Bolivia",
+    "latitude": -16.704018170140543,
+    "longitude": -64.65466773193806
+  },
+  "BOL": {
+    "name": "Bolivia",
+    "latitude": -16.704018170140543,
+    "longitude": -64.65466773193806
+  },
+  "Brazil": {
+    "name": "Brazil",
+    "latitude": -10.655436338260222,
+    "longitude": -53.17255942623566
+  },
+  "BRA": {
+    "name": "Brazil",
+    "latitude": -10.655436338260222,
+    "longitude": -53.17255942623566
+  },
+  "Brunei": {
+    "name": "Brunei",
+    "latitude": 4.690302653001135,
+    "longitude": 114.91499532854408
+  },
+  "BRN": {
+    "name": "Brunei",
+    "latitude": 4.690302653001135,
+    "longitude": 114.91499532854408
+  },
+  "Bhutan": {
+    "name": "Bhutan",
+    "latitude": 27.429619993367446,
+    "longitude": 90.4727275935373
+  },
+  "BTN": {
+    "name": "Bhutan",
+    "latitude": 27.429619993367446,
+    "longitude": 90.4727275935373
+  },
+  "Botswana": {
+    "name": "Botswana",
+    "latitude": -22.08205062897085,
+    "longitude": 23.782967557649535
+  },
+  "BWA": {
+    "name": "Botswana",
+    "latitude": -22.08205062897085,
+    "longitude": 23.782967557649535
+  },
+  "Central African Republic": {
+    "name": "Central African Republic",
+    "latitude": 6.546767652350498,
+    "longitude": 20.36763351157428
+  },
+  "CAF": {
+    "name": "Central African Republic",
+    "latitude": 6.546767652350498,
+    "longitude": 20.36763351157428
+  },
+  "Canada": {
+    "name": "Canada",
+    "latitude": 60.47675778879432,
+    "longitude": -96.39551260796411
+  },
+  "CAN": {
+    "name": "Canada",
+    "latitude": 60.47675778879432,
+    "longitude": -96.39551260796411
+  },
+  "Switzerland": {
+    "name": "Switzerland",
+    "latitude": 46.793051294569295,
+    "longitude": 8.115739455369514
+  },
+  "CHE": {
+    "name": "Switzerland",
+    "latitude": 46.793051294569295,
+    "longitude": 8.115739455369514
+  },
+  "Chile": {
+    "name": "Chile",
+    "latitude": -37.308871919493356,
+    "longitude": -71.17793210713887
+  },
+  "CHL": {
+    "name": "Chile",
+    "latitude": -37.308871919493356,
+    "longitude": -71.17793210713887
+  },
+  "China": {
+    "name": "China",
+    "latitude": 36.683499513071396,
+    "longitude": 103.45282974870587
+  },
+  "CHN": {
+    "name": "China",
+    "latitude": 36.683499513071396,
+    "longitude": 103.45282974870587
+  },
+  "Ivory Coast": {
+    "name": "Ivory Coast",
+    "latitude": 7.551393698949144,
+    "longitude": -5.61199355395173
+  },
+  "CIV": {
+    "name": "Ivory Coast",
+    "latitude": 7.551393698949144,
+    "longitude": -5.61199355395173
+  },
+  "Cameroon": {
+    "name": "Cameroon",
+    "latitude": 5.654116232722449,
+    "longitude": 12.60583362510432
+  },
+  "CMR": {
+    "name": "Cameroon",
+    "latitude": 5.654116232722449,
+    "longitude": 12.60583362510432
+  },
+  "Democratic Republic of the Congo": {
+    "name": "Democratic Republic of the Congo",
+    "latitude": -2.8389365763048335,
+    "longitude": 23.576839919133246
+  },
+  "COD": {
+    "name": "Democratic Republic of the Congo",
+    "latitude": -2.8389365763048335,
+    "longitude": 23.576839919133246
+  },
+  "Republic of the Congo": {
+    "name": "Republic of the Congo",
+    "latitude": -0.8368021357026444,
+    "longitude": 15.136013218726807
+  },
+  "COG": {
+    "name": "Republic of the Congo",
+    "latitude": -0.8368021357026444,
+    "longitude": 15.136013218726807
+  },
+  "Colombia": {
+    "name": "Colombia",
+    "latitude": 3.9168900766927024,
+    "longitude": -73.07341484515838
+  },
+  "COL": {
+    "name": "Colombia",
+    "latitude": 3.9168900766927024,
+    "longitude": -73.07341484515838
+  },
+  "Costa Rica": {
+    "name": "Costa Rica",
+    "latitude": 9.965461733487842,
+    "longitude": -84.17310545861685
+  },
+  "CRI": {
+    "name": "Costa Rica",
+    "latitude": 9.965461733487842,
+    "longitude": -84.17310545861685
+  },
+  "Cuba": {
+    "name": "Cuba",
+    "latitude": 21.646982711049674,
+    "longitude": -78.93115166597809
+  },
+  "CUB": {
+    "name": "Cuba",
+    "latitude": 21.646982711049674,
+    "longitude": -78.93115166597809
+  },
+  "Northern Cyprus": {
+    "name": "Northern Cyprus",
+    "latitude": 35.274724690143906,
+    "longitude": 33.55771483416174
+  },
+  "-99": {
+    "name": "Northern Cyprus",
+    "latitude": 35.274724690143906,
+    "longitude": 33.55771483416174
+  },
+  "Cyprus": {
+    "name": "Cyprus",
+    "latitude": 34.90780735110304,
+    "longitude": 33.0387196015132
+  },
+  "CYP": {
+    "name": "Cyprus",
+    "latitude": 34.90780735110304,
+    "longitude": 33.0387196015132
+  },
+  "Czech Republic": {
+    "name": "Czech Republic",
+    "latitude": 49.779659321414826,
+    "longitude": 15.343243775096642
+  },
+  "CZE": {
+    "name": "Czech Republic",
+    "latitude": 49.779659321414826,
+    "longitude": 15.343243775096642
+  },
+  "Germany": {
+    "name": "Germany",
+    "latitude": 51.077313358856394,
+    "longitude": 10.270439728514685
+  },
+  "DEU": {
+    "name": "Germany",
+    "latitude": 51.077313358856394,
+    "longitude": 10.270439728514685
+  },
+  "Djibouti": {
+    "name": "Djibouti",
+    "latitude": 11.772747724861718,
+    "longitude": 42.49749839811851
+  },
+  "DJI": {
+    "name": "Djibouti",
+    "latitude": 11.772747724861718,
+    "longitude": 42.49749839811851
+  },
+  "Denmark": {
+    "name": "Denmark",
+    "latitude": 56.059213526741395,
+    "longitude": 9.885528413688576
+  },
+  "DNK": {
+    "name": "Denmark",
+    "latitude": 56.059213526741395,
+    "longitude": 9.885528413688576
+  },
+  "Dominican Republic": {
+    "name": "Dominican Republic",
+    "latitude": 18.88540023627687,
+    "longitude": -70.46192197682684
+  },
+  "DOM": {
+    "name": "Dominican Republic",
+    "latitude": 18.88540023627687,
+    "longitude": -70.46192197682684
+  },
+  "Algeria": {
+    "name": "Algeria",
+    "latitude": 28.08575014920387,
+    "longitude": 2.6120319153305602
+  },
+  "DZA": {
+    "name": "Algeria",
+    "latitude": 28.08575014920387,
+    "longitude": 2.6120319153305602
+  },
+  "Ecuador": {
+    "name": "Ecuador",
+    "latitude": -1.4541825529677788,
+    "longitude": -78.3835691924183
+  },
+  "ECU": {
+    "name": "Ecuador",
+    "latitude": -1.4541825529677788,
+    "longitude": -78.3835691924183
+  },
+  "Egypt": {
+    "name": "Egypt",
+    "latitude": 26.474736965586658,
+    "longitude": 29.860729083324916
+  },
+  "EGY": {
+    "name": "Egypt",
+    "latitude": 26.474736965586658,
+    "longitude": 29.860729083324916
+  },
+  "Eritrea": {
+    "name": "Eritrea",
+    "latitude": 15.427085103627006,
+    "longitude": 38.68881020773688
+  },
+  "ERI": {
+    "name": "Eritrea",
+    "latitude": 15.427085103627006,
+    "longitude": 38.68881020773688
+  },
+  "Spain": {
+    "name": "Spain",
+    "latitude": 40.32049001354227,
+    "longitude": -3.624326336104591
+  },
+  "ESP": {
+    "name": "Spain",
+    "latitude": 40.32049001354227,
+    "longitude": -3.624326336104591
+  },
+  "Estonia": {
+    "name": "Estonia",
+    "latitude": 58.64157233889595,
+    "longitude": 25.83009288236351
+  },
+  "EST": {
+    "name": "Estonia",
+    "latitude": 58.64157233889595,
+    "longitude": 25.83009288236351
+  },
+  "Ethiopia": {
+    "name": "Ethiopia",
+    "latitude": 8.645620225418343,
+    "longitude": 39.560073809894774
+  },
+  "ETH": {
+    "name": "Ethiopia",
+    "latitude": 8.645620225418343,
+    "longitude": 39.560073809894774
+  },
+  "Finland": {
+    "name": "Finland",
+    "latitude": 64.26143435893091,
+    "longitude": 26.141951171098647
+  },
+  "FIN": {
+    "name": "Finland",
+    "latitude": 64.26143435893091,
+    "longitude": 26.141951171098647
+  },
+  "Fiji": {
+    "name": "Fiji",
+    "latitude": -17.31561842975556,
+    "longitude": 178.5684229791019
+  },
+  "FJI": {
+    "name": "Fiji",
+    "latitude": -17.31561842975556,
+    "longitude": 178.5684229791019
+  },
+  "Falkland Islands": {
+    "name": "Falkland Islands",
+    "latitude": -51.71651538651044,
+    "longitude": -59.41698377615686
+  },
+  "FLK": {
+    "name": "Falkland Islands",
+    "latitude": -51.71651538651044,
+    "longitude": -59.41698377615686
+  },
+  "France": {
+    "name": "France",
+    "latitude": 43.13595834915055,
+    "longitude": -6.811515645375738
+  },
+  "FRA": {
+    "name": "France",
+    "latitude": 43.13595834915055,
+    "longitude": -6.811515645375738
+  },
+  "Gabon": {
+    "name": "Gabon",
+    "latitude": -0.6469180348850024,
+    "longitude": 11.687838757742076
+  },
+  "GAB": {
+    "name": "Gabon",
+    "latitude": -0.6469180348850024,
+    "longitude": 11.687838757742076
+  },
+  "England": {
+    "name": "England",
+    "latitude": 53.80829914844833,
+    "longitude": -2.759268817489999
+  },
+  "GBR": {
+    "name": "England",
+    "latitude": 53.80829914844833,
+    "longitude": -2.759268817489999
+  },
+  "Georgia": {
+    "name": "Georgia",
+    "latitude": 42.16761557276639,
+    "longitude": 43.49910983662729
+  },
+  "GEO": {
+    "name": "Georgia",
+    "latitude": 42.16761557276639,
+    "longitude": 43.49910983662729
+  },
+  "Ghana": {
+    "name": "Ghana",
+    "latitude": 7.923032821867161,
+    "longitude": -1.2371664234979394
+  },
+  "GHA": {
+    "name": "Ghana",
+    "latitude": 7.923032821867161,
+    "longitude": -1.2371664234979394
+  },
+  "Guinea": {
+    "name": "Guinea",
+    "latitude": 10.449799271103148,
+    "longitude": -11.055138999370891
+  },
+  "GIN": {
+    "name": "Guinea",
+    "latitude": 10.449799271103148,
+    "longitude": -11.055138999370891
+  },
+  "Gambia": {
+    "name": "Gambia",
+    "latitude": 13.476705401050635,
+    "longitude": -15.432455187729587
+  },
+  "GMB": {
+    "name": "Gambia",
+    "latitude": 13.476705401050635,
+    "longitude": -15.432455187729587
+  },
+  "Guinea Bissau": {
+    "name": "Guinea Bissau",
+    "latitude": 12.023628299171557,
+    "longitude": -15.11040786359092
+  },
+  "GNB": {
+    "name": "Guinea Bissau",
+    "latitude": 12.023628299171557,
+    "longitude": -15.11040786359092
+  },
+  "Equatorial Guinea": {
+    "name": "Equatorial Guinea",
+    "latitude": 1.6459675575343957,
+    "longitude": 10.366003745243594
+  },
+  "GNQ": {
+    "name": "Equatorial Guinea",
+    "latitude": 1.6459675575343957,
+    "longitude": 10.366003745243594
+  },
+  "Greece": {
+    "name": "Greece",
+    "latitude": 39.0373234100323,
+    "longitude": 22.719896425776277
+  },
+  "GRC": {
+    "name": "Greece",
+    "latitude": 39.0373234100323,
+    "longitude": 22.719896425776277
+  },
+  "Greenland": {
+    "name": "Greenland",
+    "latitude": 73.1507843313765,
+    "longitude": -41.965035174763386
+  },
+  "GRL": {
+    "name": "Greenland",
+    "latitude": 73.1507843313765,
+    "longitude": -41.965035174763386
+  },
+  "Guatemala": {
+    "name": "Guatemala",
+    "latitude": 15.695546461329968,
+    "longitude": -90.37200119965775
+  },
+  "GTM": {
+    "name": "Guatemala",
+    "latitude": 15.695546461329968,
+    "longitude": -90.37200119965775
+  },
+  "Guyana": {
+    "name": "Guyana",
+    "latitude": 4.7861879699259315,
+    "longitude": -58.96900184171988
+  },
+  "GUY": {
+    "name": "Guyana",
+    "latitude": 4.7861879699259315,
+    "longitude": -58.96900184171988
+  },
+  "Honduras": {
+    "name": "Honduras",
+    "latitude": 14.825314360134614,
+    "longitude": -86.59252536926897
+  },
+  "HND": {
+    "name": "Honduras",
+    "latitude": 14.825314360134614,
+    "longitude": -86.59252536926897
+  },
+  "Croatia": {
+    "name": "Croatia",
+    "latitude": 45.01007078764238,
+    "longitude": 16.566675396342724
+  },
+  "HRV": {
+    "name": "Croatia",
+    "latitude": 45.01007078764238,
+    "longitude": 16.566675396342724
+  },
+  "Haiti": {
+    "name": "Haiti",
+    "latitude": 18.900495146231393,
+    "longitude": -72.65973407582631
+  },
+  "HTI": {
+    "name": "Haiti",
+    "latitude": 18.900495146231393,
+    "longitude": -72.65973407582631
+  },
+  "Hungary": {
+    "name": "Hungary",
+    "latitude": 47.203375795384275,
+    "longitude": 19.342733049443968
+  },
+  "HUN": {
+    "name": "Hungary",
+    "latitude": 47.203375795384275,
+    "longitude": 19.342733049443968
+  },
+  "Indonesia": {
+    "name": "Indonesia",
+    "latitude": -2.2717146524661174,
+    "longitude": 117.36287271515938
+  },
+  "IDN": {
+    "name": "Indonesia",
+    "latitude": -2.2717146524661174,
+    "longitude": 117.36287271515938
+  },
+  "India": {
+    "name": "India",
+    "latitude": 22.819235023474107,
+    "longitude": 79.5402366092556
+  },
+  "IND": {
+    "name": "India",
+    "latitude": 22.819235023474107,
+    "longitude": 79.5402366092556
+  },
+  "Ireland": {
+    "name": "Ireland",
+    "latitude": 53.171685752389735,
+    "longitude": -8.01686315668647
+  },
+  "IRL": {
+    "name": "Ireland",
+    "latitude": 53.171685752389735,
+    "longitude": -8.01686315668647
+  },
+  "Iran": {
+    "name": "Iran",
+    "latitude": 32.47410620135967,
+    "longitude": 54.4528327092954
+  },
+  "IRN": {
+    "name": "Iran",
+    "latitude": 32.47410620135967,
+    "longitude": 54.4528327092954
+  },
+  "Iraq": {
+    "name": "Iraq",
+    "latitude": 33.009970601136565,
+    "longitude": 43.786961738145074
+  },
+  "IRQ": {
+    "name": "Iraq",
+    "latitude": 33.009970601136565,
+    "longitude": 43.786961738145074
+  },
+  "Iceland": {
+    "name": "Iceland",
+    "latitude": 65.07986297977256,
+    "longitude": -18.765540763187836
+  },
+  "ISL": {
+    "name": "Iceland",
+    "latitude": 65.07986297977256,
+    "longitude": -18.765540763187836
+  },
+  "Israel": {
+    "name": "Israel",
+    "latitude": 31.47861292981381,
+    "longitude": 35.000489389534415
+  },
+  "ISR": {
+    "name": "Israel",
+    "latitude": 31.47861292981381,
+    "longitude": 35.000489389534415
+  },
+  "Italy": {
+    "name": "Italy",
+    "latitude": 42.670736047171815,
+    "longitude": 12.26869715015823
+  },
+  "ITA": {
+    "name": "Italy",
+    "latitude": 42.670736047171815,
+    "longitude": 12.26869715015823
+  },
+  "Jamaica": {
+    "name": "Jamaica",
+    "latitude": 18.138243495973175,
+    "longitude": -77.32383277355332
+  },
+  "JAM": {
+    "name": "Jamaica",
+    "latitude": 18.138243495973175,
+    "longitude": -77.32383277355332
+  },
+  "Jordan": {
+    "name": "Jordan",
+    "latitude": 31.240104808132358,
+    "longitude": 36.766062241656975
+  },
+  "JOR": {
+    "name": "Jordan",
+    "latitude": 31.240104808132358,
+    "longitude": 36.766062241656975
+  },
+  "Japan": {
+    "name": "Japan",
+    "latitude": 37.535744881241605,
+    "longitude": 137.71140282353224
+  },
+  "JPN": {
+    "name": "Japan",
+    "latitude": 37.535744881241605,
+    "longitude": 137.71140282353224
+  },
+  "Kazakhstan": {
+    "name": "Kazakhstan",
+    "latitude": 48.4058809900221,
+    "longitude": 67.23543579251454
+  },
+  "KAZ": {
+    "name": "Kazakhstan",
+    "latitude": 48.4058809900221,
+    "longitude": 67.23543579251454
+  },
+  "Kenya": {
+    "name": "Kenya",
+    "latitude": 0.5952662241405565,
+    "longitude": 37.79169950000691
+  },
+  "KEN": {
+    "name": "Kenya",
+    "latitude": 0.5952662241405565,
+    "longitude": 37.79169950000691
+  },
+  "Kyrgyzstan": {
+    "name": "Kyrgyzstan",
+    "latitude": 41.51862516110417,
+    "longitude": 74.58684043797044
+  },
+  "KGZ": {
+    "name": "Kyrgyzstan",
+    "latitude": 41.51862516110417,
+    "longitude": 74.58684043797044
+  },
+  "Cambodia": {
+    "name": "Cambodia",
+    "latitude": 12.684801312043621,
+    "longitude": 104.87420667818475
+  },
+  "KHM": {
+    "name": "Cambodia",
+    "latitude": 12.684801312043621,
+    "longitude": 104.87420667818475
+  },
+  "South Korea": {
+    "name": "South Korea",
+    "latitude": 36.41823179493168,
+    "longitude": 127.81978053643175
+  },
+  "KOR": {
+    "name": "South Korea",
+    "latitude": 36.41823179493168,
+    "longitude": 127.81978053643175
+  },
+  "Kosovo": {
+    "name": "Kosovo",
+    "latitude": 42.57880775585318,
+    "longitude": 20.89535055812546
+  },
+  "OSA": {
+    "name": "Kosovo",
+    "latitude": 42.57880775585318,
+    "longitude": 20.89535055812546
+  },
+  "Kuwait": {
+    "name": "Kuwait",
+    "latitude": 29.306911599777965,
+    "longitude": 47.600653505338414
+  },
+  "KWT": {
+    "name": "Kuwait",
+    "latitude": 29.306911599777965,
+    "longitude": 47.600653505338414
+  },
+  "Laos": {
+    "name": "Laos",
+    "latitude": 18.43069044242,
+    "longitude": 103.78756885675769
+  },
+  "LAO": {
+    "name": "Laos",
+    "latitude": 18.43069044242,
+    "longitude": 103.78756885675769
+  },
+  "Lebanon": {
+    "name": "Lebanon",
+    "latitude": 33.91047018577374,
+    "longitude": 35.86803712295104
+  },
+  "LBN": {
+    "name": "Lebanon",
+    "latitude": 33.91047018577374,
+    "longitude": 35.86803712295104
+  },
+  "Liberia": {
+    "name": "Liberia",
+    "latitude": 6.430773353563532,
+    "longitude": -9.408757118799217
+  },
+  "LBR": {
+    "name": "Liberia",
+    "latitude": 6.430773353563532,
+    "longitude": -9.408757118799217
+  },
+  "Libya": {
+    "name": "Libya",
+    "latitude": 26.98836863846303,
+    "longitude": 18.030390908555272
+  },
+  "LBY": {
+    "name": "Libya",
+    "latitude": 26.98836863846303,
+    "longitude": 18.030390908555272
+  },
+  "Sri Lanka": {
+    "name": "Sri Lanka",
+    "latitude": 7.699231718403105,
+    "longitude": 80.66774353368062
+  },
+  "LKA": {
+    "name": "Sri Lanka",
+    "latitude": 7.699231718403105,
+    "longitude": 80.66774353368062
+  },
+  "Lesotho": {
+    "name": "Lesotho",
+    "latitude": -29.62479359764703,
+    "longitude": 28.17181655715647
+  },
+  "LSO": {
+    "name": "Lesotho",
+    "latitude": -29.62479359764703,
+    "longitude": 28.17181655715647
+  },
+  "Lithuania": {
+    "name": "Lithuania",
+    "latitude": 55.28291378198588,
+    "longitude": 23.888610498002585
+  },
+  "LTU": {
+    "name": "Lithuania",
+    "latitude": 55.28291378198588,
+    "longitude": 23.888610498002585
+  },
+  "Luxembourg": {
+    "name": "Luxembourg",
+    "latitude": 49.76523908152358,
+    "longitude": 5.96509570582783
+  },
+  "LUX": {
+    "name": "Luxembourg",
+    "latitude": 49.76523908152358,
+    "longitude": 5.96509570582783
+  },
+  "Latvia": {
+    "name": "Latvia",
+    "latitude": 56.81724697376009,
+    "longitude": 24.840540799801648
+  },
+  "LVA": {
+    "name": "Latvia",
+    "latitude": 56.81724697376009,
+    "longitude": 24.840540799801648
+  },
+  "Morocco": {
+    "name": "Morocco",
+    "latitude": 29.81520792855999,
+    "longitude": -8.69352115500749
+  },
+  "MAR": {
+    "name": "Morocco",
+    "latitude": 29.81520792855999,
+    "longitude": -8.69352115500749
+  },
+  "Moldova": {
+    "name": "Moldova",
+    "latitude": 47.19666388451623,
+    "longitude": 28.419789552022948
+  },
+  "MDA": {
+    "name": "Moldova",
+    "latitude": 47.19666388451623,
+    "longitude": 28.419789552022948
+  },
+  "Madagascar": {
+    "name": "Madagascar",
+    "latitude": -19.301666904193628,
+    "longitude": 46.72940870961728
+  },
+  "MDG": {
+    "name": "Madagascar",
+    "latitude": -19.301666904193628,
+    "longitude": 46.72940870961728
+  },
+  "Mexico": {
+    "name": "Mexico",
+    "latitude": 23.913452682465394,
+    "longitude": -102.22348188225402
+  },
+  "MEX": {
+    "name": "Mexico",
+    "latitude": 23.913452682465394,
+    "longitude": -102.22348188225402
+  },
+  "Macedonia": {
+    "name": "Macedonia",
+    "latitude": 41.606023227576266,
+    "longitude": 21.696432594506064
+  },
+  "MKD": {
+    "name": "Macedonia",
+    "latitude": 41.606023227576266,
+    "longitude": 21.696432594506064
+  },
+  "Mali": {
+    "name": "Mali",
+    "latitude": 17.240528128245728,
+    "longitude": -3.5934454492539016
+  },
+  "MLI": {
+    "name": "Mali",
+    "latitude": 17.240528128245728,
+    "longitude": -3.5934454492539016
+  },
+  "Myanmar": {
+    "name": "Myanmar",
+    "latitude": 20.944634777934994,
+    "longitude": 96.5131617972919
+  },
+  "MMR": {
+    "name": "Myanmar",
+    "latitude": 20.944634777934994,
+    "longitude": 96.5131617972919
+  },
+  "Montenegro": {
+    "name": "Montenegro",
+    "latitude": 42.78821800374346,
+    "longitude": 19.28559305653024
+  },
+  "MNE": {
+    "name": "Montenegro",
+    "latitude": 42.78821800374346,
+    "longitude": 19.28559305653024
+  },
+  "Mongolia": {
+    "name": "Mongolia",
+    "latitude": 46.95417917395222,
+    "longitude": 103.01558790036374
+  },
+  "MNG": {
+    "name": "Mongolia",
+    "latitude": 46.95417917395222,
+    "longitude": 103.01558790036374
+  },
+  "Mozambique": {
+    "name": "Mozambique",
+    "latitude": -17.153963992236026,
+    "longitude": 35.542402222900144
+  },
+  "MOZ": {
+    "name": "Mozambique",
+    "latitude": -17.153963992236026,
+    "longitude": 35.542402222900144
+  },
+  "Mauritania": {
+    "name": "Mauritania",
+    "latitude": 20.180467162302595,
+    "longitude": -10.348791560487498
+  },
+  "MRT": {
+    "name": "Mauritania",
+    "latitude": 20.180467162302595,
+    "longitude": -10.348791560487498
+  },
+  "Malawi": {
+    "name": "Malawi",
+    "latitude": -13.159971666620438,
+    "longitude": 34.186446687215785
+  },
+  "MWI": {
+    "name": "Malawi",
+    "latitude": -13.159971666620438,
+    "longitude": 34.186446687215785
+  },
+  "Malaysia": {
+    "name": "Malaysia",
+    "latitude": 3.746348154093308,
+    "longitude": 109.69993927307627
+  },
+  "MYS": {
+    "name": "Malaysia",
+    "latitude": 3.746348154093308,
+    "longitude": 109.69993927307627
+  },
+  "Namibia": {
+    "name": "Namibia",
+    "latitude": -22.0401949265201,
+    "longitude": 17.142062152226703
+  },
+  "NAM": {
+    "name": "Namibia",
+    "latitude": -22.0401949265201,
+    "longitude": 17.142062152226703
+  },
+  "New Caledonia": {
+    "name": "New Caledonia",
+    "latitude": -21.260832438607025,
+    "longitude": 165.52848256435715
+  },
+  "NCL": {
+    "name": "New Caledonia",
+    "latitude": -21.260832438607025,
+    "longitude": 165.52848256435715
+  },
+  "Niger": {
+    "name": "Niger",
+    "latitude": 17.340853677045104,
+    "longitude": 9.274065542569822
+  },
+  "NER": {
+    "name": "Niger",
+    "latitude": 17.340853677045104,
+    "longitude": 9.274065542569822
+  },
+  "Nigeria": {
+    "name": "Nigeria",
+    "latitude": 9.544975100199892,
+    "longitude": 7.985654150001103
+  },
+  "NGA": {
+    "name": "Nigeria",
+    "latitude": 9.544975100199892,
+    "longitude": 7.985654150001103
+  },
+  "Nicaragua": {
+    "name": "Nicaragua",
+    "latitude": 12.846224801179062,
+    "longitude": -85.02172629749751
+  },
+  "NIC": {
+    "name": "Nicaragua",
+    "latitude": 12.846224801179062,
+    "longitude": -85.02172629749751
+  },
+  "Netherlands": {
+    "name": "Netherlands",
+    "latitude": 52.293349740621345,
+    "longitude": 5.500559940789922
+  },
+  "NLD": {
+    "name": "Netherlands",
+    "latitude": 52.293349740621345,
+    "longitude": 5.500559940789922
+  },
+  "Norway": {
+    "name": "Norway",
+    "latitude": 66.64817797276173,
+    "longitude": 12.829458325379662
+  },
+  "NOR": {
+    "name": "Norway",
+    "latitude": 66.64817797276173,
+    "longitude": 12.829458325379662
+  },
+  "Nepal": {
+    "name": "Nepal",
+    "latitude": 28.24897950685355,
+    "longitude": 84.04388582695995
+  },
+  "NPL": {
+    "name": "Nepal",
+    "latitude": 28.24897950685355,
+    "longitude": 84.04388582695995
+  },
+  "New Zealand": {
+    "name": "New Zealand",
+    "latitude": -41.55162883237275,
+    "longitude": 172.9507899966019
+  },
+  "NZL": {
+    "name": "New Zealand",
+    "latitude": -41.55162883237275,
+    "longitude": 172.9507899966019
+  },
+  "Oman": {
+    "name": "Oman",
+    "latitude": 20.591123443671282,
+    "longitude": 56.06767232050613
+  },
+  "OMN": {
+    "name": "Oman",
+    "latitude": 20.591123443671282,
+    "longitude": 56.06767232050613
+  },
+  "Pakistan": {
+    "name": "Pakistan",
+    "latitude": 29.908118042020934,
+    "longitude": 69.2349478229123
+  },
+  "PAK": {
+    "name": "Pakistan",
+    "latitude": 29.908118042020934,
+    "longitude": 69.2349478229123
+  },
+  "Panama": {
+    "name": "Panama",
+    "latitude": 8.532768185190452,
+    "longitude": -80.10882392666576
+  },
+  "PAN": {
+    "name": "Panama",
+    "latitude": 8.532768185190452,
+    "longitude": -80.10882392666576
+  },
+  "Peru": {
+    "name": "Peru",
+    "latitude": -9.14679698394612,
+    "longitude": -74.43044726813159
+  },
+  "PER": {
+    "name": "Peru",
+    "latitude": -9.14679698394612,
+    "longitude": -74.43044726813159
+  },
+  "Philippines": {
+    "name": "Philippines",
+    "latitude": 11.718833275154394,
+    "longitude": 122.93816772976193
+  },
+  "PHL": {
+    "name": "Philippines",
+    "latitude": 11.718833275154394,
+    "longitude": 122.93816772976193
+  },
+  "Papua New Guinea": {
+    "name": "Papua New Guinea",
+    "latitude": -6.45673423863549,
+    "longitude": 145.3119859609812
+  },
+  "PNG": {
+    "name": "Papua New Guinea",
+    "latitude": -6.45673423863549,
+    "longitude": 145.3119859609812
+  },
+  "Poland": {
+    "name": "Poland",
+    "latitude": 52.1339631915424,
+    "longitude": 19.343538762165142
+  },
+  "POL": {
+    "name": "Poland",
+    "latitude": 52.1339631915424,
+    "longitude": 19.343538762165142
+  },
+  "Puerto Rico": {
+    "name": "Puerto Rico",
+    "latitude": 18.237780414667682,
+    "longitude": -66.4792529220707
+  },
+  "PRI": {
+    "name": "Puerto Rico",
+    "latitude": 18.237780414667682,
+    "longitude": -66.4792529220707
+  },
+  "North Korea": {
+    "name": "North Korea",
+    "latitude": 40.12992555835373,
+    "longitude": 127.13101295321398
+  },
+  "PRK": {
+    "name": "North Korea",
+    "latitude": 40.12992555835373,
+    "longitude": 127.13101295321398
+  },
+  "Portugal": {
+    "name": "Portugal",
+    "latitude": 39.60704858932723,
+    "longitude": -8.061202675191216
+  },
+  "PRT": {
+    "name": "Portugal",
+    "latitude": 39.60704858932723,
+    "longitude": -8.061202675191216
+  },
+  "Paraguay": {
+    "name": "Paraguay",
+    "latitude": -23.22934223607582,
+    "longitude": -58.43186043194327
+  },
+  "PRY": {
+    "name": "Paraguay",
+    "latitude": -23.22934223607582,
+    "longitude": -58.43186043194327
+  },
+  "Qatar": {
+    "name": "Qatar",
+    "latitude": 25.320978184398975,
+    "longitude": 51.183305688064834
+  },
+  "QAT": {
+    "name": "Qatar",
+    "latitude": 25.320978184398975,
+    "longitude": 51.183305688064834
+  },
+  "Romania": {
+    "name": "Romania",
+    "latitude": 45.853218397785646,
+    "longitude": 24.953866293307225
+  },
+  "ROU": {
+    "name": "Romania",
+    "latitude": 45.853218397785646,
+    "longitude": 24.953866293307225
+  },
+  "Russia": {
+    "name": "Russia",
+    "latitude": 66.06972336995955,
+    "longitude": 95.94561799852217
+  },
+  "RUS": {
+    "name": "Russia",
+    "latitude": 66.06972336995955,
+    "longitude": 95.94561799852217
+  },
+  "Rwanda": {
+    "name": "Rwanda",
+    "latitude": -2.0134983787628085,
+    "longitude": 29.919070437399174
+  },
+  "RWA": {
+    "name": "Rwanda",
+    "latitude": -2.0134983787628085,
+    "longitude": 29.919070437399174
+  },
+  "Western Sahara": {
+    "name": "Western Sahara",
+    "latitude": 24.278384794459313,
+    "longitude": -12.18574397519255
+  },
+  "ESH": {
+    "name": "Western Sahara",
+    "latitude": 24.278384794459313,
+    "longitude": -12.18574397519255
+  },
+  "Saudi Arabia": {
+    "name": "Saudi Arabia",
+    "latitude": 24.089567118762055,
+    "longitude": 44.6415340263887
+  },
+  "SAU": {
+    "name": "Saudi Arabia",
+    "latitude": 24.089567118762055,
+    "longitude": 44.6415340263887
+  },
+  "Sudan": {
+    "name": "Sudan",
+    "latitude": 15.971341933201854,
+    "longitude": 29.830408002161434
+  },
+  "SDN": {
+    "name": "Sudan",
+    "latitude": 15.971341933201854,
+    "longitude": 29.830408002161434
+  },
+  "South Sudan": {
+    "name": "South Sudan",
+    "latitude": 7.292925457566823,
+    "longitude": 30.202104749360206
+  },
+  "SDS": {
+    "name": "South Sudan",
+    "latitude": 7.292925457566823,
+    "longitude": 30.202104749360206
+  },
+  "Senegal": {
+    "name": "Senegal",
+    "latitude": 14.353378464834043,
+    "longitude": -14.505709160862112
+  },
+  "SEN": {
+    "name": "Senegal",
+    "latitude": 14.353378464834043,
+    "longitude": -14.505709160862112
+  },
+  "Solomon Islands": {
+    "name": "Solomon Islands",
+    "latitude": -8.85221135899087,
+    "longitude": 159.95904283092293
+  },
+  "SLB": {
+    "name": "Solomon Islands",
+    "latitude": -8.85221135899087,
+    "longitude": 159.95904283092293
+  },
+  "Sierra Leone": {
+    "name": "Sierra Leone",
+    "latitude": 8.52945894508774,
+    "longitude": -11.795406332811853
+  },
+  "SLE": {
+    "name": "Sierra Leone",
+    "latitude": 8.52945894508774,
+    "longitude": -11.795406332811853
+  },
+  "El Salvador": {
+    "name": "El Salvador",
+    "latitude": 13.726547454680786,
+    "longitude": -88.87223500994423
+  },
+  "SLV": {
+    "name": "El Salvador",
+    "latitude": 13.726547454680786,
+    "longitude": -88.87223500994423
+  },
+  "Somaliland": {
+    "name": "Somaliland",
+    "latitude": 9.761284306722755,
+    "longitude": 46.23221841996246
+  },
+  "ABV": {
+    "name": "Somaliland",
+    "latitude": 9.761284306722755,
+    "longitude": 46.23221841996246
+  },
+  "Somalia": {
+    "name": "Somalia",
+    "latitude": 4.741568046634345,
+    "longitude": 45.69956489892194
+  },
+  "SOM": {
+    "name": "Somalia",
+    "latitude": 4.741568046634345,
+    "longitude": 45.69956489892194
+  },
+  "Republic of Serbia": {
+    "name": "Republic of Serbia",
+    "latitude": 44.22290702376976,
+    "longitude": 20.83711249487373
+  },
+  "SRB": {
+    "name": "Republic of Serbia",
+    "latitude": 44.22290702376976,
+    "longitude": 20.83711249487373
+  },
+  "Suriname": {
+    "name": "Suriname",
+    "latitude": 4.119393552785304,
+    "longitude": -55.911544716846116
+  },
+  "SUR": {
+    "name": "Suriname",
+    "latitude": 4.119393552785304,
+    "longitude": -55.911544716846116
+  },
+  "Slovakia": {
+    "name": "Slovakia",
+    "latitude": 48.73323860844185,
+    "longitude": 19.497269319504984
+  },
+  "SVK": {
+    "name": "Slovakia",
+    "latitude": 48.73323860844185,
+    "longitude": 19.497269319504984
+  },
+  "Slovenia": {
+    "name": "Slovenia",
+    "latitude": 46.12586542953088,
+    "longitude": 14.933920549645865
+  },
+  "SVN": {
+    "name": "Slovenia",
+    "latitude": 46.12586542953088,
+    "longitude": 14.933920549645865
+  },
+  "Sweden": {
+    "name": "Sweden",
+    "latitude": 62.41834096092755,
+    "longitude": 16.108935784714692
+  },
+  "SWE": {
+    "name": "Sweden",
+    "latitude": 62.41834096092755,
+    "longitude": 16.108935784714692
+  },
+  "Swaziland": {
+    "name": "Swaziland",
+    "latitude": -26.489158151542288,
+    "longitude": 31.395057893676928
+  },
+  "SWZ": {
+    "name": "Swaziland",
+    "latitude": -26.489158151542288,
+    "longitude": 31.395057893676928
+  },
+  "Syria": {
+    "name": "Syria",
+    "latitude": 35.00830432008149,
+    "longitude": 38.52311639676696
+  },
+  "SYR": {
+    "name": "Syria",
+    "latitude": 35.00830432008149,
+    "longitude": 38.52311639676696
+  },
+  "Chad": {
+    "name": "Chad",
+    "latitude": 15.276276134282451,
+    "longitude": 18.573328297557882
+  },
+  "TCD": {
+    "name": "Chad",
+    "latitude": 15.276276134282451,
+    "longitude": 18.573328297557882
+  },
+  "Togo": {
+    "name": "Togo",
+    "latitude": 8.434912211190023,
+    "longitude": 0.9979004399564972
+  },
+  "TGO": {
+    "name": "Togo",
+    "latitude": 8.434912211190023,
+    "longitude": 0.9979004399564972
+  },
+  "Thailand": {
+    "name": "Thailand",
+    "latitude": 14.980983381518135,
+    "longitude": 101.00279486888171
+  },
+  "THA": {
+    "name": "Thailand",
+    "latitude": 14.980983381518135,
+    "longitude": 101.00279486888171
+  },
+  "Tajikistan": {
+    "name": "Tajikistan",
+    "latitude": 38.58902898760739,
+    "longitude": 71.04828019676103
+  },
+  "TJK": {
+    "name": "Tajikistan",
+    "latitude": 38.58902898760739,
+    "longitude": 71.04828019676103
+  },
+  "Turkmenistan": {
+    "name": "Turkmenistan",
+    "latitude": 39.10215020247245,
+    "longitude": 59.34836818056088
+  },
+  "TKM": {
+    "name": "Turkmenistan",
+    "latitude": 39.10215020247245,
+    "longitude": 59.34836818056088
+  },
+  "East Timor": {
+    "name": "East Timor",
+    "latitude": -8.768219177988742,
+    "longitude": 125.96692248126702
+  },
+  "TLS": {
+    "name": "East Timor",
+    "latitude": -8.768219177988742,
+    "longitude": 125.96692248126702
+  },
+  "Trinidad and Tobago": {
+    "name": "Trinidad and Tobago",
+    "latitude": 10.428272992893323,
+    "longitude": -61.33050527274443
+  },
+  "TTO": {
+    "name": "Trinidad and Tobago",
+    "latitude": 10.428272992893323,
+    "longitude": -61.33050527274443
+  },
+  "Tunisia": {
+    "name": "Tunisia",
+    "latitude": 34.14387521810317,
+    "longitude": 9.538545230138995
+  },
+  "TUN": {
+    "name": "Tunisia",
+    "latitude": 34.14387521810317,
+    "longitude": 9.538545230138995
+  },
+  "Turkey": {
+    "name": "Turkey",
+    "latitude": 39.145067135373296,
+    "longitude": 35.117216674959884
+  },
+  "TUR": {
+    "name": "Turkey",
+    "latitude": 39.145067135373296,
+    "longitude": 35.117216674959884
+  },
+  "Taiwan": {
+    "name": "Taiwan",
+    "latitude": 23.738053115426382,
+    "longitude": 120.97150801779382
+  },
+  "TWN": {
+    "name": "Taiwan",
+    "latitude": 23.738053115426382,
+    "longitude": 120.97150801779382
+  },
+  "United Republic of Tanzania": {
+    "name": "United Republic of Tanzania",
+    "latitude": -6.250564518602316,
+    "longitude": 34.741980137743376
+  },
+  "TZA": {
+    "name": "United Republic of Tanzania",
+    "latitude": -6.250564518602316,
+    "longitude": 34.741980137743376
+  },
+  "Uganda": {
+    "name": "Uganda",
+    "latitude": 1.295038766068831,
+    "longitude": 32.357110625834544
+  },
+  "UGA": {
+    "name": "Uganda",
+    "latitude": 1.295038766068831,
+    "longitude": 32.357110625834544
+  },
+  "Ukraine": {
+    "name": "Ukraine",
+    "latitude": 48.998500480529046,
+    "longitude": 31.450152752323035
+  },
+  "UKR": {
+    "name": "Ukraine",
+    "latitude": 48.998500480529046,
+    "longitude": 31.450152752323035
+  },
+  "Uruguay": {
+    "name": "Uruguay",
+    "latitude": -32.77382335946387,
+    "longitude": -56.00999174672187
+  },
+  "URY": {
+    "name": "Uruguay",
+    "latitude": -32.77382335946387,
+    "longitude": -56.00999174672187
+  },
+  "USA": {
+    "name": "USA",
+    "latitude": 44.75598276388495,
+    "longitude": -103.57289821404508
+  },
+  "Uzbekistan": {
+    "name": "Uzbekistan",
+    "latitude": 41.77108699521946,
+    "longitude": 63.36586360367702
+  },
+  "UZB": {
+    "name": "Uzbekistan",
+    "latitude": 41.77108699521946,
+    "longitude": 63.36586360367702
+  },
+  "Venezuela": {
+    "name": "Venezuela",
+    "latitude": 7.16059775233292,
+    "longitude": -66.15277668228816
+  },
+  "VEN": {
+    "name": "Venezuela",
+    "latitude": 7.16059775233292,
+    "longitude": -66.15277668228816
+  },
+  "Vietnam": {
+    "name": "Vietnam",
+    "latitude": 16.55531950518449,
+    "longitude": 106.33295363719809
+  },
+  "VNM": {
+    "name": "Vietnam",
+    "latitude": 16.55531950518449,
+    "longitude": 106.33295363719809
+  },
+  "Vanuatu": {
+    "name": "Vanuatu",
+    "latitude": -15.541400984205943,
+    "longitude": 167.07220617986343
+  },
+  "VUT": {
+    "name": "Vanuatu",
+    "latitude": -15.541400984205943,
+    "longitude": 167.07220617986343
+  },
+  "West Bank": {
+    "name": "West Bank",
+    "latitude": 31.940508446872276,
+    "longitude": 35.27296889981894
+  },
+  "PSE": {
+    "name": "West Bank",
+    "latitude": 31.940508446872276,
+    "longitude": 35.27296889981894
+  },
+  "Yemen": {
+    "name": "Yemen",
+    "latitude": 15.922080628923831,
+    "longitude": 47.5149349572501
+  },
+  "YEM": {
+    "name": "Yemen",
+    "latitude": 15.922080628923831,
+    "longitude": 47.5149349572501
+  },
+  "South Africa": {
+    "name": "South Africa",
+    "latitude": -28.92324391894715,
+    "longitude": 25.157862249366843
+  },
+  "ZAF": {
+    "name": "South Africa",
+    "latitude": -28.92324391894715,
+    "longitude": 25.157862249366843
+  },
+  "Zambia": {
+    "name": "Zambia",
+    "latitude": -13.392944067285647,
+    "longitude": 27.761679735132713
+  },
+  "ZMB": {
+    "name": "Zambia",
+    "latitude": -13.392944067285647,
+    "longitude": 27.761679735132713
+  },
+  "Zimbabwe": {
+    "name": "Zimbabwe",
+    "latitude": -18.900177506071905,
+    "longitude": 29.788939901176818
+  },
+  "ZWE": {
+    "name": "Zimbabwe",
+    "latitude": -18.900177506071905,
+    "longitude": 29.788939901176818
+  }
+}

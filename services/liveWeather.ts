@@ -1,4 +1,6 @@
 import { WeatherData } from '../types';
+import generatedCountryCoordinates from '../data/country-coordinates.json';
+import generatedStateCoordinates from '../data/state-coordinates.json';
 
 export interface LocationCoordinate {
   name: string;
@@ -30,7 +32,7 @@ export interface LiveHeatRisk {
   source: string;
 }
 
-const LOCATION_COORDINATES: Record<string, LocationCoordinate> = {
+const MANUAL_LOCATION_COORDINATES: Record<string, LocationCoordinate> = {
   // Countries
   IND: { name: 'India', latitude: 22.9734, longitude: 78.6569 },
   India: { name: 'India', latitude: 22.9734, longitude: 78.6569 },
@@ -97,6 +99,16 @@ const LOCATION_COORDINATES: Record<string, LocationCoordinate> = {
   'Western Australia': { name: 'Western Australia', latitude: -27.0, longitude: 121.0 },
 };
 
+const GENERATED_LOCATION_COORDINATES: Record<string, LocationCoordinate> = {
+  ...(generatedCountryCoordinates as Record<string, LocationCoordinate>),
+  ...(generatedStateCoordinates as Record<string, LocationCoordinate>),
+};
+
+const LOCATION_COORDINATES: Record<string, LocationCoordinate> = {
+  ...GENERATED_LOCATION_COORDINATES,
+  ...MANUAL_LOCATION_COORDINATES,
+};
+
 const geocodingCache = new Map<string, LocationCoordinate | null>();
 const weatherCache = new Map<string, { data: LiveWeatherResult; expiresAt: number }>();
 const weatherInFlight = new Map<string, Promise<LiveWeatherResult>>();
@@ -140,6 +152,9 @@ export const resolveLocationCoordinate = async (
   ].filter(Boolean) as string[];
 
   for (const query of queryVariants) {
+    const staticVariant = getLocationCoordinate(query);
+    if (staticVariant) return staticVariant;
+
     const cacheKey = `${query}|${countryName || ''}`;
     if (geocodingCache.has(cacheKey)) return geocodingCache.get(cacheKey) || null;
 
@@ -306,7 +321,7 @@ export const fetchLiveWeatherByName = async (
   name: string,
   context?: { state?: string | null; countryId?: string | null }
 ): Promise<LiveWeatherResult | null> => {
-  const coord = getLocationCoordinate(name) || await resolveLocationCoordinate(name, context);
+  const coord = await resolveLocationCoordinate(name, context) || getLocationCoordinate(name);
   if (!coord) return null;
   try {
     return await fetchLiveWeatherCached(coord);

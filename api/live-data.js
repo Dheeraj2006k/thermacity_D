@@ -1,4 +1,7 @@
-const STATIC_LOCATIONS = {
+import generatedCountryCoordinates from '../data/country-coordinates.json' with { type: 'json' };
+import generatedStateCoordinates from '../data/state-coordinates.json' with { type: 'json' };
+
+const STATIC_LOCATION_OVERRIDES = {
   IND: { name: 'India', latitude: 22.9734, longitude: 78.6569 },
   India: { name: 'India', latitude: 22.9734, longitude: 78.6569 },
   USA: { name: 'United States', latitude: 39.8283, longitude: -98.5795 },
@@ -55,6 +58,16 @@ const STATIC_LOCATIONS = {
   Queensland: { name: 'Queensland', latitude: -27.4698, longitude: 153.0251 },
   'South Australia': { name: 'South Australia', latitude: -34.9286, longitude: 138.6010 },
   'Western Australia': { name: 'Western Australia', latitude: -25.2744, longitude: 133.7751 },
+};
+
+const GENERATED_STATIC_LOCATIONS = {
+  ...generatedCountryCoordinates,
+  ...generatedStateCoordinates,
+};
+
+const STATIC_LOCATIONS = {
+  ...GENERATED_STATIC_LOCATIONS,
+  ...STATIC_LOCATION_OVERRIDES,
 };
 
 const MODELED_BASE = {
@@ -131,6 +144,9 @@ const resolveLocationCoordinate = async (id, context) => {
   ].filter(Boolean);
 
   for (const query of queryVariants) {
+    const staticVariant = STATIC_LOCATIONS[query];
+    if (staticVariant) return staticVariant;
+
     const params = new URLSearchParams({ name: query, count: '1', language: 'en', format: 'json' });
     try {
       const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${params.toString()}`);

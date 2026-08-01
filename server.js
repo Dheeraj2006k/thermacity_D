@@ -1,9 +1,11 @@
 import http from 'node:http';
 import { URL } from 'node:url';
+import generatedCountryCoordinates from './data/country-coordinates.json' with { type: 'json' };
+import generatedStateCoordinates from './data/state-coordinates.json' with { type: 'json' };
 
 const DEFAULT_PORT = Number(process.env.PORT || 4000);
 
-const STATIC_LOCATIONS = {
+const STATIC_LOCATION_OVERRIDES = {
   IND: { name: 'India', latitude: 22.9734, longitude: 78.6569 },
   India: { name: 'India', latitude: 22.9734, longitude: 78.6569 },
   USA: { name: 'United States', latitude: 39.8283, longitude: -98.5795 },
@@ -28,6 +30,16 @@ const STATIC_LOCATIONS = {
   Texas: { name: 'Texas', latitude: 31.9686, longitude: -99.9018 },
   'New York': { name: 'New York', latitude: 43.2994, longitude: -74.2179 },
   Florida: { name: 'Florida', latitude: 27.6648, longitude: -81.5158 },
+};
+
+const GENERATED_STATIC_LOCATIONS = {
+  ...generatedCountryCoordinates,
+  ...generatedStateCoordinates,
+};
+
+const STATIC_LOCATIONS = {
+  ...GENERATED_STATIC_LOCATIONS,
+  ...STATIC_LOCATION_OVERRIDES,
 };
 
 const MODELED_BASE = {
@@ -90,6 +102,9 @@ const resolveLocationCoordinate = async (id, context) => {
   ].filter(Boolean);
 
   for (const query of queryVariants) {
+    const staticVariant = STATIC_LOCATIONS[query];
+    if (staticVariant) return staticVariant;
+
     const params = new URLSearchParams({ name: query, count: '1', language: 'en', format: 'json' });
     try {
       const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${params.toString()}`);

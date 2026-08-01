@@ -443,14 +443,11 @@ const WorldMap: React.FC<WorldMapProps> = ({
     }) || [];
     
     // Fetch live weather for each province
-    const provinceNames = filteredProvinces
-      .map((f: any) => f.properties?.name || f.properties?.name_en)
-      .filter(Boolean);
-    
-    provinceNames.forEach((name: string) => {
-      if (liveClimateById[name]) return;
-      
-      fetchLiveWeatherByName(name, { countryId: selectedCountryId })
+    filteredProvinces.forEach((feature: any) => {
+      const name = feature.properties?.name || feature.properties?.name_en;
+      if (!name || liveClimateById[name]) return;
+
+      resolveFeatureLiveWeather(feature, name, name, { countryId: selectedCountryId })
         .then(liveWeather => {
           if (liveWeather) {
             liveWeatherCacheRef.current.set(name, { data: liveWeather, timestamp: Date.now() });
@@ -477,14 +474,11 @@ const WorldMap: React.FC<WorldMapProps> = ({
     }) || [];
     
     // Fetch live weather for each district
-    const districtNames = filteredDistricts
-      .map((f: any) => f.properties?.name || f.properties?.NAME_2 || f.properties?.name_en)
-      .filter(Boolean);
-    
-    districtNames.forEach((name: string) => {
-      if (liveClimateById[name]) return;
-      
-      fetchLiveWeatherByName(name, { state: selectedStateId, countryId: selectedCountryId })
+    filteredDistricts.forEach((feature: any) => {
+      const name = feature.properties?.name || feature.properties?.NAME_2 || feature.properties?.name_en;
+      if (!name || liveClimateById[name]) return;
+
+      resolveFeatureLiveWeather(feature, name, name, { state: selectedStateId, countryId: selectedCountryId })
         .then(liveWeather => {
           if (liveWeather) {
             liveWeatherCacheRef.current.set(name, { data: liveWeather, timestamp: Date.now() });

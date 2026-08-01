@@ -1,0 +1,4772 @@
+{
+  "Western Australia": {
+    "name": "Western Australia",
+    "latitude": -25.32839001330597,
+    "longitude": 122.28089278958633
+  },
+  "Western Australia, Australia": {
+    "name": "Western Australia",
+    "latitude": -25.32839001330597,
+    "longitude": 122.28089278958633
+  },
+  "Western Australia, AUS": {
+    "name": "Western Australia",
+    "latitude": -25.32839001330597,
+    "longitude": 122.28089278958633
+  },
+  "Northern Territory": {
+    "name": "Northern Territory",
+    "latitude": -19.36546679572724,
+    "longitude": 133.3626283995683
+  },
+  "Northern Territory, Australia": {
+    "name": "Northern Territory",
+    "latitude": -19.36546679572724,
+    "longitude": 133.3626283995683
+  },
+  "Northern Territory, AUS": {
+    "name": "Northern Territory",
+    "latitude": -19.36546679572724,
+    "longitude": 133.3626283995683
+  },
+  "South Australia": {
+    "name": "South Australia",
+    "latitude": -30.101087436346184,
+    "longitude": 135.77508318696727
+  },
+  "South Australia, Australia": {
+    "name": "South Australia",
+    "latitude": -30.101087436346184,
+    "longitude": 135.77508318696727
+  },
+  "South Australia, AUS": {
+    "name": "South Australia",
+    "latitude": -30.101087436346184,
+    "longitude": 135.77508318696727
+  },
+  "Queensland": {
+    "name": "Queensland",
+    "latitude": -22.51295832658645,
+    "longitude": 144.4628047026959
+  },
+  "Queensland, Australia": {
+    "name": "Queensland",
+    "latitude": -22.51295832658645,
+    "longitude": 144.4628047026959
+  },
+  "Queensland, AUS": {
+    "name": "Queensland",
+    "latitude": -22.51295832658645,
+    "longitude": 144.4628047026959
+  },
+  "Tasmania": {
+    "name": "Tasmania",
+    "latitude": -41.93541338610333,
+    "longitude": 146.59820884934933
+  },
+  "Tasmania, Australia": {
+    "name": "Tasmania",
+    "latitude": -41.93541338610333,
+    "longitude": 146.59820884934933
+  },
+  "Tasmania, AUS": {
+    "name": "Tasmania",
+    "latitude": -41.93541338610333,
+    "longitude": 146.59820884934933
+  },
+  "Victoria": {
+    "name": "Victoria",
+    "latitude": -36.86373643002921,
+    "longitude": 144.2839560290063
+  },
+  "Victoria, Australia": {
+    "name": "Victoria",
+    "latitude": -36.86373643002921,
+    "longitude": 144.2839560290063
+  },
+  "Victoria, AUS": {
+    "name": "Victoria",
+    "latitude": -36.86373643002921,
+    "longitude": 144.2839560290063
+  },
+  "Australian Capital Territory": {
+    "name": "Australian Capital Territory",
+    "latitude": -35.498631275642595,
+    "longitude": 149.003868210229
+  },
+  "Australian Capital Territory, Australia": {
+    "name": "Australian Capital Territory",
+    "latitude": -35.498631275642595,
+    "longitude": 149.003868210229
+  },
+  "Australian Capital Territory, AUS": {
+    "name": "Australian Capital Territory",
+    "latitude": -35.498631275642595,
+    "longitude": 149.003868210229
+  },
+  "Jervis Bay Territory": {
+    "name": "Jervis Bay Territory",
+    "latitude": -35.15430968467795,
+    "longitude": 150.67317761344347
+  },
+  "Jervis Bay Territory, Australia": {
+    "name": "Jervis Bay Territory",
+    "latitude": -35.15430968467795,
+    "longitude": 150.67317761344347
+  },
+  "Jervis Bay Territory, AUS": {
+    "name": "Jervis Bay Territory",
+    "latitude": -35.15430968467795,
+    "longitude": 150.67317761344347
+  },
+  "New South Wales": {
+    "name": "New South Wales",
+    "latitude": -32.17555183657852,
+    "longitude": 147.03744017185562
+  },
+  "New South Wales, Australia": {
+    "name": "New South Wales",
+    "latitude": -32.17555183657852,
+    "longitude": 147.03744017185562
+  },
+  "New South Wales, AUS": {
+    "name": "New South Wales",
+    "latitude": -32.17555183657852,
+    "longitude": 147.03744017185562
+  },
+  "Acre": {
+    "name": "Acre",
+    "latitude": -9.300697873558835,
+    "longitude": -70.4801394396395
+  },
+  "Acre, Brazil": {
+    "name": "Acre",
+    "latitude": -9.300697873558835,
+    "longitude": -70.4801394396395
+  },
+  "Acre, BRA": {
+    "name": "Acre",
+    "latitude": -9.300697873558835,
+    "longitude": -70.4801394396395
+  },
+  "Rondônia": {
+    "name": "Rondônia",
+    "latitude": -10.914070629907126,
+    "longitude": -62.8506760807572
+  },
+  "Rondônia, Brazil": {
+    "name": "Rondônia",
+    "latitude": -10.914070629907126,
+    "longitude": -62.8506760807572
+  },
+  "Rondônia, BRA": {
+    "name": "Rondônia",
+    "latitude": -10.914070629907126,
+    "longitude": -62.8506760807572
+  },
+  "Roraima": {
+    "name": "Roraima",
+    "latitude": 2.0647367761862165,
+    "longitude": -61.40490173808835
+  },
+  "Roraima, Brazil": {
+    "name": "Roraima",
+    "latitude": 2.0647367761862165,
+    "longitude": -61.40490173808835
+  },
+  "Roraima, BRA": {
+    "name": "Roraima",
+    "latitude": 2.0647367761862165,
+    "longitude": -61.40490173808835
+  },
+  "Amazonas": {
+    "name": "Amazonas",
+    "latitude": -4.185476937029157,
+    "longitude": -64.71461705620868
+  },
+  "Amazonas, Brazil": {
+    "name": "Amazonas",
+    "latitude": -4.185476937029157,
+    "longitude": -64.71461705620868
+  },
+  "Amazonas, BRA": {
+    "name": "Amazonas",
+    "latitude": -4.185476937029157,
+    "longitude": -64.71461705620868
+  },
+  "Pará": {
+    "name": "Pará",
+    "latitude": -4.048762285426339,
+    "longitude": -53.141575601596564
+  },
+  "Pará, Brazil": {
+    "name": "Pará",
+    "latitude": -4.048762285426339,
+    "longitude": -53.141575601596564
+  },
+  "Pará, BRA": {
+    "name": "Pará",
+    "latitude": -4.048762285426339,
+    "longitude": -53.141575601596564
+  },
+  "Mato Grosso do Sul": {
+    "name": "Mato Grosso do Sul",
+    "latitude": -20.32481398698307,
+    "longitude": -54.84886846284732
+  },
+  "Mato Grosso do Sul, Brazil": {
+    "name": "Mato Grosso do Sul",
+    "latitude": -20.32481398698307,
+    "longitude": -54.84886846284732
+  },
+  "Mato Grosso do Sul, BRA": {
+    "name": "Mato Grosso do Sul",
+    "latitude": -20.32481398698307,
+    "longitude": -54.84886846284732
+  },
+  "Amapá": {
+    "name": "Amapá",
+    "latitude": 1.4574148148728845,
+    "longitude": -51.974060710876714
+  },
+  "Amapá, Brazil": {
+    "name": "Amapá",
+    "latitude": 1.4574148148728845,
+    "longitude": -51.974060710876714
+  },
+  "Amapá, BRA": {
+    "name": "Amapá",
+    "latitude": 1.4574148148728845,
+    "longitude": -51.974060710876714
+  },
+  "Mato Grosso": {
+    "name": "Mato Grosso",
+    "latitude": -12.955156750000132,
+    "longitude": -55.93269613668369
+  },
+  "Mato Grosso, Brazil": {
+    "name": "Mato Grosso",
+    "latitude": -12.955156750000132,
+    "longitude": -55.93269613668369
+  },
+  "Mato Grosso, BRA": {
+    "name": "Mato Grosso",
+    "latitude": -12.955156750000132,
+    "longitude": -55.93269613668369
+  },
+  "Paraná": {
+    "name": "Paraná",
+    "latitude": -24.631918635053765,
+    "longitude": -51.63558074136923
+  },
+  "Paraná, Brazil": {
+    "name": "Paraná",
+    "latitude": -24.631918635053765,
+    "longitude": -51.63558074136923
+  },
+  "Paraná, BRA": {
+    "name": "Paraná",
+    "latitude": -24.631918635053765,
+    "longitude": -51.63558074136923
+  },
+  "Distrito Federal": {
+    "name": "Distrito Federal",
+    "latitude": -15.770666200095407,
+    "longitude": -47.78727362979404
+  },
+  "Federal": {
+    "name": "Distrito Federal",
+    "latitude": -15.770666200095407,
+    "longitude": -47.78727362979404
+  },
+  "Distrito Federal, Brazil": {
+    "name": "Distrito Federal",
+    "latitude": -15.770666200095407,
+    "longitude": -47.78727362979404
+  },
+  "Distrito Federal, BRA": {
+    "name": "Distrito Federal",
+    "latitude": -15.770666200095407,
+    "longitude": -47.78727362979404
+  },
+  "Goiás": {
+    "name": "Goiás",
+    "latitude": -16.014804118800296,
+    "longitude": -49.591896531142844
+  },
+  "Goiás, Brazil": {
+    "name": "Goiás",
+    "latitude": -16.014804118800296,
+    "longitude": -49.591896531142844
+  },
+  "Goiás, BRA": {
+    "name": "Goiás",
+    "latitude": -16.014804118800296,
+    "longitude": -49.591896531142844
+  },
+  "Tocantins": {
+    "name": "Tocantins",
+    "latitude": -10.135534178270388,
+    "longitude": -48.32422283388686
+  },
+  "Tocantins, Brazil": {
+    "name": "Tocantins",
+    "latitude": -10.135534178270388,
+    "longitude": -48.32422283388686
+  },
+  "Tocantins, BRA": {
+    "name": "Tocantins",
+    "latitude": -10.135534178270388,
+    "longitude": -48.32422283388686
+  },
+  "São Paulo": {
+    "name": "São Paulo",
+    "latitude": -22.26225927573731,
+    "longitude": -48.744979733691856
+  },
+  "São Paulo, Brazil": {
+    "name": "São Paulo",
+    "latitude": -22.26225927573731,
+    "longitude": -48.744979733691856
+  },
+  "São Paulo, BRA": {
+    "name": "São Paulo",
+    "latitude": -22.26225927573731,
+    "longitude": -48.744979733691856
+  },
+  "Maranhão": {
+    "name": "Maranhão",
+    "latitude": -5.099151427670127,
+    "longitude": -45.29139604276957
+  },
+  "Maranhão, Brazil": {
+    "name": "Maranhão",
+    "latitude": -5.099151427670127,
+    "longitude": -45.29139604276957
+  },
+  "Maranhão, BRA": {
+    "name": "Maranhão",
+    "latitude": -5.099151427670127,
+    "longitude": -45.29139604276957
+  },
+  "Rio de Janeiro": {
+    "name": "Rio de Janeiro",
+    "latitude": -22.19439090445196,
+    "longitude": -42.666574628393555
+  },
+  "Rio de Janeiro, Brazil": {
+    "name": "Rio de Janeiro",
+    "latitude": -22.19439090445196,
+    "longitude": -42.666574628393555
+  },
+  "Rio de Janeiro, BRA": {
+    "name": "Rio de Janeiro",
+    "latitude": -22.19439090445196,
+    "longitude": -42.666574628393555
+  },
+  "Piauí": {
+    "name": "Piauí",
+    "latitude": -7.404878669512231,
+    "longitude": -42.98111262020689
+  },
+  "Piauí, Brazil": {
+    "name": "Piauí",
+    "latitude": -7.404878669512231,
+    "longitude": -42.98111262020689
+  },
+  "Piauí, BRA": {
+    "name": "Piauí",
+    "latitude": -7.404878669512231,
+    "longitude": -42.98111262020689
+  },
+  "Minas Gerais": {
+    "name": "Minas Gerais",
+    "latitude": -18.441834891507835,
+    "longitude": -44.66534604389747
+  },
+  "Minas Gerais, Brazil": {
+    "name": "Minas Gerais",
+    "latitude": -18.441834891507835,
+    "longitude": -44.66534604389747
+  },
+  "Minas Gerais, BRA": {
+    "name": "Minas Gerais",
+    "latitude": -18.441834891507835,
+    "longitude": -44.66534604389747
+  },
+  "Espírito Santo": {
+    "name": "Espírito Santo",
+    "latitude": -19.563132791768464,
+    "longitude": -40.66319104966585
+  },
+  "Espírito Santo, Brazil": {
+    "name": "Espírito Santo",
+    "latitude": -19.563132791768464,
+    "longitude": -40.66319104966585
+  },
+  "Espírito Santo, BRA": {
+    "name": "Espírito Santo",
+    "latitude": -19.563132791768464,
+    "longitude": -40.66319104966585
+  },
+  "Bahia": {
+    "name": "Bahia",
+    "latitude": -12.468307254498852,
+    "longitude": -41.70448156401345
+  },
+  "Bahia, Brazil": {
+    "name": "Bahia",
+    "latitude": -12.468307254498852,
+    "longitude": -41.70448156401345
+  },
+  "Bahia, BRA": {
+    "name": "Bahia",
+    "latitude": -12.468307254498852,
+    "longitude": -41.70448156401345
+  },
+  "Ceará": {
+    "name": "Ceará",
+    "latitude": -5.096369252788719,
+    "longitude": -39.62622053054268
+  },
+  "Ceará, Brazil": {
+    "name": "Ceará",
+    "latitude": -5.096369252788719,
+    "longitude": -39.62622053054268
+  },
+  "Ceará, BRA": {
+    "name": "Ceará",
+    "latitude": -5.096369252788719,
+    "longitude": -39.62622053054268
+  },
+  "Sergipe": {
+    "name": "Sergipe",
+    "latitude": -10.576520596483018,
+    "longitude": -37.444453792308956
+  },
+  "Sergipe, Brazil": {
+    "name": "Sergipe",
+    "latitude": -10.576520596483018,
+    "longitude": -37.444453792308956
+  },
+  "Sergipe, BRA": {
+    "name": "Sergipe",
+    "latitude": -10.576520596483018,
+    "longitude": -37.444453792308956
+  },
+  "Alagoas": {
+    "name": "Alagoas",
+    "latitude": -9.516351328389488,
+    "longitude": -36.618629898092735
+  },
+  "Alagoas, Brazil": {
+    "name": "Alagoas",
+    "latitude": -9.516351328389488,
+    "longitude": -36.618629898092735
+  },
+  "Alagoas, BRA": {
+    "name": "Alagoas",
+    "latitude": -9.516351328389488,
+    "longitude": -36.618629898092735
+  },
+  "Rio Grande do Norte": {
+    "name": "Rio Grande do Norte",
+    "latitude": -5.839403932996789,
+    "longitude": -36.68217452859891
+  },
+  "Rio Grande do Norte, Brazil": {
+    "name": "Rio Grande do Norte",
+    "latitude": -5.839403932996789,
+    "longitude": -36.68217452859891
+  },
+  "Rio Grande do Norte, BRA": {
+    "name": "Rio Grande do Norte",
+    "latitude": -5.839403932996789,
+    "longitude": -36.68217452859891
+  },
+  "Pernambuco": {
+    "name": "Pernambuco",
+    "latitude": -8.334908173765042,
+    "longitude": -37.998648909890804
+  },
+  "Pernambuco, Brazil": {
+    "name": "Pernambuco",
+    "latitude": -8.334908173765042,
+    "longitude": -37.998648909890804
+  },
+  "Pernambuco, BRA": {
+    "name": "Pernambuco",
+    "latitude": -8.334908173765042,
+    "longitude": -37.998648909890804
+  },
+  "Paraíba": {
+    "name": "Paraíba",
+    "latitude": -7.118533501045822,
+    "longitude": -36.82581142652073
+  },
+  "Paraíba, Brazil": {
+    "name": "Paraíba",
+    "latitude": -7.118533501045822,
+    "longitude": -36.82581142652073
+  },
+  "Paraíba, BRA": {
+    "name": "Paraíba",
+    "latitude": -7.118533501045822,
+    "longitude": -36.82581142652073
+  },
+  "Santa Catarina": {
+    "name": "Santa Catarina",
+    "latitude": -27.250137194920345,
+    "longitude": -50.49400614887664
+  },
+  "Santa Catarina, Brazil": {
+    "name": "Santa Catarina",
+    "latitude": -27.250137194920345,
+    "longitude": -50.49400614887664
+  },
+  "Santa Catarina, BRA": {
+    "name": "Santa Catarina",
+    "latitude": -27.250137194920345,
+    "longitude": -50.49400614887664
+  },
+  "Rio Grande do Sul": {
+    "name": "Rio Grande do Sul",
+    "latitude": -29.727228001617785,
+    "longitude": -53.31852621532718
+  },
+  "Rio Grande do Sul, Brazil": {
+    "name": "Rio Grande do Sul",
+    "latitude": -29.727228001617785,
+    "longitude": -53.31852621532718
+  },
+  "Rio Grande do Sul, BRA": {
+    "name": "Rio Grande do Sul",
+    "latitude": -29.727228001617785,
+    "longitude": -53.31852621532718
+  },
+  "Alberta": {
+    "name": "Alberta",
+    "latitude": 54.98403764695814,
+    "longitude": -114.40386886704813
+  },
+  "Alberta, Canada": {
+    "name": "Alberta",
+    "latitude": 54.98403764695814,
+    "longitude": -114.40386886704813
+  },
+  "Alberta, CAN": {
+    "name": "Alberta",
+    "latitude": 54.98403764695814,
+    "longitude": -114.40386886704813
+  },
+  "British Columbia": {
+    "name": "British Columbia",
+    "latitude": 54.57747558236377,
+    "longitude": -124.34171983299736
+  },
+  "British Columbia, Canada": {
+    "name": "British Columbia",
+    "latitude": 54.57747558236377,
+    "longitude": -124.34171983299736
+  },
+  "British Columbia, CAN": {
+    "name": "British Columbia",
+    "latitude": 54.57747558236377,
+    "longitude": -124.34171983299736
+  },
+  "Manitoba": {
+    "name": "Manitoba",
+    "latitude": 54.732789139839284,
+    "longitude": -97.49632820657833
+  },
+  "Manitoba, Canada": {
+    "name": "Manitoba",
+    "latitude": 54.732789139839284,
+    "longitude": -97.49632820657833
+  },
+  "Manitoba, CAN": {
+    "name": "Manitoba",
+    "latitude": 54.732789139839284,
+    "longitude": -97.49632820657833
+  },
+  "New Brunswick": {
+    "name": "New Brunswick",
+    "latitude": 46.624188096949524,
+    "longitude": -66.37854818292584
+  },
+  "New Brunswick, Canada": {
+    "name": "New Brunswick",
+    "latitude": 46.624188096949524,
+    "longitude": -66.37854818292584
+  },
+  "New Brunswick, CAN": {
+    "name": "New Brunswick",
+    "latitude": 46.624188096949524,
+    "longitude": -66.37854818292584
+  },
+  "Newfoundland and Labrador": {
+    "name": "Newfoundland and Labrador",
+    "latitude": 52.73527492570721,
+    "longitude": -60.12505905740539
+  },
+  "Newfoundland and Labrador, Canada": {
+    "name": "Newfoundland and Labrador",
+    "latitude": 52.73527492570721,
+    "longitude": -60.12505905740539
+  },
+  "Newfoundland and Labrador, CAN": {
+    "name": "Newfoundland and Labrador",
+    "latitude": 52.73527492570721,
+    "longitude": -60.12505905740539
+  },
+  "Nova Scotia": {
+    "name": "Nova Scotia",
+    "latitude": 45.155797114590165,
+    "longitude": -63.35825905404087
+  },
+  "Nova Scotia, Canada": {
+    "name": "Nova Scotia",
+    "latitude": 45.155797114590165,
+    "longitude": -63.35825905404087
+  },
+  "Nova Scotia, CAN": {
+    "name": "Nova Scotia",
+    "latitude": 45.155797114590165,
+    "longitude": -63.35825905404087
+  },
+  "Northwest Territories": {
+    "name": "Northwest Territories",
+    "latitude": 65.72995552427417,
+    "longitude": -118.4508895972154
+  },
+  "Northwest Territories, Canada": {
+    "name": "Northwest Territories",
+    "latitude": 65.72995552427417,
+    "longitude": -118.4508895972154
+  },
+  "Northwest Territories, CAN": {
+    "name": "Northwest Territories",
+    "latitude": 65.72995552427417,
+    "longitude": -118.4508895972154
+  },
+  "Nunavut": {
+    "name": "Nunavut",
+    "latitude": 69.65864977645974,
+    "longitude": -90.45293216445009
+  },
+  "Nunavut, Canada": {
+    "name": "Nunavut",
+    "latitude": 69.65864977645974,
+    "longitude": -90.45293216445009
+  },
+  "Nunavut, CAN": {
+    "name": "Nunavut",
+    "latitude": 69.65864977645974,
+    "longitude": -90.45293216445009
+  },
+  "Ontario": {
+    "name": "Ontario",
+    "latitude": 49.93307909668469,
+    "longitude": -85.4460181633017
+  },
+  "Ontario, Canada": {
+    "name": "Ontario",
+    "latitude": 49.93307909668469,
+    "longitude": -85.4460181633017
+  },
+  "Ontario, CAN": {
+    "name": "Ontario",
+    "latitude": 49.93307909668469,
+    "longitude": -85.4460181633017
+  },
+  "Prince Edward Island": {
+    "name": "Prince Edward Island",
+    "latitude": 46.40089270297758,
+    "longitude": -63.23623342224493
+  },
+  "Prince Edward Island, Canada": {
+    "name": "Prince Edward Island",
+    "latitude": 46.40089270297758,
+    "longitude": -63.23623342224493
+  },
+  "Prince Edward Island, CAN": {
+    "name": "Prince Edward Island",
+    "latitude": 46.40089270297758,
+    "longitude": -63.23623342224493
+  },
+  "Québec": {
+    "name": "Québec",
+    "latitude": 53.03033574424682,
+    "longitude": -71.76702442801977
+  },
+  "Quebec": {
+    "name": "Québec",
+    "latitude": 53.03033574424682,
+    "longitude": -71.76702442801977
+  },
+  "Québec, Canada": {
+    "name": "Québec",
+    "latitude": 53.03033574424682,
+    "longitude": -71.76702442801977
+  },
+  "Québec, CAN": {
+    "name": "Québec",
+    "latitude": 53.03033574424682,
+    "longitude": -71.76702442801977
+  },
+  "Saskatchewan": {
+    "name": "Saskatchewan",
+    "latitude": 54.194562825459634,
+    "longitude": -105.88332660697735
+  },
+  "Saskatchewan, Canada": {
+    "name": "Saskatchewan",
+    "latitude": 54.194562825459634,
+    "longitude": -105.88332660697735
+  },
+  "Saskatchewan, CAN": {
+    "name": "Saskatchewan",
+    "latitude": 54.194562825459634,
+    "longitude": -105.88332660697735
+  },
+  "Yukon": {
+    "name": "Yukon",
+    "latitude": 63.4629258940244,
+    "longitude": -135.18245001509
+  },
+  "Yukon, Canada": {
+    "name": "Yukon",
+    "latitude": 63.4629258940244,
+    "longitude": -135.18245001509
+  },
+  "Yukon, CAN": {
+    "name": "Yukon",
+    "latitude": 63.4629258940244,
+    "longitude": -135.18245001509
+  },
+  "Alaska": {
+    "name": "Alaska",
+    "latitude": 64.01788877024921,
+    "longitude": -152.3926136051588
+  },
+  "Alaska, United States of America": {
+    "name": "Alaska",
+    "latitude": 64.01788877024921,
+    "longitude": -152.3926136051588
+  },
+  "Alaska, USA": {
+    "name": "Alaska",
+    "latitude": 64.01788877024921,
+    "longitude": -152.3926136051588
+  },
+  "Alabama": {
+    "name": "Alabama",
+    "latitude": 32.78094329986122,
+    "longitude": -86.83313970915951
+  },
+  "Alabama, United States of America": {
+    "name": "Alabama",
+    "latitude": 32.78094329986122,
+    "longitude": -86.83313970915951
+  },
+  "Alabama, USA": {
+    "name": "Alabama",
+    "latitude": 32.78094329986122,
+    "longitude": -86.83313970915951
+  },
+  "Arkansas": {
+    "name": "Arkansas",
+    "latitude": 34.898478300475475,
+    "longitude": -92.44809773714827
+  },
+  "Arkansas, United States of America": {
+    "name": "Arkansas",
+    "latitude": 34.898478300475475,
+    "longitude": -92.44809773714827
+  },
+  "Arkansas, USA": {
+    "name": "Arkansas",
+    "latitude": 34.898478300475475,
+    "longitude": -92.44809773714827
+  },
+  "Arizona": {
+    "name": "Arizona",
+    "latitude": 34.27294283655685,
+    "longitude": -111.65594584265085
+  },
+  "Arizona, United States of America": {
+    "name": "Arizona",
+    "latitude": 34.27294283655685,
+    "longitude": -111.65594584265085
+  },
+  "Arizona, USA": {
+    "name": "Arizona",
+    "latitude": 34.27294283655685,
+    "longitude": -111.65594584265085
+  },
+  "California": {
+    "name": "California",
+    "latitude": 37.17969288269824,
+    "longitude": -119.46352241227126
+  },
+  "California, United States of America": {
+    "name": "California",
+    "latitude": 37.17969288269824,
+    "longitude": -119.46352241227126
+  },
+  "California, USA": {
+    "name": "California",
+    "latitude": 37.17969288269824,
+    "longitude": -119.46352241227126
+  },
+  "Colorado": {
+    "name": "Colorado",
+    "latitude": 38.99897297072569,
+    "longitude": -105.5333074884602
+  },
+  "Colorado, United States of America": {
+    "name": "Colorado",
+    "latitude": 38.99897297072569,
+    "longitude": -105.5333074884602
+  },
+  "Colorado, USA": {
+    "name": "Colorado",
+    "latitude": 38.99897297072569,
+    "longitude": -105.5333074884602
+  },
+  "Connecticut": {
+    "name": "Connecticut",
+    "latitude": 41.62719460937026,
+    "longitude": -72.72631316307267
+  },
+  "Connecticut, United States of America": {
+    "name": "Connecticut",
+    "latitude": 41.62719460937026,
+    "longitude": -72.72631316307267
+  },
+  "Connecticut, USA": {
+    "name": "Connecticut",
+    "latitude": 41.62719460937026,
+    "longitude": -72.72631316307267
+  },
+  "District of Columbia": {
+    "name": "District of Columbia",
+    "latitude": 38.91799859089381,
+    "longitude": -77.01908131219291
+  },
+  "Washington": {
+    "name": "District of Columbia",
+    "latitude": 38.91799859089381,
+    "longitude": -77.01908131219291
+  },
+  "District of Columbia, United States of America": {
+    "name": "District of Columbia",
+    "latitude": 38.91799859089381,
+    "longitude": -77.01908131219291
+  },
+  "District of Columbia, USA": {
+    "name": "District of Columbia",
+    "latitude": 38.91799859089381,
+    "longitude": -77.01908131219291
+  },
+  "Delaware": {
+    "name": "Delaware",
+    "latitude": 38.99262509675151,
+    "longitude": -75.50432169184336
+  },
+  "Delaware, United States of America": {
+    "name": "Delaware",
+    "latitude": 38.99262509675151,
+    "longitude": -75.50432169184336
+  },
+  "Delaware, USA": {
+    "name": "Delaware",
+    "latitude": 38.99262509675151,
+    "longitude": -75.50432169184336
+  },
+  "Florida": {
+    "name": "Florida",
+    "latitude": 28.644424679074465,
+    "longitude": -82.45164174356842
+  },
+  "Florida, United States of America": {
+    "name": "Florida",
+    "latitude": 28.644424679074465,
+    "longitude": -82.45164174356842
+  },
+  "Florida, USA": {
+    "name": "Florida",
+    "latitude": 28.644424679074465,
+    "longitude": -82.45164174356842
+  },
+  "Georgia": {
+    "name": "Georgia",
+    "latitude": 32.64772472736816,
+    "longitude": -83.44638863985989
+  },
+  "Georgia, United States of America": {
+    "name": "Georgia",
+    "latitude": 32.64772472736816,
+    "longitude": -83.44638863985989
+  },
+  "Georgia, USA": {
+    "name": "Georgia",
+    "latitude": 32.64772472736816,
+    "longitude": -83.44638863985989
+  },
+  "Hawaii": {
+    "name": "Hawaii",
+    "latitude": 20.249591263233864,
+    "longitude": -156.31724401862937
+  },
+  "Hawaii, United States of America": {
+    "name": "Hawaii",
+    "latitude": 20.249591263233864,
+    "longitude": -156.31724401862937
+  },
+  "Hawaii, USA": {
+    "name": "Hawaii",
+    "latitude": 20.249591263233864,
+    "longitude": -156.31724401862937
+  },
+  "Iowa": {
+    "name": "Iowa",
+    "latitude": 42.08849720487724,
+    "longitude": -93.4910395717634
+  },
+  "Iowa, United States of America": {
+    "name": "Iowa",
+    "latitude": 42.08849720487724,
+    "longitude": -93.4910395717634
+  },
+  "Iowa, USA": {
+    "name": "Iowa",
+    "latitude": 42.08849720487724,
+    "longitude": -93.4910395717634
+  },
+  "Idaho": {
+    "name": "Idaho",
+    "latitude": 44.35413572842298,
+    "longitude": -114.60533152112558
+  },
+  "Idaho, United States of America": {
+    "name": "Idaho",
+    "latitude": 44.35413572842298,
+    "longitude": -114.60533152112558
+  },
+  "Idaho, USA": {
+    "name": "Idaho",
+    "latitude": 44.35413572842298,
+    "longitude": -114.60533152112558
+  },
+  "Illinois": {
+    "name": "Illinois",
+    "latitude": 40.10124612103857,
+    "longitude": -89.15405636156402
+  },
+  "Illinois, United States of America": {
+    "name": "Illinois",
+    "latitude": 40.10124612103857,
+    "longitude": -89.15405636156402
+  },
+  "Illinois, USA": {
+    "name": "Illinois",
+    "latitude": 40.10124612103857,
+    "longitude": -89.15405636156402
+  },
+  "Indiana": {
+    "name": "Indiana",
+    "latitude": 39.90412456607742,
+    "longitude": -86.28876076356882
+  },
+  "Indiana, United States of America": {
+    "name": "Indiana",
+    "latitude": 39.90412456607742,
+    "longitude": -86.28876076356882
+  },
+  "Indiana, USA": {
+    "name": "Indiana",
+    "latitude": 39.90412456607742,
+    "longitude": -86.28876076356882
+  },
+  "Kansas": {
+    "name": "Kansas",
+    "latitude": 38.49394047117603,
+    "longitude": -98.36725623687505
+  },
+  "Kansas, United States of America": {
+    "name": "Kansas",
+    "latitude": 38.49394047117603,
+    "longitude": -98.36725623687505
+  },
+  "Kansas, USA": {
+    "name": "Kansas",
+    "latitude": 38.49394047117603,
+    "longitude": -98.36725623687505
+  },
+  "Kentucky": {
+    "name": "Kentucky",
+    "latitude": 37.539930219290426,
+    "longitude": -85.29734636440683
+  },
+  "Kentucky, United States of America": {
+    "name": "Kentucky",
+    "latitude": 37.539930219290426,
+    "longitude": -85.29734636440683
+  },
+  "Kentucky, USA": {
+    "name": "Kentucky",
+    "latitude": 37.539930219290426,
+    "longitude": -85.29734636440683
+  },
+  "Louisiana": {
+    "name": "Louisiana",
+    "latitude": 31.07505865887513,
+    "longitude": -92.0022433231512
+  },
+  "Louisiana, United States of America": {
+    "name": "Louisiana",
+    "latitude": 31.07505865887513,
+    "longitude": -92.0022433231512
+  },
+  "Louisiana, USA": {
+    "name": "Louisiana",
+    "latitude": 31.07505865887513,
+    "longitude": -92.0022433231512
+  },
+  "Massachusetts": {
+    "name": "Massachusetts",
+    "latitude": 42.26146512839164,
+    "longitude": -71.7975006516281
+  },
+  "Massachusetts, United States of America": {
+    "name": "Massachusetts",
+    "latitude": 42.26146512839164,
+    "longitude": -71.7975006516281
+  },
+  "Massachusetts, USA": {
+    "name": "Massachusetts",
+    "latitude": 42.26146512839164,
+    "longitude": -71.7975006516281
+  },
+  "Maryland": {
+    "name": "Maryland",
+    "latitude": 39.067057662090896,
+    "longitude": -76.791617193426
+  },
+  "Maryland, United States of America": {
+    "name": "Maryland",
+    "latitude": 39.067057662090896,
+    "longitude": -76.791617193426
+  },
+  "Maryland, USA": {
+    "name": "Maryland",
+    "latitude": 39.067057662090896,
+    "longitude": -76.791617193426
+  },
+  "Maine": {
+    "name": "Maine",
+    "latitude": 45.38814227524065,
+    "longitude": -69.25207228639421
+  },
+  "Maine, United States of America": {
+    "name": "Maine",
+    "latitude": 45.38814227524065,
+    "longitude": -69.25207228639421
+  },
+  "Maine, USA": {
+    "name": "Maine",
+    "latitude": 45.38814227524065,
+    "longitude": -69.25207228639421
+  },
+  "Michigan": {
+    "name": "Michigan",
+    "latitude": 44.837595146442965,
+    "longitude": -85.67382241071796
+  },
+  "Michigan, United States of America": {
+    "name": "Michigan",
+    "latitude": 44.837595146442965,
+    "longitude": -85.67382241071796
+  },
+  "Michigan, USA": {
+    "name": "Michigan",
+    "latitude": 44.837595146442965,
+    "longitude": -85.67382241071796
+  },
+  "Minnesota": {
+    "name": "Minnesota",
+    "latitude": 46.31043916452884,
+    "longitude": -94.19837903450797
+  },
+  "Minnesota, United States of America": {
+    "name": "Minnesota",
+    "latitude": 46.31043916452884,
+    "longitude": -94.19837903450797
+  },
+  "Minnesota, USA": {
+    "name": "Minnesota",
+    "latitude": 46.31043916452884,
+    "longitude": -94.19837903450797
+  },
+  "Missouri": {
+    "name": "Missouri",
+    "latitude": 38.37281887669474,
+    "longitude": -92.47213713491391
+  },
+  "Missouri, United States of America": {
+    "name": "Missouri",
+    "latitude": 38.37281887669474,
+    "longitude": -92.47213713491391
+  },
+  "Missouri, USA": {
+    "name": "Missouri",
+    "latitude": 38.37281887669474,
+    "longitude": -92.47213713491391
+  },
+  "Mississippi": {
+    "name": "Mississippi",
+    "latitude": 32.7493305153926,
+    "longitude": -89.6733005315444
+  },
+  "Mississippi, United States of America": {
+    "name": "Mississippi",
+    "latitude": 32.7493305153926,
+    "longitude": -89.6733005315444
+  },
+  "Mississippi, USA": {
+    "name": "Mississippi",
+    "latitude": 32.7493305153926,
+    "longitude": -89.6733005315444
+  },
+  "Montana": {
+    "name": "Montana",
+    "latitude": 47.05055957141323,
+    "longitude": -109.61303927322898
+  },
+  "Montana, United States of America": {
+    "name": "Montana",
+    "latitude": 47.05055957141323,
+    "longitude": -109.61303927322898
+  },
+  "Montana, USA": {
+    "name": "Montana",
+    "latitude": 47.05055957141323,
+    "longitude": -109.61303927322898
+  },
+  "North Carolina": {
+    "name": "North Carolina",
+    "latitude": 35.57096568115519,
+    "longitude": -79.39744727260927
+  },
+  "North Carolina, United States of America": {
+    "name": "North Carolina",
+    "latitude": 35.57096568115519,
+    "longitude": -79.39744727260927
+  },
+  "North Carolina, USA": {
+    "name": "North Carolina",
+    "latitude": 35.57096568115519,
+    "longitude": -79.39744727260927
+  },
+  "North Dakota": {
+    "name": "North Dakota",
+    "latitude": 47.448721194296084,
+    "longitude": -100.45638689428822
+  },
+  "North Dakota, United States of America": {
+    "name": "North Dakota",
+    "latitude": 47.448721194296084,
+    "longitude": -100.45638689428822
+  },
+  "North Dakota, USA": {
+    "name": "North Dakota",
+    "latitude": 47.448721194296084,
+    "longitude": -100.45638689428822
+  },
+  "Nebraska": {
+    "name": "Nebraska",
+    "latitude": 41.5417723126832,
+    "longitude": -99.77526713105807
+  },
+  "Nebraska, United States of America": {
+    "name": "Nebraska",
+    "latitude": 41.5417723126832,
+    "longitude": -99.77526713105807
+  },
+  "Nebraska, USA": {
+    "name": "Nebraska",
+    "latitude": 41.5417723126832,
+    "longitude": -99.77526713105807
+  },
+  "New Hampshire": {
+    "name": "New Hampshire",
+    "latitude": 43.68207575307206,
+    "longitude": -71.58212522868006
+  },
+  "New Hampshire, United States of America": {
+    "name": "New Hampshire",
+    "latitude": 43.68207575307206,
+    "longitude": -71.58212522868006
+  },
+  "New Hampshire, USA": {
+    "name": "New Hampshire",
+    "latitude": 43.68207575307206,
+    "longitude": -71.58212522868006
+  },
+  "New Jersey": {
+    "name": "New Jersey",
+    "latitude": 40.192661722931796,
+    "longitude": -74.666690946684
+  },
+  "New Jersey, United States of America": {
+    "name": "New Jersey",
+    "latitude": 40.192661722931796,
+    "longitude": -74.666690946684
+  },
+  "New Jersey, USA": {
+    "name": "New Jersey",
+    "latitude": 40.192661722931796,
+    "longitude": -74.666690946684
+  },
+  "New Mexico": {
+    "name": "New Mexico",
+    "latitude": 34.40766643806394,
+    "longitude": -106.11505070504647
+  },
+  "New Mexico, United States of America": {
+    "name": "New Mexico",
+    "latitude": 34.40766643806394,
+    "longitude": -106.11505070504647
+  },
+  "New Mexico, USA": {
+    "name": "New Mexico",
+    "latitude": 34.40766643806394,
+    "longitude": -106.11505070504647
+  },
+  "Nevada": {
+    "name": "Nevada",
+    "latitude": 39.328616386137824,
+    "longitude": -116.62807411205851
+  },
+  "Nevada, United States of America": {
+    "name": "Nevada",
+    "latitude": 39.328616386137824,
+    "longitude": -116.62807411205851
+  },
+  "Nevada, USA": {
+    "name": "Nevada",
+    "latitude": 39.328616386137824,
+    "longitude": -116.62807411205851
+  },
+  "New York": {
+    "name": "New York",
+    "latitude": 42.98728563302214,
+    "longitude": -75.69120468463463
+  },
+  "New York, United States of America": {
+    "name": "New York",
+    "latitude": 42.98728563302214,
+    "longitude": -75.69120468463463
+  },
+  "New York, USA": {
+    "name": "New York",
+    "latitude": 42.98728563302214,
+    "longitude": -75.69120468463463
+  },
+  "Ohio": {
+    "name": "Ohio",
+    "latitude": 40.412569221653506,
+    "longitude": -82.71785124052883
+  },
+  "Ohio, United States of America": {
+    "name": "Ohio",
+    "latitude": 40.412569221653506,
+    "longitude": -82.71785124052883
+  },
+  "Ohio, USA": {
+    "name": "Ohio",
+    "latitude": 40.412569221653506,
+    "longitude": -82.71785124052883
+  },
+  "Oklahoma": {
+    "name": "Oklahoma",
+    "latitude": 35.594524056738884,
+    "longitude": -97.49682485168513
+  },
+  "Oklahoma, United States of America": {
+    "name": "Oklahoma",
+    "latitude": 35.594524056738884,
+    "longitude": -97.49682485168513
+  },
+  "Oklahoma, USA": {
+    "name": "Oklahoma",
+    "latitude": 35.594524056738884,
+    "longitude": -97.49682485168513
+  },
+  "Oregon": {
+    "name": "Oregon",
+    "latitude": 43.93896085604965,
+    "longitude": -120.55116897159164
+  },
+  "Oregon, United States of America": {
+    "name": "Oregon",
+    "latitude": 43.93896085604965,
+    "longitude": -120.55116897159164
+  },
+  "Oregon, USA": {
+    "name": "Oregon",
+    "latitude": 43.93896085604965,
+    "longitude": -120.55116897159164
+  },
+  "Pennsylvania": {
+    "name": "Pennsylvania",
+    "latitude": 40.90384150434812,
+    "longitude": -77.84028797973686
+  },
+  "Pennsylvania, United States of America": {
+    "name": "Pennsylvania",
+    "latitude": 40.90384150434812,
+    "longitude": -77.84028797973686
+  },
+  "Pennsylvania, USA": {
+    "name": "Pennsylvania",
+    "latitude": 40.90384150434812,
+    "longitude": -77.84028797973686
+  },
+  "Rhode Island": {
+    "name": "Rhode Island",
+    "latitude": 41.692685183226075,
+    "longitude": -71.58113649189735
+  },
+  "Rhode Island, United States of America": {
+    "name": "Rhode Island",
+    "latitude": 41.692685183226075,
+    "longitude": -71.58113649189735
+  },
+  "Rhode Island, USA": {
+    "name": "Rhode Island",
+    "latitude": 41.692685183226075,
+    "longitude": -71.58113649189735
+  },
+  "South Carolina": {
+    "name": "South Carolina",
+    "latitude": 33.91770358858675,
+    "longitude": -80.8943912733782
+  },
+  "South Carolina, United States of America": {
+    "name": "South Carolina",
+    "latitude": 33.91770358858675,
+    "longitude": -80.8943912733782
+  },
+  "South Carolina, USA": {
+    "name": "South Carolina",
+    "latitude": 33.91770358858675,
+    "longitude": -80.8943912733782
+  },
+  "South Dakota": {
+    "name": "South Dakota",
+    "latitude": 44.449143626252344,
+    "longitude": -100.21918561614119
+  },
+  "South Dakota, United States of America": {
+    "name": "South Dakota",
+    "latitude": 44.449143626252344,
+    "longitude": -100.21918561614119
+  },
+  "South Dakota, USA": {
+    "name": "South Dakota",
+    "latitude": 44.449143626252344,
+    "longitude": -100.21918561614119
+  },
+  "Tennessee": {
+    "name": "Tennessee",
+    "latitude": 35.86845945316514,
+    "longitude": -86.34660169215996
+  },
+  "Tennessee, United States of America": {
+    "name": "Tennessee",
+    "latitude": 35.86845945316514,
+    "longitude": -86.34660169215996
+  },
+  "Tennessee, USA": {
+    "name": "Tennessee",
+    "latitude": 35.86845945316514,
+    "longitude": -86.34660169215996
+  },
+  "Texas": {
+    "name": "Texas",
+    "latitude": 31.479597096737038,
+    "longitude": -99.32485781010624
+  },
+  "Texas, United States of America": {
+    "name": "Texas",
+    "latitude": 31.479597096737038,
+    "longitude": -99.32485781010624
+  },
+  "Texas, USA": {
+    "name": "Texas",
+    "latitude": 31.479597096737038,
+    "longitude": -99.32485781010624
+  },
+  "Utah": {
+    "name": "Utah",
+    "latitude": 39.3093203274048,
+    "longitude": -111.66604656825902
+  },
+  "Utah, United States of America": {
+    "name": "Utah",
+    "latitude": 39.3093203274048,
+    "longitude": -111.66604656825902
+  },
+  "Utah, USA": {
+    "name": "Utah",
+    "latitude": 39.3093203274048,
+    "longitude": -111.66604656825902
+  },
+  "Virginia": {
+    "name": "Virginia",
+    "latitude": 37.53607019787802,
+    "longitude": -78.84016701984112
+  },
+  "Virginia, United States of America": {
+    "name": "Virginia",
+    "latitude": 37.53607019787802,
+    "longitude": -78.84016701984112
+  },
+  "Virginia, USA": {
+    "name": "Virginia",
+    "latitude": 37.53607019787802,
+    "longitude": -78.84016701984112
+  },
+  "Vermont": {
+    "name": "Vermont",
+    "latitude": 44.07014005182318,
+    "longitude": -72.66974393204144
+  },
+  "Vermont, United States of America": {
+    "name": "Vermont",
+    "latitude": 44.07014005182318,
+    "longitude": -72.66974393204144
+  },
+  "Vermont, USA": {
+    "name": "Vermont",
+    "latitude": 44.07014005182318,
+    "longitude": -72.66974393204144
+  },
+  "Washington, United States of America": {
+    "name": "Washington",
+    "latitude": 47.381319117245496,
+    "longitude": -120.432202389608
+  },
+  "Washington, USA": {
+    "name": "Washington",
+    "latitude": 47.381319117245496,
+    "longitude": -120.432202389608
+  },
+  "Wisconsin": {
+    "name": "Wisconsin",
+    "latitude": 44.63283177866374,
+    "longitude": -89.7138698684475
+  },
+  "Wisconsin, United States of America": {
+    "name": "Wisconsin",
+    "latitude": 44.63283177866374,
+    "longitude": -89.7138698684475
+  },
+  "Wisconsin, USA": {
+    "name": "Wisconsin",
+    "latitude": 44.63283177866374,
+    "longitude": -89.7138698684475
+  },
+  "West Virginia": {
+    "name": "West Virginia",
+    "latitude": 38.645552363909715,
+    "longitude": -80.62117168408638
+  },
+  "West Virginia, United States of America": {
+    "name": "West Virginia",
+    "latitude": 38.645552363909715,
+    "longitude": -80.62117168408638
+  },
+  "West Virginia, USA": {
+    "name": "West Virginia",
+    "latitude": 38.645552363909715,
+    "longitude": -80.62117168408638
+  },
+  "Wyoming": {
+    "name": "Wyoming",
+    "latitude": 42.99653396713337,
+    "longitude": -107.53983436887286
+  },
+  "Wyoming, United States of America": {
+    "name": "Wyoming",
+    "latitude": 42.99653396713337,
+    "longitude": -107.53983436887286
+  },
+  "Wyoming, USA": {
+    "name": "Wyoming",
+    "latitude": 42.99653396713337,
+    "longitude": -107.53983436887286
+  },
+  "Gansu": {
+    "name": "Gansu",
+    "latitude": 37.81163789520549,
+    "longitude": 101.1670614144835
+  },
+  "Gansu, China": {
+    "name": "Gansu",
+    "latitude": 37.81163789520549,
+    "longitude": 101.1670614144835
+  },
+  "Gansu, CHN": {
+    "name": "Gansu",
+    "latitude": 37.81163789520549,
+    "longitude": 101.1670614144835
+  },
+  "Qinghai": {
+    "name": "Qinghai",
+    "latitude": 35.75567225609519,
+    "longitude": 96.00164974680982
+  },
+  "Qinghai, China": {
+    "name": "Qinghai",
+    "latitude": 35.75567225609519,
+    "longitude": 96.00164974680982
+  },
+  "Qinghai, CHN": {
+    "name": "Qinghai",
+    "latitude": 35.75567225609519,
+    "longitude": 96.00164974680982
+  },
+  "Guangxi": {
+    "name": "Guangxi",
+    "latitude": 23.83018994990315,
+    "longitude": 108.77179039119468
+  },
+  "Guangxi, China": {
+    "name": "Guangxi",
+    "latitude": 23.83018994990315,
+    "longitude": 108.77179039119468
+  },
+  "Guangxi, CHN": {
+    "name": "Guangxi",
+    "latitude": 23.83018994990315,
+    "longitude": 108.77179039119468
+  },
+  "Guizhou": {
+    "name": "Guizhou",
+    "latitude": 26.81182815966497,
+    "longitude": 106.86572380367723
+  },
+  "Guizhou, China": {
+    "name": "Guizhou",
+    "latitude": 26.81182815966497,
+    "longitude": 106.86572380367723
+  },
+  "Guizhou, CHN": {
+    "name": "Guizhou",
+    "latitude": 26.81182815966497,
+    "longitude": 106.86572380367723
+  },
+  "Chongqing": {
+    "name": "Chongqing",
+    "latitude": 30.051301880340226,
+    "longitude": 107.84995265798678
+  },
+  "Chongqing, China": {
+    "name": "Chongqing",
+    "latitude": 30.051301880340226,
+    "longitude": 107.84995265798678
+  },
+  "Chongqing, CHN": {
+    "name": "Chongqing",
+    "latitude": 30.051301880340226,
+    "longitude": 107.84995265798678
+  },
+  "Beijing": {
+    "name": "Beijing",
+    "latitude": 40.17221400378212,
+    "longitude": 116.40481136129513
+  },
+  "Beijing, China": {
+    "name": "Beijing",
+    "latitude": 40.17221400378212,
+    "longitude": 116.40481136129513
+  },
+  "Beijing, CHN": {
+    "name": "Beijing",
+    "latitude": 40.17221400378212,
+    "longitude": 116.40481136129513
+  },
+  "Fujian": {
+    "name": "Fujian",
+    "latitude": 26.076346729903005,
+    "longitude": 117.97103912397263
+  },
+  "Fujian, China": {
+    "name": "Fujian",
+    "latitude": 26.076346729903005,
+    "longitude": 117.97103912397263
+  },
+  "Fujian, CHN": {
+    "name": "Fujian",
+    "latitude": 26.076346729903005,
+    "longitude": 117.97103912397263
+  },
+  "Anhui": {
+    "name": "Anhui",
+    "latitude": 31.8062604864579,
+    "longitude": 117.23320780444021
+  },
+  "Anhui, China": {
+    "name": "Anhui",
+    "latitude": 31.8062604864579,
+    "longitude": 117.23320780444021
+  },
+  "Anhui, CHN": {
+    "name": "Anhui",
+    "latitude": 31.8062604864579,
+    "longitude": 117.23320780444021
+  },
+  "Guangdong": {
+    "name": "Guangdong",
+    "latitude": 23.36893222292447,
+    "longitude": 113.40779717602172
+  },
+  "Guangdong, China": {
+    "name": "Guangdong",
+    "latitude": 23.36893222292447,
+    "longitude": 113.40779717602172
+  },
+  "Guangdong, CHN": {
+    "name": "Guangdong",
+    "latitude": 23.36893222292447,
+    "longitude": 113.40779717602172
+  },
+  "Xizang": {
+    "name": "Xizang",
+    "latitude": 31.744426122756376,
+    "longitude": 88.19737545131527
+  },
+  "Tibet": {
+    "name": "Xizang",
+    "latitude": 31.744426122756376,
+    "longitude": 88.19737545131527
+  },
+  "Xizang, China": {
+    "name": "Xizang",
+    "latitude": 31.744426122756376,
+    "longitude": 88.19737545131527
+  },
+  "Xizang, CHN": {
+    "name": "Xizang",
+    "latitude": 31.744426122756376,
+    "longitude": 88.19737545131527
+  },
+  "Sikkim": {
+    "name": "Sikkim",
+    "latitude": 27.570474490778206,
+    "longitude": 88.44589443452135
+  },
+  "Sikkim, India": {
+    "name": "Sikkim",
+    "latitude": 27.570474490778206,
+    "longitude": 88.44589443452135
+  },
+  "Sikkim, IND": {
+    "name": "Sikkim",
+    "latitude": 27.570474490778206,
+    "longitude": 88.44589443452135
+  },
+  "Xinjiang": {
+    "name": "Xinjiang",
+    "latitude": 41.04233317308501,
+    "longitude": 84.98667421855795
+  },
+  "Xinjiang, China": {
+    "name": "Xinjiang",
+    "latitude": 41.04233317308501,
+    "longitude": 84.98667421855795
+  },
+  "Xinjiang, CHN": {
+    "name": "Xinjiang",
+    "latitude": 41.04233317308501,
+    "longitude": 84.98667421855795
+  },
+  "Hainan": {
+    "name": "Hainan",
+    "latitude": 19.19970444747913,
+    "longitude": 109.74025927753476
+  },
+  "Hainan, China": {
+    "name": "Hainan",
+    "latitude": 19.19970444747913,
+    "longitude": 109.74025927753476
+  },
+  "Hainan, CHN": {
+    "name": "Hainan",
+    "latitude": 19.19970444747913,
+    "longitude": 109.74025927753476
+  },
+  "Ningxia": {
+    "name": "Ningxia",
+    "latitude": 37.25706149541352,
+    "longitude": 106.15863046253568
+  },
+  "Ningxia, China": {
+    "name": "Ningxia",
+    "latitude": 37.25706149541352,
+    "longitude": 106.15863046253568
+  },
+  "Ningxia, CHN": {
+    "name": "Ningxia",
+    "latitude": 37.25706149541352,
+    "longitude": 106.15863046253568
+  },
+  "Shaanxi": {
+    "name": "Shaanxi",
+    "latitude": 35.14005887755543,
+    "longitude": 108.83782755255542
+  },
+  "Shaanxi, China": {
+    "name": "Shaanxi",
+    "latitude": 35.14005887755543,
+    "longitude": 108.83782755255542
+  },
+  "Shaanxi, CHN": {
+    "name": "Shaanxi",
+    "latitude": 35.14005887755543,
+    "longitude": 108.83782755255542
+  },
+  "Shanxi": {
+    "name": "Shanxi",
+    "latitude": 37.5433423277835,
+    "longitude": 112.26363454521739
+  },
+  "Shanxi, China": {
+    "name": "Shanxi",
+    "latitude": 37.5433423277835,
+    "longitude": 112.26363454521739
+  },
+  "Shanxi, CHN": {
+    "name": "Shanxi",
+    "latitude": 37.5433423277835,
+    "longitude": 112.26363454521739
+  },
+  "Hubei": {
+    "name": "Hubei",
+    "latitude": 30.98000500981929,
+    "longitude": 112.2747364675269
+  },
+  "Hubei, China": {
+    "name": "Hubei",
+    "latitude": 30.98000500981929,
+    "longitude": 112.2747364675269
+  },
+  "Hubei, CHN": {
+    "name": "Hubei",
+    "latitude": 30.98000500981929,
+    "longitude": 112.2747364675269
+  },
+  "Hunan": {
+    "name": "Hunan",
+    "latitude": 27.604650932153636,
+    "longitude": 111.70392108298248
+  },
+  "Hunan, China": {
+    "name": "Hunan",
+    "latitude": 27.604650932153636,
+    "longitude": 111.70392108298248
+  },
+  "Hunan, CHN": {
+    "name": "Hunan",
+    "latitude": 27.604650932153636,
+    "longitude": 111.70392108298248
+  },
+  "Sichuan": {
+    "name": "Sichuan",
+    "latitude": 30.605331578241884,
+    "longitude": 102.70505781160675
+  },
+  "Sichuan, China": {
+    "name": "Sichuan",
+    "latitude": 30.605331578241884,
+    "longitude": 102.70505781160675
+  },
+  "Sichuan, CHN": {
+    "name": "Sichuan",
+    "latitude": 30.605331578241884,
+    "longitude": 102.70505781160675
+  },
+  "Yunnan": {
+    "name": "Yunnan",
+    "latitude": 24.965297089887134,
+    "longitude": 101.47652631387842
+  },
+  "Yunnan, China": {
+    "name": "Yunnan",
+    "latitude": 24.965297089887134,
+    "longitude": 101.47652631387842
+  },
+  "Yunnan, CHN": {
+    "name": "Yunnan",
+    "latitude": 24.965297089887134,
+    "longitude": 101.47652631387842
+  },
+  "Hebei": {
+    "name": "Hebei",
+    "latitude": 39.524522918845065,
+    "longitude": 116.09359950427054
+  },
+  "Hebei, China": {
+    "name": "Hebei",
+    "latitude": 39.524522918845065,
+    "longitude": 116.09359950427054
+  },
+  "Hebei, CHN": {
+    "name": "Hebei",
+    "latitude": 39.524522918845065,
+    "longitude": 116.09359950427054
+  },
+  "Henan": {
+    "name": "Henan",
+    "latitude": 33.877424536312894,
+    "longitude": 113.60755489109098
+  },
+  "Henan, China": {
+    "name": "Henan",
+    "latitude": 33.877424536312894,
+    "longitude": 113.60755489109098
+  },
+  "Henan, CHN": {
+    "name": "Henan",
+    "latitude": 33.877424536312894,
+    "longitude": 113.60755489109098
+  },
+  "Liaoning": {
+    "name": "Liaoning",
+    "latitude": 41.29879714555048,
+    "longitude": 122.60155065709728
+  },
+  "Liaoning, China": {
+    "name": "Liaoning",
+    "latitude": 41.29879714555048,
+    "longitude": 122.60155065709728
+  },
+  "Liaoning, CHN": {
+    "name": "Liaoning",
+    "latitude": 41.29879714555048,
+    "longitude": 122.60155065709728
+  },
+  "Shandong": {
+    "name": "Shandong",
+    "latitude": 36.35061862462884,
+    "longitude": 118.1330125696354
+  },
+  "Shandong, China": {
+    "name": "Shandong",
+    "latitude": 36.35061862462884,
+    "longitude": 118.1330125696354
+  },
+  "Shandong, CHN": {
+    "name": "Shandong",
+    "latitude": 36.35061862462884,
+    "longitude": 118.1330125696354
+  },
+  "Tianjin": {
+    "name": "Tianjin",
+    "latitude": 39.29863824204504,
+    "longitude": 117.3162458636112
+  },
+  "Tianjin, China": {
+    "name": "Tianjin",
+    "latitude": 39.29863824204504,
+    "longitude": 117.3162458636112
+  },
+  "Tianjin, CHN": {
+    "name": "Tianjin",
+    "latitude": 39.29863824204504,
+    "longitude": 117.3162458636112
+  },
+  "Jiangxi": {
+    "name": "Jiangxi",
+    "latitude": 27.60502478503016,
+    "longitude": 115.70315920751351
+  },
+  "Jiangxi, China": {
+    "name": "Jiangxi",
+    "latitude": 27.60502478503016,
+    "longitude": 115.70315920751351
+  },
+  "Jiangxi, CHN": {
+    "name": "Jiangxi",
+    "latitude": 27.60502478503016,
+    "longitude": 115.70315920751351
+  },
+  "Jiangsu": {
+    "name": "Jiangsu",
+    "latitude": 32.97051253402744,
+    "longitude": 119.45087885530648
+  },
+  "Jiangsu, China": {
+    "name": "Jiangsu",
+    "latitude": 32.97051253402744,
+    "longitude": 119.45087885530648
+  },
+  "Jiangsu, CHN": {
+    "name": "Jiangsu",
+    "latitude": 32.97051253402744,
+    "longitude": 119.45087885530648
+  },
+  "Shanghai": {
+    "name": "Shanghai",
+    "latitude": 31.161504856274505,
+    "longitude": 121.39543580734087
+  },
+  "Shanghai, China": {
+    "name": "Shanghai",
+    "latitude": 31.161504856274505,
+    "longitude": 121.39543580734087
+  },
+  "Shanghai, CHN": {
+    "name": "Shanghai",
+    "latitude": 31.161504856274505,
+    "longitude": 121.39543580734087
+  },
+  "Zhejiang": {
+    "name": "Zhejiang",
+    "latitude": 29.165793722406082,
+    "longitude": 120.04969163970469
+  },
+  "Zhejiang, China": {
+    "name": "Zhejiang",
+    "latitude": 29.165793722406082,
+    "longitude": 120.04969163970469
+  },
+  "Zhejiang, CHN": {
+    "name": "Zhejiang",
+    "latitude": 29.165793722406082,
+    "longitude": 120.04969163970469
+  },
+  "Jilin": {
+    "name": "Jilin",
+    "latitude": 43.67557615299036,
+    "longitude": 126.2188822002079
+  },
+  "Jilin, China": {
+    "name": "Jilin",
+    "latitude": 43.67557615299036,
+    "longitude": 126.2188822002079
+  },
+  "Jilin, CHN": {
+    "name": "Jilin",
+    "latitude": 43.67557615299036,
+    "longitude": 126.2188822002079
+  },
+  "Inner Mongol": {
+    "name": "Inner Mongol",
+    "latitude": 44.078349154290805,
+    "longitude": 113.18207177699458
+  },
+  "Inner Mongolia": {
+    "name": "Inner Mongol",
+    "latitude": 44.078349154290805,
+    "longitude": 113.18207177699458
+  },
+  "Inner Mongol, China": {
+    "name": "Inner Mongol",
+    "latitude": 44.078349154290805,
+    "longitude": 113.18207177699458
+  },
+  "Inner Mongol, CHN": {
+    "name": "Inner Mongol",
+    "latitude": 44.078349154290805,
+    "longitude": 113.18207177699458
+  },
+  "Heilongjiang": {
+    "name": "Heilongjiang",
+    "latitude": 47.799080954933835,
+    "longitude": 127.89541502550557
+  },
+  "Heilongjiang, China": {
+    "name": "Heilongjiang",
+    "latitude": 47.799080954933835,
+    "longitude": 127.89541502550557
+  },
+  "Heilongjiang, CHN": {
+    "name": "Heilongjiang",
+    "latitude": 47.799080954933835,
+    "longitude": 127.89541502550557
+  },
+  "Aceh": {
+    "name": "Aceh",
+    "latitude": 4.263726281854747,
+    "longitude": 96.89910303403559
+  },
+  "Aceh, Indonesia": {
+    "name": "Aceh",
+    "latitude": 4.263726281854747,
+    "longitude": 96.89910303403559
+  },
+  "Aceh, IDN": {
+    "name": "Aceh",
+    "latitude": 4.263726281854747,
+    "longitude": 96.89910303403559
+  },
+  "Kalimantan Timur": {
+    "name": "Kalimantan Timur",
+    "latitude": 1.3493479372334127,
+    "longitude": 116.37538361085683
+  },
+  "East Kalimantan": {
+    "name": "Kalimantan Timur",
+    "latitude": 1.3493479372334127,
+    "longitude": 116.37538361085683
+  },
+  "Kalimantan Timur, Indonesia": {
+    "name": "Kalimantan Timur",
+    "latitude": 1.3493479372334127,
+    "longitude": 116.37538361085683
+  },
+  "Kalimantan Timur, IDN": {
+    "name": "Kalimantan Timur",
+    "latitude": 1.3493479372334127,
+    "longitude": 116.37538361085683
+  },
+  "Jawa Barat": {
+    "name": "Jawa Barat",
+    "latitude": -6.915783656371976,
+    "longitude": 107.60928079577928
+  },
+  "West Java": {
+    "name": "Jawa Barat",
+    "latitude": -6.915783656371976,
+    "longitude": 107.60928079577928
+  },
+  "Jawa Barat, Indonesia": {
+    "name": "Jawa Barat",
+    "latitude": -6.915783656371976,
+    "longitude": 107.60928079577928
+  },
+  "Jawa Barat, IDN": {
+    "name": "Jawa Barat",
+    "latitude": -6.915783656371976,
+    "longitude": 107.60928079577928
+  },
+  "Jawa Tengah": {
+    "name": "Jawa Tengah",
+    "latitude": -7.270155041683679,
+    "longitude": 110.21270263462091
+  },
+  "Central Java": {
+    "name": "Jawa Tengah",
+    "latitude": -7.270155041683679,
+    "longitude": 110.21270263462091
+  },
+  "Jawa Tengah, Indonesia": {
+    "name": "Jawa Tengah",
+    "latitude": -7.270155041683679,
+    "longitude": 110.21270263462091
+  },
+  "Jawa Tengah, IDN": {
+    "name": "Jawa Tengah",
+    "latitude": -7.270155041683679,
+    "longitude": 110.21270263462091
+  },
+  "Bengkulu": {
+    "name": "Bengkulu",
+    "latitude": -3.5712003018648013,
+    "longitude": 102.37392770307865
+  },
+  "Bengkulu, Indonesia": {
+    "name": "Bengkulu",
+    "latitude": -3.5712003018648013,
+    "longitude": 102.37392770307865
+  },
+  "Bengkulu, IDN": {
+    "name": "Bengkulu",
+    "latitude": -3.5712003018648013,
+    "longitude": 102.37392770307865
+  },
+  "Banten": {
+    "name": "Banten",
+    "latitude": -6.464633114950162,
+    "longitude": 106.10273256273513
+  },
+  "Banten, Indonesia": {
+    "name": "Banten",
+    "latitude": -6.464633114950162,
+    "longitude": 106.10273256273513
+  },
+  "Banten, IDN": {
+    "name": "Banten",
+    "latitude": -6.464633114950162,
+    "longitude": 106.10273256273513
+  },
+  "Jakarta Raya": {
+    "name": "Jakarta Raya",
+    "latitude": -6.198391371558651,
+    "longitude": 106.85099123933902
+  },
+  "Jakarta": {
+    "name": "Jakarta Raya",
+    "latitude": -6.198391371558651,
+    "longitude": 106.85099123933902
+  },
+  "Jakarta Raya, Indonesia": {
+    "name": "Jakarta Raya",
+    "latitude": -6.198391371558651,
+    "longitude": 106.85099123933902
+  },
+  "Jakarta Raya, IDN": {
+    "name": "Jakarta Raya",
+    "latitude": -6.198391371558651,
+    "longitude": 106.85099123933902
+  },
+  "Kalimantan Barat": {
+    "name": "Kalimantan Barat",
+    "latitude": -0.09314814304417017,
+    "longitude": 111.15784582024382
+  },
+  "West Kalimantan": {
+    "name": "Kalimantan Barat",
+    "latitude": -0.09314814304417017,
+    "longitude": 111.15784582024382
+  },
+  "Kalimantan Barat, Indonesia": {
+    "name": "Kalimantan Barat",
+    "latitude": -0.09314814304417017,
+    "longitude": 111.15784582024382
+  },
+  "Kalimantan Barat, IDN": {
+    "name": "Kalimantan Barat",
+    "latitude": -0.09314814304417017,
+    "longitude": 111.15784582024382
+  },
+  "Lampung": {
+    "name": "Lampung",
+    "latitude": -4.91932439373358,
+    "longitude": 105.02586639607766
+  },
+  "Lampung, Indonesia": {
+    "name": "Lampung",
+    "latitude": -4.91932439373358,
+    "longitude": 105.02586639607766
+  },
+  "Lampung, IDN": {
+    "name": "Lampung",
+    "latitude": -4.91932439373358,
+    "longitude": 105.02586639607766
+  },
+  "Sumatera Selatan": {
+    "name": "Sumatera Selatan",
+    "latitude": -3.2364493005117123,
+    "longitude": 104.18390651528202
+  },
+  "South Sumatra": {
+    "name": "Sumatera Selatan",
+    "latitude": -3.2364493005117123,
+    "longitude": 104.18390651528202
+  },
+  "Sumatera Selatan, Indonesia": {
+    "name": "Sumatera Selatan",
+    "latitude": -3.2364493005117123,
+    "longitude": 104.18390651528202
+  },
+  "Sumatera Selatan, IDN": {
+    "name": "Sumatera Selatan",
+    "latitude": -3.2364493005117123,
+    "longitude": 104.18390651528202
+  },
+  "Bangka-Belitung": {
+    "name": "Bangka-Belitung",
+    "latitude": -2.4177861933082605,
+    "longitude": 106.5211765193601
+  },
+  "Bangka Belitung Islands": {
+    "name": "Bangka-Belitung",
+    "latitude": -2.4177861933082605,
+    "longitude": 106.5211765193601
+  },
+  "Bangka-Belitung, Indonesia": {
+    "name": "Bangka-Belitung",
+    "latitude": -2.4177861933082605,
+    "longitude": 106.5211765193601
+  },
+  "Bangka-Belitung, IDN": {
+    "name": "Bangka-Belitung",
+    "latitude": -2.4177861933082605,
+    "longitude": 106.5211765193601
+  },
+  "Bali": {
+    "name": "Bali",
+    "latitude": -8.370483121514724,
+    "longitude": 115.1445650397931
+  },
+  "Bali, Indonesia": {
+    "name": "Bali",
+    "latitude": -8.370483121514724,
+    "longitude": 115.1445650397931
+  },
+  "Bali, IDN": {
+    "name": "Bali",
+    "latitude": -8.370483121514724,
+    "longitude": 115.1445650397931
+  },
+  "Jawa Timur": {
+    "name": "Jawa Timur",
+    "latitude": -7.741531947323212,
+    "longitude": 112.70180894287505
+  },
+  "East Java": {
+    "name": "Jawa Timur",
+    "latitude": -7.741531947323212,
+    "longitude": 112.70180894287505
+  },
+  "Jawa Timur, Indonesia": {
+    "name": "Jawa Timur",
+    "latitude": -7.741531947323212,
+    "longitude": 112.70180894287505
+  },
+  "Jawa Timur, IDN": {
+    "name": "Jawa Timur",
+    "latitude": -7.741531947323212,
+    "longitude": 112.70180894287505
+  },
+  "Kalimantan Selatan": {
+    "name": "Kalimantan Selatan",
+    "latitude": -2.9672483246365013,
+    "longitude": 115.4283187351141
+  },
+  "South Kalimantan": {
+    "name": "Kalimantan Selatan",
+    "latitude": -2.9672483246365013,
+    "longitude": 115.4283187351141
+  },
+  "Kalimantan Selatan, Indonesia": {
+    "name": "Kalimantan Selatan",
+    "latitude": -2.9672483246365013,
+    "longitude": 115.4283187351141
+  },
+  "Kalimantan Selatan, IDN": {
+    "name": "Kalimantan Selatan",
+    "latitude": -2.9672483246365013,
+    "longitude": 115.4283187351141
+  },
+  "Nusa Tenggara Timur": {
+    "name": "Nusa Tenggara Timur",
+    "latitude": -9.281814146507337,
+    "longitude": 122.14541515756432
+  },
+  "East Nusa Tenggara": {
+    "name": "Nusa Tenggara Timur",
+    "latitude": -9.281814146507337,
+    "longitude": 122.14541515756432
+  },
+  "Nusa Tenggara Timur, Indonesia": {
+    "name": "Nusa Tenggara Timur",
+    "latitude": -9.281814146507337,
+    "longitude": 122.14541515756432
+  },
+  "Nusa Tenggara Timur, IDN": {
+    "name": "Nusa Tenggara Timur",
+    "latitude": -9.281814146507337,
+    "longitude": 122.14541515756432
+  },
+  "Sulawesi Selatan": {
+    "name": "Sulawesi Selatan",
+    "latitude": -3.634311196680001,
+    "longitude": 120.17428953341341
+  },
+  "South Sulawesi": {
+    "name": "Sulawesi Selatan",
+    "latitude": -3.634311196680001,
+    "longitude": 120.17428953341341
+  },
+  "Sulawesi Selatan, Indonesia": {
+    "name": "Sulawesi Selatan",
+    "latitude": -3.634311196680001,
+    "longitude": 120.17428953341341
+  },
+  "Sulawesi Selatan, IDN": {
+    "name": "Sulawesi Selatan",
+    "latitude": -3.634311196680001,
+    "longitude": 120.17428953341341
+  },
+  "Sulawesi Barat": {
+    "name": "Sulawesi Barat",
+    "latitude": -2.461558952364216,
+    "longitude": 119.34770881090537
+  },
+  "West Sulawesi": {
+    "name": "Sulawesi Barat",
+    "latitude": -2.461558952364216,
+    "longitude": 119.34770881090537
+  },
+  "Sulawesi Barat, Indonesia": {
+    "name": "Sulawesi Barat",
+    "latitude": -2.461558952364216,
+    "longitude": 119.34770881090537
+  },
+  "Sulawesi Barat, IDN": {
+    "name": "Sulawesi Barat",
+    "latitude": -2.461558952364216,
+    "longitude": 119.34770881090537
+  },
+  "Kepulauan Riau": {
+    "name": "Kepulauan Riau",
+    "latitude": 1.7607177181828182,
+    "longitude": 105.92604260876445
+  },
+  "Riau Islands": {
+    "name": "Kepulauan Riau",
+    "latitude": 1.7607177181828182,
+    "longitude": 105.92604260876445
+  },
+  "Kepulauan Riau, Indonesia": {
+    "name": "Kepulauan Riau",
+    "latitude": 1.7607177181828182,
+    "longitude": 105.92604260876445
+  },
+  "Kepulauan Riau, IDN": {
+    "name": "Kepulauan Riau",
+    "latitude": 1.7607177181828182,
+    "longitude": 105.92604260876445
+  },
+  "Gorontalo": {
+    "name": "Gorontalo",
+    "latitude": 0.6865737437845577,
+    "longitude": 122.35440786426955
+  },
+  "Gorontalo, Indonesia": {
+    "name": "Gorontalo",
+    "latitude": 0.6865737437845577,
+    "longitude": 122.35440786426955
+  },
+  "Gorontalo, IDN": {
+    "name": "Gorontalo",
+    "latitude": 0.6865737437845577,
+    "longitude": 122.35440786426955
+  },
+  "Jambi": {
+    "name": "Jambi",
+    "latitude": -1.6858815569456018,
+    "longitude": 102.75899881075996
+  },
+  "Jambi, Indonesia": {
+    "name": "Jambi",
+    "latitude": -1.6858815569456018,
+    "longitude": 102.75899881075996
+  },
+  "Jambi, IDN": {
+    "name": "Jambi",
+    "latitude": -1.6858815569456018,
+    "longitude": 102.75899881075996
+  },
+  "Kalimantan Tengah": {
+    "name": "Kalimantan Tengah",
+    "latitude": -1.593707886830958,
+    "longitude": 113.42931278143094
+  },
+  "Central Kalimantan": {
+    "name": "Kalimantan Tengah",
+    "latitude": -1.593707886830958,
+    "longitude": 113.42931278143094
+  },
+  "Kalimantan Tengah, Indonesia": {
+    "name": "Kalimantan Tengah",
+    "latitude": -1.593707886830958,
+    "longitude": 113.42931278143094
+  },
+  "Kalimantan Tengah, IDN": {
+    "name": "Kalimantan Tengah",
+    "latitude": -1.593707886830958,
+    "longitude": 113.42931278143094
+  },
+  "Papua Barat": {
+    "name": "Papua Barat",
+    "latitude": -2.0063502335538024,
+    "longitude": 132.9634683679061
+  },
+  "West Papua": {
+    "name": "Papua Barat",
+    "latitude": -2.0063502335538024,
+    "longitude": 132.9634683679061
+  },
+  "Papua Barat, Indonesia": {
+    "name": "Papua Barat",
+    "latitude": -2.0063502335538024,
+    "longitude": 132.9634683679061
+  },
+  "Papua Barat, IDN": {
+    "name": "Papua Barat",
+    "latitude": -2.0063502335538024,
+    "longitude": 132.9634683679061
+  },
+  "Sumatera Utara": {
+    "name": "Sumatera Utara",
+    "latitude": 2.2232861914433486,
+    "longitude": 99.0406916611919
+  },
+  "North Sumatra": {
+    "name": "Sumatera Utara",
+    "latitude": 2.2232861914433486,
+    "longitude": 99.0406916611919
+  },
+  "Sumatera Utara, Indonesia": {
+    "name": "Sumatera Utara",
+    "latitude": 2.2232861914433486,
+    "longitude": 99.0406916611919
+  },
+  "Sumatera Utara, IDN": {
+    "name": "Sumatera Utara",
+    "latitude": 2.2232861914433486,
+    "longitude": 99.0406916611919
+  },
+  "Riau": {
+    "name": "Riau",
+    "latitude": 0.4970520389117879,
+    "longitude": 101.78999325656578
+  },
+  "Riau, Indonesia": {
+    "name": "Riau",
+    "latitude": 0.4970520389117879,
+    "longitude": 101.78999325656578
+  },
+  "Riau, IDN": {
+    "name": "Riau",
+    "latitude": 0.4970520389117879,
+    "longitude": 101.78999325656578
+  },
+  "Sulawesi Utara": {
+    "name": "Sulawesi Utara",
+    "latitude": 1.1613322598123634,
+    "longitude": 124.45176711846992
+  },
+  "North Sulawesi": {
+    "name": "Sulawesi Utara",
+    "latitude": 1.1613322598123634,
+    "longitude": 124.45176711846992
+  },
+  "Sulawesi Utara, Indonesia": {
+    "name": "Sulawesi Utara",
+    "latitude": 1.1613322598123634,
+    "longitude": 124.45176711846992
+  },
+  "Sulawesi Utara, IDN": {
+    "name": "Sulawesi Utara",
+    "latitude": 1.1613322598123634,
+    "longitude": 124.45176711846992
+  },
+  "Maluku Utara": {
+    "name": "Maluku Utara",
+    "latitude": 0.23699501115180888,
+    "longitude": 127.54625532592837
+  },
+  "North Maluku": {
+    "name": "Maluku Utara",
+    "latitude": 0.23699501115180888,
+    "longitude": 127.54625532592837
+  },
+  "Maluku Utara, Indonesia": {
+    "name": "Maluku Utara",
+    "latitude": 0.23699501115180888,
+    "longitude": 127.54625532592837
+  },
+  "Maluku Utara, IDN": {
+    "name": "Maluku Utara",
+    "latitude": 0.23699501115180888,
+    "longitude": 127.54625532592837
+  },
+  "Sumatera Barat": {
+    "name": "Sumatera Barat",
+    "latitude": -0.8258212745520727,
+    "longitude": 100.44215484067458
+  },
+  "West Sumatra": {
+    "name": "Sumatera Barat",
+    "latitude": -0.8258212745520727,
+    "longitude": 100.44215484067458
+  },
+  "Sumatera Barat, Indonesia": {
+    "name": "Sumatera Barat",
+    "latitude": -0.8258212745520727,
+    "longitude": 100.44215484067458
+  },
+  "Sumatera Barat, IDN": {
+    "name": "Sumatera Barat",
+    "latitude": -0.8258212745520727,
+    "longitude": 100.44215484067458
+  },
+  "Yogyakarta": {
+    "name": "Yogyakarta",
+    "latitude": -7.900385615293901,
+    "longitude": 110.45462343873193
+  },
+  "Yogyakarta, Indonesia": {
+    "name": "Yogyakarta",
+    "latitude": -7.900385615293901,
+    "longitude": 110.45462343873193
+  },
+  "Yogyakarta, IDN": {
+    "name": "Yogyakarta",
+    "latitude": -7.900385615293901,
+    "longitude": 110.45462343873193
+  },
+  "Maluku": {
+    "name": "Maluku",
+    "latitude": -4.621616431804249,
+    "longitude": 129.76864457228416
+  },
+  "Maluku, Indonesia": {
+    "name": "Maluku",
+    "latitude": -4.621616431804249,
+    "longitude": 129.76864457228416
+  },
+  "Maluku, IDN": {
+    "name": "Maluku",
+    "latitude": -4.621616431804249,
+    "longitude": 129.76864457228416
+  },
+  "Nusa Tenggara Barat": {
+    "name": "Nusa Tenggara Barat",
+    "latitude": -8.608126866872025,
+    "longitude": 117.49866180026778
+  },
+  "West Nusa Tenggara": {
+    "name": "Nusa Tenggara Barat",
+    "latitude": -8.608126866872025,
+    "longitude": 117.49866180026778
+  },
+  "Nusa Tenggara Barat, Indonesia": {
+    "name": "Nusa Tenggara Barat",
+    "latitude": -8.608126866872025,
+    "longitude": 117.49866180026778
+  },
+  "Nusa Tenggara Barat, IDN": {
+    "name": "Nusa Tenggara Barat",
+    "latitude": -8.608126866872025,
+    "longitude": 117.49866180026778
+  },
+  "Sulawesi Tenggara": {
+    "name": "Sulawesi Tenggara",
+    "latitude": -4.119592347767567,
+    "longitude": 122.06420445851566
+  },
+  "Southeast Sulawesi": {
+    "name": "Sulawesi Tenggara",
+    "latitude": -4.119592347767567,
+    "longitude": 122.06420445851566
+  },
+  "Sulawesi Tenggara, Indonesia": {
+    "name": "Sulawesi Tenggara",
+    "latitude": -4.119592347767567,
+    "longitude": 122.06420445851566
+  },
+  "Sulawesi Tenggara, IDN": {
+    "name": "Sulawesi Tenggara",
+    "latitude": -4.119592347767567,
+    "longitude": 122.06420445851566
+  },
+  "Sulawesi Tengah": {
+    "name": "Sulawesi Tengah",
+    "latitude": -0.9951399182854631,
+    "longitude": 121.19487581463906
+  },
+  "Central Sulawesi": {
+    "name": "Sulawesi Tengah",
+    "latitude": -0.9951399182854631,
+    "longitude": 121.19487581463906
+  },
+  "Sulawesi Tengah, Indonesia": {
+    "name": "Sulawesi Tengah",
+    "latitude": -0.9951399182854631,
+    "longitude": 121.19487581463906
+  },
+  "Sulawesi Tengah, IDN": {
+    "name": "Sulawesi Tengah",
+    "latitude": -0.9951399182854631,
+    "longitude": 121.19487581463906
+  },
+  "Papua": {
+    "name": "Papua",
+    "latitude": -4.624588351602213,
+    "longitude": 138.64785292760286
+  },
+  "Papua, Indonesia": {
+    "name": "Papua",
+    "latitude": -4.624588351602213,
+    "longitude": 138.64785292760286
+  },
+  "Papua, IDN": {
+    "name": "Papua",
+    "latitude": -4.624588351602213,
+    "longitude": 138.64785292760286
+  },
+  "Telangana": {
+    "name": "Telangana",
+    "latitude": 17.794828329309812,
+    "longitude": 79.04823733878617
+  },
+  "Telangana, India": {
+    "name": "Telangana",
+    "latitude": 17.794828329309812,
+    "longitude": 79.04823733878617
+  },
+  "Telangana, IND": {
+    "name": "Telangana",
+    "latitude": 17.794828329309812,
+    "longitude": 79.04823733878617
+  },
+  "Ladakh": {
+    "name": "Ladakh",
+    "latitude": 33.89471448831183,
+    "longitude": 77.618612549629
+  },
+  "Ladakh, India": {
+    "name": "Ladakh",
+    "latitude": 33.89471448831183,
+    "longitude": 77.618612549629
+  },
+  "Ladakh, IND": {
+    "name": "Ladakh",
+    "latitude": 33.89471448831183,
+    "longitude": 77.618612549629
+  },
+  "Chandigarh": {
+    "name": "Chandigarh",
+    "latitude": 30.738621910898097,
+    "longitude": 76.77777300340999
+  },
+  "Chandigarh, India": {
+    "name": "Chandigarh",
+    "latitude": 30.738621910898097,
+    "longitude": 76.77777300340999
+  },
+  "Chandigarh, IND": {
+    "name": "Chandigarh",
+    "latitude": 30.738621910898097,
+    "longitude": 76.77777300340999
+  },
+  "Delhi": {
+    "name": "Delhi",
+    "latitude": 28.659321897483448,
+    "longitude": 77.1093411288434
+  },
+  "Delhi, India": {
+    "name": "Delhi",
+    "latitude": 28.659321897483448,
+    "longitude": 77.1093411288434
+  },
+  "Delhi, IND": {
+    "name": "Delhi",
+    "latitude": 28.659321897483448,
+    "longitude": 77.1093411288434
+  },
+  "Himachal Pradesh": {
+    "name": "Himachal Pradesh",
+    "latitude": 31.93209994560634,
+    "longitude": 77.2247529903071
+  },
+  "Himachal Pradesh, India": {
+    "name": "Himachal Pradesh",
+    "latitude": 31.93209994560634,
+    "longitude": 77.2247529903071
+  },
+  "Himachal Pradesh, IND": {
+    "name": "Himachal Pradesh",
+    "latitude": 31.93209994560634,
+    "longitude": 77.2247529903071
+  },
+  "Haryana": {
+    "name": "Haryana",
+    "latitude": 29.205467714446712,
+    "longitude": 76.33494324656883
+  },
+  "Haryana, India": {
+    "name": "Haryana",
+    "latitude": 29.205467714446712,
+    "longitude": 76.33494324656883
+  },
+  "Haryana, IND": {
+    "name": "Haryana",
+    "latitude": 29.205467714446712,
+    "longitude": 76.33494324656883
+  },
+  "Jammu and Kashmir": {
+    "name": "Jammu and Kashmir",
+    "latitude": 33.554821708655375,
+    "longitude": 75.08338832644598
+  },
+  "Jammu and Kashmir, India": {
+    "name": "Jammu and Kashmir",
+    "latitude": 33.554821708655375,
+    "longitude": 75.08338832644598
+  },
+  "Jammu and Kashmir, IND": {
+    "name": "Jammu and Kashmir",
+    "latitude": 33.554821708655375,
+    "longitude": 75.08338832644598
+  },
+  "Andhra Pradesh": {
+    "name": "Andhra Pradesh",
+    "latitude": 15.716760886430194,
+    "longitude": 79.90126518386718
+  },
+  "Andhra Pradesh, India": {
+    "name": "Andhra Pradesh",
+    "latitude": 15.716760886430194,
+    "longitude": 79.90126518386718
+  },
+  "Andhra Pradesh, IND": {
+    "name": "Andhra Pradesh",
+    "latitude": 15.716760886430194,
+    "longitude": 79.90126518386718
+  },
+  "Kerala": {
+    "name": "Kerala",
+    "latitude": 10.419245027905943,
+    "longitude": 76.42738305137372
+  },
+  "Kerala, India": {
+    "name": "Kerala",
+    "latitude": 10.419245027905943,
+    "longitude": 76.42738305137372
+  },
+  "Kerala, IND": {
+    "name": "Kerala",
+    "latitude": 10.419245027905943,
+    "longitude": 76.42738305137372
+  },
+  "Lakshadweep": {
+    "name": "Lakshadweep",
+    "latitude": 9.429184829036217,
+    "longitude": 72.94998997685977
+  },
+  "Lakshadweep, India": {
+    "name": "Lakshadweep",
+    "latitude": 9.429184829036217,
+    "longitude": 72.94998997685977
+  },
+  "Lakshadweep, IND": {
+    "name": "Lakshadweep",
+    "latitude": 9.429184829036217,
+    "longitude": 72.94998997685977
+  },
+  "Odisha": {
+    "name": "Odisha",
+    "latitude": 20.515118017378654,
+    "longitude": 84.40525991453521
+  },
+  "Odisha, India": {
+    "name": "Odisha",
+    "latitude": 20.515118017378654,
+    "longitude": 84.40525991453521
+  },
+  "Odisha, IND": {
+    "name": "Odisha",
+    "latitude": 20.515118017378654,
+    "longitude": 84.40525991453521
+  },
+  "Dadra and Nagar Haveli and Daman and Diu": {
+    "name": "Dadra and Nagar Haveli and Daman and Diu",
+    "latitude": 20.164774780212966,
+    "longitude": 73.02834945166002
+  },
+  "Dadra and Nagar Haveli and Daman and Diu, India": {
+    "name": "Dadra and Nagar Haveli and Daman and Diu",
+    "latitude": 20.164774780212966,
+    "longitude": 73.02834945166002
+  },
+  "Dadra and Nagar Haveli and Daman and Diu, IND": {
+    "name": "Dadra and Nagar Haveli and Daman and Diu",
+    "latitude": 20.164774780212966,
+    "longitude": 73.02834945166002
+  },
+  "Karnataka": {
+    "name": "Karnataka",
+    "latitude": 14.708431832682415,
+    "longitude": 76.15478409004581
+  },
+  "Karnataka, India": {
+    "name": "Karnataka",
+    "latitude": 14.708431832682415,
+    "longitude": 76.15478409004581
+  },
+  "Karnataka, IND": {
+    "name": "Karnataka",
+    "latitude": 14.708431832682415,
+    "longitude": 76.15478409004581
+  },
+  "Goa": {
+    "name": "Goa",
+    "latitude": 15.34414549737601,
+    "longitude": 74.05265057014577
+  },
+  "Goa, India": {
+    "name": "Goa",
+    "latitude": 15.34414549737601,
+    "longitude": 74.05265057014577
+  },
+  "Goa, IND": {
+    "name": "Goa",
+    "latitude": 15.34414549737601,
+    "longitude": 74.05265057014577
+  },
+  "Andaman and Nicobar": {
+    "name": "Andaman and Nicobar",
+    "latitude": 11.204575729361556,
+    "longitude": 92.96140191327532
+  },
+  "Andaman and Nicobar Islands": {
+    "name": "Andaman and Nicobar",
+    "latitude": 11.204575729361556,
+    "longitude": 92.96140191327532
+  },
+  "Andaman and Nicobar, India": {
+    "name": "Andaman and Nicobar",
+    "latitude": 11.204575729361556,
+    "longitude": 92.96140191327532
+  },
+  "Andaman and Nicobar, IND": {
+    "name": "Andaman and Nicobar",
+    "latitude": 11.204575729361556,
+    "longitude": 92.96140191327532
+  },
+  "Assam": {
+    "name": "Assam",
+    "latitude": 26.359757055442277,
+    "longitude": 92.82422595590721
+  },
+  "Assam, India": {
+    "name": "Assam",
+    "latitude": 26.359757055442277,
+    "longitude": 92.82422595590721
+  },
+  "Assam, IND": {
+    "name": "Assam",
+    "latitude": 26.359757055442277,
+    "longitude": 92.82422595590721
+  },
+  "Manipur": {
+    "name": "Manipur",
+    "latitude": 24.73028206436742,
+    "longitude": 93.85927818070967
+  },
+  "Manipur, India": {
+    "name": "Manipur",
+    "latitude": 24.73028206436742,
+    "longitude": 93.85927818070967
+  },
+  "Manipur, IND": {
+    "name": "Manipur",
+    "latitude": 24.73028206436742,
+    "longitude": 93.85927818070967
+  },
+  "Nagaland": {
+    "name": "Nagaland",
+    "latitude": 26.061815945557417,
+    "longitude": 94.44699665723527
+  },
+  "Nagaland, India": {
+    "name": "Nagaland",
+    "latitude": 26.061815945557417,
+    "longitude": 94.44699665723527
+  },
+  "Nagaland, IND": {
+    "name": "Nagaland",
+    "latitude": 26.061815945557417,
+    "longitude": 94.44699665723527
+  },
+  "Meghalaya": {
+    "name": "Meghalaya",
+    "latitude": 25.539317007940515,
+    "longitude": 91.2845720064478
+  },
+  "Meghalaya, India": {
+    "name": "Meghalaya",
+    "latitude": 25.539317007940515,
+    "longitude": 91.2845720064478
+  },
+  "Meghalaya, IND": {
+    "name": "Meghalaya",
+    "latitude": 25.539317007940515,
+    "longitude": 91.2845720064478
+  },
+  "Punjab": {
+    "name": "Punjab",
+    "latitude": 30.843941780776966,
+    "longitude": 75.404129826637
+  },
+  "Punjab, India": {
+    "name": "Punjab",
+    "latitude": 30.843941780776966,
+    "longitude": 75.404129826637
+  },
+  "Punjab, IND": {
+    "name": "Punjab",
+    "latitude": 30.843941780776966,
+    "longitude": 75.404129826637
+  },
+  "Rajasthan": {
+    "name": "Rajasthan",
+    "latitude": 26.58609416294886,
+    "longitude": 73.83663341098729
+  },
+  "Rajasthan, India": {
+    "name": "Rajasthan",
+    "latitude": 26.58609416294886,
+    "longitude": 73.83663341098729
+  },
+  "Rajasthan, IND": {
+    "name": "Rajasthan",
+    "latitude": 26.58609416294886,
+    "longitude": 73.83663341098729
+  },
+  "Uttar Pradesh": {
+    "name": "Uttar Pradesh",
+    "latitude": 26.931201628804793,
+    "longitude": 80.57029537603393
+  },
+  "Uttar Pradesh, India": {
+    "name": "Uttar Pradesh",
+    "latitude": 26.931201628804793,
+    "longitude": 80.57029537603393
+  },
+  "Uttar Pradesh, IND": {
+    "name": "Uttar Pradesh",
+    "latitude": 26.931201628804793,
+    "longitude": 80.57029537603393
+  },
+  "Uttarakhand": {
+    "name": "Uttarakhand",
+    "latitude": 30.159885971348235,
+    "longitude": 79.20054683769888
+  },
+  "Uttarakhand, India": {
+    "name": "Uttarakhand",
+    "latitude": 30.159885971348235,
+    "longitude": 79.20054683769888
+  },
+  "Uttarakhand, IND": {
+    "name": "Uttarakhand",
+    "latitude": 30.159885971348235,
+    "longitude": 79.20054683769888
+  },
+  "Jharkhand": {
+    "name": "Jharkhand",
+    "latitude": 23.643869631356154,
+    "longitude": 85.52910333651982
+  },
+  "Jharkhand, India": {
+    "name": "Jharkhand",
+    "latitude": 23.643869631356154,
+    "longitude": 85.52910333651982
+  },
+  "Jharkhand, IND": {
+    "name": "Jharkhand",
+    "latitude": 23.643869631356154,
+    "longitude": 85.52910333651982
+  },
+  "West Bengal": {
+    "name": "West Bengal",
+    "latitude": 23.79474413952258,
+    "longitude": 87.95913644994243
+  },
+  "West Bengal, India": {
+    "name": "West Bengal",
+    "latitude": 23.79474413952258,
+    "longitude": 87.95913644994243
+  },
+  "West Bengal, IND": {
+    "name": "West Bengal",
+    "latitude": 23.79474413952258,
+    "longitude": 87.95913644994243
+  },
+  "Bihar": {
+    "name": "Bihar",
+    "latitude": 25.66542604909493,
+    "longitude": 85.60461159263646
+  },
+  "Bihar, India": {
+    "name": "Bihar",
+    "latitude": 25.66542604909493,
+    "longitude": 85.60461159263646
+  },
+  "Bihar, IND": {
+    "name": "Bihar",
+    "latitude": 25.66542604909493,
+    "longitude": 85.60461159263646
+  },
+  "Chhattisgarh": {
+    "name": "Chhattisgarh",
+    "latitude": 21.243557567187533,
+    "longitude": 82.0208711577985
+  },
+  "Chhattisgarh, India": {
+    "name": "Chhattisgarh",
+    "latitude": 21.243557567187533,
+    "longitude": 82.0208711577985
+  },
+  "Chhattisgarh, IND": {
+    "name": "Chhattisgarh",
+    "latitude": 21.243557567187533,
+    "longitude": 82.0208711577985
+  },
+  "Madhya Pradesh": {
+    "name": "Madhya Pradesh",
+    "latitude": 23.54053861532707,
+    "longitude": 78.28616419449027
+  },
+  "Madhya Pradesh, India": {
+    "name": "Madhya Pradesh",
+    "latitude": 23.54053861532707,
+    "longitude": 78.28616419449027
+  },
+  "Madhya Pradesh, IND": {
+    "name": "Madhya Pradesh",
+    "latitude": 23.54053861532707,
+    "longitude": 78.28616419449027
+  },
+  "Puducherry": {
+    "name": "Puducherry",
+    "latitude": 11.341264510569012,
+    "longitude": 79.78251860219441
+  },
+  "Puducherry, India": {
+    "name": "Puducherry",
+    "latitude": 11.341264510569012,
+    "longitude": 79.78251860219441
+  },
+  "Puducherry, IND": {
+    "name": "Puducherry",
+    "latitude": 11.341264510569012,
+    "longitude": 79.78251860219441
+  },
+  "Tamil Nadu": {
+    "name": "Tamil Nadu",
+    "latitude": 11.009625143492087,
+    "longitude": 78.39565573771979
+  },
+  "Tamil Nadu, India": {
+    "name": "Tamil Nadu",
+    "latitude": 11.009625143492087,
+    "longitude": 78.39565573771979
+  },
+  "Tamil Nadu, IND": {
+    "name": "Tamil Nadu",
+    "latitude": 11.009625143492087,
+    "longitude": 78.39565573771979
+  },
+  "Gujarat": {
+    "name": "Gujarat",
+    "latitude": 22.71356444260772,
+    "longitude": 71.56557866115625
+  },
+  "Gujarat, India": {
+    "name": "Gujarat",
+    "latitude": 22.71356444260772,
+    "longitude": 71.56557866115625
+  },
+  "Gujarat, IND": {
+    "name": "Gujarat",
+    "latitude": 22.71356444260772,
+    "longitude": 71.56557866115625
+  },
+  "Arunachal Pradesh": {
+    "name": "Arunachal Pradesh",
+    "latitude": 28.05129865834431,
+    "longitude": 94.64424436634957
+  },
+  "Arunachal Pradesh, India": {
+    "name": "Arunachal Pradesh",
+    "latitude": 28.05129865834431,
+    "longitude": 94.64424436634957
+  },
+  "Arunachal Pradesh, IND": {
+    "name": "Arunachal Pradesh",
+    "latitude": 28.05129865834431,
+    "longitude": 94.64424436634957
+  },
+  "Mizoram": {
+    "name": "Mizoram",
+    "latitude": 23.286063706879755,
+    "longitude": 92.81592513671256
+  },
+  "Mizoram, India": {
+    "name": "Mizoram",
+    "latitude": 23.286063706879755,
+    "longitude": 92.81592513671256
+  },
+  "Mizoram, IND": {
+    "name": "Mizoram",
+    "latitude": 23.286063706879755,
+    "longitude": 92.81592513671256
+  },
+  "Tripura": {
+    "name": "Tripura",
+    "latitude": 23.755984547949094,
+    "longitude": 91.72703793393083
+  },
+  "Tripura, India": {
+    "name": "Tripura",
+    "latitude": 23.755984547949094,
+    "longitude": 91.72703793393083
+  },
+  "Tripura, IND": {
+    "name": "Tripura",
+    "latitude": 23.755984547949094,
+    "longitude": 91.72703793393083
+  },
+  "Tomsk": {
+    "name": "Tomsk",
+    "latitude": 58.504705239661796,
+    "longitude": 82.18892699282043
+  },
+  "Tomsk, Russia": {
+    "name": "Tomsk",
+    "latitude": 58.504705239661796,
+    "longitude": 82.18892699282043
+  },
+  "Tomsk, RUS": {
+    "name": "Tomsk",
+    "latitude": 58.504705239661796,
+    "longitude": 82.18892699282043
+  },
+  "Adygey": {
+    "name": "Adygey",
+    "latitude": 44.56285635865129,
+    "longitude": 39.977200384425835
+  },
+  "Republic of Adygea": {
+    "name": "Adygey",
+    "latitude": 44.56285635865129,
+    "longitude": 39.977200384425835
+  },
+  "Adygey, Russia": {
+    "name": "Adygey",
+    "latitude": 44.56285635865129,
+    "longitude": 39.977200384425835
+  },
+  "Adygey, RUS": {
+    "name": "Adygey",
+    "latitude": 44.56285635865129,
+    "longitude": 39.977200384425835
+  },
+  "Karachay-Cherkess": {
+    "name": "Karachay-Cherkess",
+    "latitude": 43.757608826277036,
+    "longitude": 41.74242933781283
+  },
+  "Karachay-Cherkess Republic": {
+    "name": "Karachay-Cherkess",
+    "latitude": 43.757608826277036,
+    "longitude": 41.74242933781283
+  },
+  "Karachay-Cherkess, Russia": {
+    "name": "Karachay-Cherkess",
+    "latitude": 43.757608826277036,
+    "longitude": 41.74242933781283
+  },
+  "Karachay-Cherkess, RUS": {
+    "name": "Karachay-Cherkess",
+    "latitude": 43.757608826277036,
+    "longitude": 41.74242933781283
+  },
+  "Ingush": {
+    "name": "Ingush",
+    "latitude": 43.177932677307986,
+    "longitude": 44.870876162715234
+  },
+  "Republic of Ingushetia": {
+    "name": "Ingush",
+    "latitude": 43.177932677307986,
+    "longitude": 44.870876162715234
+  },
+  "Ingush, Russia": {
+    "name": "Ingush",
+    "latitude": 43.177932677307986,
+    "longitude": 44.870876162715234
+  },
+  "Ingush, RUS": {
+    "name": "Ingush",
+    "latitude": 43.177932677307986,
+    "longitude": 44.870876162715234
+  },
+  "Kabardin-Balkar": {
+    "name": "Kabardin-Balkar",
+    "latitude": 43.4839639691495,
+    "longitude": 43.3870299040313
+  },
+  "Kabardino-Balkaria": {
+    "name": "Kabardin-Balkar",
+    "latitude": 43.4839639691495,
+    "longitude": 43.3870299040313
+  },
+  "Kabardin-Balkar, Russia": {
+    "name": "Kabardin-Balkar",
+    "latitude": 43.4839639691495,
+    "longitude": 43.3870299040313
+  },
+  "Kabardin-Balkar, RUS": {
+    "name": "Kabardin-Balkar",
+    "latitude": 43.4839639691495,
+    "longitude": 43.3870299040313
+  },
+  "North Ossetia": {
+    "name": "North Ossetia",
+    "latitude": 43.09328728102059,
+    "longitude": 44.26220208381368
+  },
+  "Republic of North Ossetia-Alania": {
+    "name": "North Ossetia",
+    "latitude": 43.09328728102059,
+    "longitude": 44.26220208381368
+  },
+  "North Ossetia, Russia": {
+    "name": "North Ossetia",
+    "latitude": 43.09328728102059,
+    "longitude": 44.26220208381368
+  },
+  "North Ossetia, RUS": {
+    "name": "North Ossetia",
+    "latitude": 43.09328728102059,
+    "longitude": 44.26220208381368
+  },
+  "Stavropol'": {
+    "name": "Stavropol'",
+    "latitude": 44.95101357376739,
+    "longitude": 43.3619583622663
+  },
+  "Stavropol Krai": {
+    "name": "Stavropol'",
+    "latitude": 44.95101357376739,
+    "longitude": 43.3619583622663
+  },
+  "Stavropol', Russia": {
+    "name": "Stavropol'",
+    "latitude": 44.95101357376739,
+    "longitude": 43.3619583622663
+  },
+  "Stavropol', RUS": {
+    "name": "Stavropol'",
+    "latitude": 44.95101357376739,
+    "longitude": 43.3619583622663
+  },
+  "Chukchi Autonomous Okrug": {
+    "name": "Chukchi Autonomous Okrug",
+    "latitude": 66.54774021075437,
+    "longitude": 172.95124884352225
+  },
+  "Chukotka Autonomous Okrug": {
+    "name": "Chukchi Autonomous Okrug",
+    "latitude": 66.54774021075437,
+    "longitude": 172.95124884352225
+  },
+  "Chukchi Autonomous Okrug, Russia": {
+    "name": "Chukchi Autonomous Okrug",
+    "latitude": 66.54774021075437,
+    "longitude": 172.95124884352225
+  },
+  "Chukchi Autonomous Okrug, RUS": {
+    "name": "Chukchi Autonomous Okrug",
+    "latitude": 66.54774021075437,
+    "longitude": 172.95124884352225
+  },
+  "Kaliningrad": {
+    "name": "Kaliningrad",
+    "latitude": 54.723519427827526,
+    "longitude": 21.38441079591875
+  },
+  "Kaliningrad, Russia": {
+    "name": "Kaliningrad",
+    "latitude": 54.723519427827526,
+    "longitude": 21.38441079591875
+  },
+  "Kaliningrad, RUS": {
+    "name": "Kaliningrad",
+    "latitude": 54.723519427827526,
+    "longitude": 21.38441079591875
+  },
+  "Murmansk": {
+    "name": "Murmansk",
+    "latitude": 65.43459424797332,
+    "longitude": 33.8057113269602
+  },
+  "Murmansk, Russia": {
+    "name": "Murmansk",
+    "latitude": 65.43459424797332,
+    "longitude": 33.8057113269602
+  },
+  "Murmansk, RUS": {
+    "name": "Murmansk",
+    "latitude": 65.43459424797332,
+    "longitude": 33.8057113269602
+  },
+  "Novgorod": {
+    "name": "Novgorod",
+    "latitude": 58.30511227340185,
+    "longitude": 32.462042451550396
+  },
+  "Novgorod, Russia": {
+    "name": "Novgorod",
+    "latitude": 58.30511227340185,
+    "longitude": 32.462042451550396
+  },
+  "Novgorod, RUS": {
+    "name": "Novgorod",
+    "latitude": 58.30511227340185,
+    "longitude": 32.462042451550396
+  },
+  "Pskov": {
+    "name": "Pskov",
+    "latitude": 57.209378666110815,
+    "longitude": 29.260174220829278
+  },
+  "Pskov, Russia": {
+    "name": "Pskov",
+    "latitude": 57.209378666110815,
+    "longitude": 29.260174220829278
+  },
+  "Pskov, RUS": {
+    "name": "Pskov",
+    "latitude": 57.209378666110815,
+    "longitude": 29.260174220829278
+  },
+  "Leningrad": {
+    "name": "Leningrad",
+    "latitude": 60.01379577531773,
+    "longitude": 31.687601155599076
+  },
+  "Leningrad, Russia": {
+    "name": "Leningrad",
+    "latitude": 60.01379577531773,
+    "longitude": 31.687601155599076
+  },
+  "Leningrad, RUS": {
+    "name": "Leningrad",
+    "latitude": 60.01379577531773,
+    "longitude": 31.687601155599076
+  },
+  "City of St. Petersburg": {
+    "name": "City of St. Petersburg",
+    "latitude": 59.899935508973265,
+    "longitude": 30.196712431134287
+  },
+  "Saint Petersburg": {
+    "name": "City of St. Petersburg",
+    "latitude": 59.899935508973265,
+    "longitude": 30.196712431134287
+  },
+  "City of St. Petersburg, Russia": {
+    "name": "City of St. Petersburg",
+    "latitude": 59.899935508973265,
+    "longitude": 30.196712431134287
+  },
+  "City of St. Petersburg, RUS": {
+    "name": "City of St. Petersburg",
+    "latitude": 59.899935508973265,
+    "longitude": 30.196712431134287
+  },
+  "Bryansk": {
+    "name": "Bryansk",
+    "latitude": 52.90239514192854,
+    "longitude": 33.40313550933182
+  },
+  "Bryansk, Russia": {
+    "name": "Bryansk",
+    "latitude": 52.90239514192854,
+    "longitude": 33.40313550933182
+  },
+  "Bryansk, RUS": {
+    "name": "Bryansk",
+    "latitude": 52.90239514192854,
+    "longitude": 33.40313550933182
+  },
+  "Smolensk": {
+    "name": "Smolensk",
+    "latitude": 54.94672472899738,
+    "longitude": 32.985155015920796
+  },
+  "Smolensk, Russia": {
+    "name": "Smolensk",
+    "latitude": 54.94672472899738,
+    "longitude": 32.985155015920796
+  },
+  "Smolensk, RUS": {
+    "name": "Smolensk",
+    "latitude": 54.94672472899738,
+    "longitude": 32.985155015920796
+  },
+  "Karelia": {
+    "name": "Karelia",
+    "latitude": 65.10249541269047,
+    "longitude": 35.72135274336634
+  },
+  "Karelia, Russia": {
+    "name": "Karelia",
+    "latitude": 65.10249541269047,
+    "longitude": 35.72135274336634
+  },
+  "Karelia, RUS": {
+    "name": "Karelia",
+    "latitude": 65.10249541269047,
+    "longitude": 35.72135274336634
+  },
+  "Arkhangel'sk": {
+    "name": "Arkhangel'sk",
+    "latitude": 66.2205510125284,
+    "longitude": 45.2189008236391
+  },
+  "Arkhangelsk": {
+    "name": "Arkhangel'sk",
+    "latitude": 66.2205510125284,
+    "longitude": 45.2189008236391
+  },
+  "Arkhangel'sk, Russia": {
+    "name": "Arkhangel'sk",
+    "latitude": 66.2205510125284,
+    "longitude": 45.2189008236391
+  },
+  "Arkhangel'sk, RUS": {
+    "name": "Arkhangel'sk",
+    "latitude": 66.2205510125284,
+    "longitude": 45.2189008236391
+  },
+  "Ivanovo": {
+    "name": "Ivanovo",
+    "latitude": 57.01614175046447,
+    "longitude": 41.692405803897785
+  },
+  "Ivanovo, Russia": {
+    "name": "Ivanovo",
+    "latitude": 57.01614175046447,
+    "longitude": 41.692405803897785
+  },
+  "Ivanovo, RUS": {
+    "name": "Ivanovo",
+    "latitude": 57.01614175046447,
+    "longitude": 41.692405803897785
+  },
+  "Vologda": {
+    "name": "Vologda",
+    "latitude": 59.998079072591324,
+    "longitude": 40.48231807365251
+  },
+  "Vologda, Russia": {
+    "name": "Vologda",
+    "latitude": 59.998079072591324,
+    "longitude": 40.48231807365251
+  },
+  "Vologda, RUS": {
+    "name": "Vologda",
+    "latitude": 59.998079072591324,
+    "longitude": 40.48231807365251
+  },
+  "Kostroma": {
+    "name": "Kostroma",
+    "latitude": 58.463787971503166,
+    "longitude": 43.77184524369877
+  },
+  "Kostroma, Russia": {
+    "name": "Kostroma",
+    "latitude": 58.463787971503166,
+    "longitude": 43.77184524369877
+  },
+  "Kostroma, RUS": {
+    "name": "Kostroma",
+    "latitude": 58.463787971503166,
+    "longitude": 43.77184524369877
+  },
+  "Nizhegorod": {
+    "name": "Nizhegorod",
+    "latitude": 56.27512133780861,
+    "longitude": 44.60374756343139
+  },
+  "Nizhny Novgorod": {
+    "name": "Nizhegorod",
+    "latitude": 56.27512133780861,
+    "longitude": 44.60374756343139
+  },
+  "Nizhegorod, Russia": {
+    "name": "Nizhegorod",
+    "latitude": 56.27512133780861,
+    "longitude": 44.60374756343139
+  },
+  "Nizhegorod, RUS": {
+    "name": "Nizhegorod",
+    "latitude": 56.27512133780861,
+    "longitude": 44.60374756343139
+  },
+  "Tver'": {
+    "name": "Tver'",
+    "latitude": 57.08898095947396,
+    "longitude": 34.676068532256025
+  },
+  "Tver": {
+    "name": "Tver'",
+    "latitude": 57.08898095947396,
+    "longitude": 34.676068532256025
+  },
+  "Tver', Russia": {
+    "name": "Tver'",
+    "latitude": 57.08898095947396,
+    "longitude": 34.676068532256025
+  },
+  "Tver', RUS": {
+    "name": "Tver'",
+    "latitude": 57.08898095947396,
+    "longitude": 34.676068532256025
+  },
+  "Yaroslavl'": {
+    "name": "Yaroslavl'",
+    "latitude": 57.866110804565274,
+    "longitude": 39.13153759499923
+  },
+  "Yaroslavl": {
+    "name": "Yaroslavl'",
+    "latitude": 57.866110804565274,
+    "longitude": 39.13153759499923
+  },
+  "Yaroslavl', Russia": {
+    "name": "Yaroslavl'",
+    "latitude": 57.866110804565274,
+    "longitude": 39.13153759499923
+  },
+  "Yaroslavl', RUS": {
+    "name": "Yaroslavl'",
+    "latitude": 57.866110804565274,
+    "longitude": 39.13153759499923
+  },
+  "Kaluga": {
+    "name": "Kaluga",
+    "latitude": 54.36821939689281,
+    "longitude": 35.43567516222671
+  },
+  "Kaluga, Russia": {
+    "name": "Kaluga",
+    "latitude": 54.36821939689281,
+    "longitude": 35.43567516222671
+  },
+  "Kaluga, RUS": {
+    "name": "Kaluga",
+    "latitude": 54.36821939689281,
+    "longitude": 35.43567516222671
+  },
+  "Kursk": {
+    "name": "Kursk",
+    "latitude": 51.678365483237,
+    "longitude": 36.07308384566226
+  },
+  "Kursk, Russia": {
+    "name": "Kursk",
+    "latitude": 51.678365483237,
+    "longitude": 36.07308384566226
+  },
+  "Kursk, RUS": {
+    "name": "Kursk",
+    "latitude": 51.678365483237,
+    "longitude": 36.07308384566226
+  },
+  "Lipetsk": {
+    "name": "Lipetsk",
+    "latitude": 52.643776021637215,
+    "longitude": 39.13184529412829
+  },
+  "Lipetsk, Russia": {
+    "name": "Lipetsk",
+    "latitude": 52.643776021637215,
+    "longitude": 39.13184529412829
+  },
+  "Lipetsk, RUS": {
+    "name": "Lipetsk",
+    "latitude": 52.643776021637215,
+    "longitude": 39.13184529412829
+  },
+  "Moskovskaya": {
+    "name": "Moskovskaya",
+    "latitude": 55.66556014684591,
+    "longitude": 37.682094920081795
+  },
+  "Moscow": {
+    "name": "Moskovskaya",
+    "latitude": 55.66556014684591,
+    "longitude": 37.682094920081795
+  },
+  "Moskovskaya, Russia": {
+    "name": "Moskovskaya",
+    "latitude": 55.66556014684591,
+    "longitude": 37.682094920081795
+  },
+  "Moskovskaya, RUS": {
+    "name": "Moskovskaya",
+    "latitude": 55.66556014684591,
+    "longitude": 37.682094920081795
+  },
+  "Moskva": {
+    "name": "Moskva",
+    "latitude": 55.481426755354015,
+    "longitude": 37.37796954606401
+  },
+  "Moskva, Russia": {
+    "name": "Moskva",
+    "latitude": 55.481426755354015,
+    "longitude": 37.37796954606401
+  },
+  "Moskva, RUS": {
+    "name": "Moskva",
+    "latitude": 55.481426755354015,
+    "longitude": 37.37796954606401
+  },
+  "Orel": {
+    "name": "Orel",
+    "latitude": 52.78284676839878,
+    "longitude": 36.47849135542318
+  },
+  "Oryol": {
+    "name": "Orel",
+    "latitude": 52.78284676839878,
+    "longitude": 36.47849135542318
+  },
+  "Orel, Russia": {
+    "name": "Orel",
+    "latitude": 52.78284676839878,
+    "longitude": 36.47849135542318
+  },
+  "Orel, RUS": {
+    "name": "Orel",
+    "latitude": 52.78284676839878,
+    "longitude": 36.47849135542318
+  },
+  "Rostov": {
+    "name": "Rostov",
+    "latitude": 47.73639652436085,
+    "longitude": 41.31072787046616
+  },
+  "Rostov, Russia": {
+    "name": "Rostov",
+    "latitude": 47.73639652436085,
+    "longitude": 41.31072787046616
+  },
+  "Rostov, RUS": {
+    "name": "Rostov",
+    "latitude": 47.73639652436085,
+    "longitude": 41.31072787046616
+  },
+  "Tula": {
+    "name": "Tula",
+    "latitude": 53.891218762308796,
+    "longitude": 37.56092804503092
+  },
+  "Tula, Russia": {
+    "name": "Tula",
+    "latitude": 53.891218762308796,
+    "longitude": 37.56092804503092
+  },
+  "Tula, RUS": {
+    "name": "Tula",
+    "latitude": 53.891218762308796,
+    "longitude": 37.56092804503092
+  },
+  "Volgograd": {
+    "name": "Volgograd",
+    "latitude": 49.6076169138134,
+    "longitude": 44.15690497091873
+  },
+  "Volgograd, Russia": {
+    "name": "Volgograd",
+    "latitude": 49.6076169138134,
+    "longitude": 44.15690497091873
+  },
+  "Volgograd, RUS": {
+    "name": "Volgograd",
+    "latitude": 49.6076169138134,
+    "longitude": 44.15690497091873
+  },
+  "Belgorod": {
+    "name": "Belgorod",
+    "latitude": 50.66731971673833,
+    "longitude": 37.480060954152535
+  },
+  "Belgorod, Russia": {
+    "name": "Belgorod",
+    "latitude": 50.66731971673833,
+    "longitude": 37.480060954152535
+  },
+  "Belgorod, RUS": {
+    "name": "Belgorod",
+    "latitude": 50.66731971673833,
+    "longitude": 37.480060954152535
+  },
+  "Krasnodar": {
+    "name": "Krasnodar",
+    "latitude": 45.25134040437818,
+    "longitude": 39.47299739131652
+  },
+  "Krasnodar Krai": {
+    "name": "Krasnodar",
+    "latitude": 45.25134040437818,
+    "longitude": 39.47299739131652
+  },
+  "Krasnodar, Russia": {
+    "name": "Krasnodar",
+    "latitude": 45.25134040437818,
+    "longitude": 39.47299739131652
+  },
+  "Krasnodar, RUS": {
+    "name": "Krasnodar",
+    "latitude": 45.25134040437818,
+    "longitude": 39.47299739131652
+  },
+  "Mordovia": {
+    "name": "Mordovia",
+    "latitude": 54.37342214956839,
+    "longitude": 44.431885531651396
+  },
+  "Republic of Mordovia": {
+    "name": "Mordovia",
+    "latitude": 54.37342214956839,
+    "longitude": 44.431885531651396
+  },
+  "Mordovia, Russia": {
+    "name": "Mordovia",
+    "latitude": 54.37342214956839,
+    "longitude": 44.431885531651396
+  },
+  "Mordovia, RUS": {
+    "name": "Mordovia",
+    "latitude": 54.37342214956839,
+    "longitude": 44.431885531651396
+  },
+  "Penza": {
+    "name": "Penza",
+    "latitude": 53.19476217697608,
+    "longitude": 44.64948206286848
+  },
+  "Penza, Russia": {
+    "name": "Penza",
+    "latitude": 53.19476217697608,
+    "longitude": 44.64948206286848
+  },
+  "Penza, RUS": {
+    "name": "Penza",
+    "latitude": 53.19476217697608,
+    "longitude": 44.64948206286848
+  },
+  "Ryazan'": {
+    "name": "Ryazan'",
+    "latitude": 54.32500857909289,
+    "longitude": 40.612722424827034
+  },
+  "Ryazan": {
+    "name": "Ryazan'",
+    "latitude": 54.32500857909289,
+    "longitude": 40.612722424827034
+  },
+  "Ryazan', Russia": {
+    "name": "Ryazan'",
+    "latitude": 54.32500857909289,
+    "longitude": 40.612722424827034
+  },
+  "Ryazan', RUS": {
+    "name": "Ryazan'",
+    "latitude": 54.32500857909289,
+    "longitude": 40.612722424827034
+  },
+  "Tambov": {
+    "name": "Tambov",
+    "latitude": 52.68197359039348,
+    "longitude": 41.58579353197953
+  },
+  "Tambov, Russia": {
+    "name": "Tambov",
+    "latitude": 52.68197359039348,
+    "longitude": 41.58579353197953
+  },
+  "Tambov, RUS": {
+    "name": "Tambov",
+    "latitude": 52.68197359039348,
+    "longitude": 41.58579353197953
+  },
+  "Vladimir": {
+    "name": "Vladimir",
+    "latitude": 56.01399015948976,
+    "longitude": 40.6643310506342
+  },
+  "Vladimir, Russia": {
+    "name": "Vladimir",
+    "latitude": 56.01399015948976,
+    "longitude": 40.6643310506342
+  },
+  "Vladimir, RUS": {
+    "name": "Vladimir",
+    "latitude": 56.01399015948976,
+    "longitude": 40.6643310506342
+  },
+  "Voronezh": {
+    "name": "Voronezh",
+    "latitude": 50.96655907301932,
+    "longitude": 40.22093596311476
+  },
+  "Voronezh, Russia": {
+    "name": "Voronezh",
+    "latitude": 50.96655907301932,
+    "longitude": 40.22093596311476
+  },
+  "Voronezh, RUS": {
+    "name": "Voronezh",
+    "latitude": 50.96655907301932,
+    "longitude": 40.22093596311476
+  },
+  "Bashkortostan": {
+    "name": "Bashkortostan",
+    "latitude": 54.24702908054923,
+    "longitude": 56.52811211837457
+  },
+  "Bashkortostan, Russia": {
+    "name": "Bashkortostan",
+    "latitude": 54.24702908054923,
+    "longitude": 56.52811211837457
+  },
+  "Bashkortostan, RUS": {
+    "name": "Bashkortostan",
+    "latitude": 54.24702908054923,
+    "longitude": 56.52811211837457
+  },
+  "Chelyabinsk": {
+    "name": "Chelyabinsk",
+    "latitude": 54.429984005263506,
+    "longitude": 60.378053290342436
+  },
+  "Chelyabinsk, Russia": {
+    "name": "Chelyabinsk",
+    "latitude": 54.429984005263506,
+    "longitude": 60.378053290342436
+  },
+  "Chelyabinsk, RUS": {
+    "name": "Chelyabinsk",
+    "latitude": 54.429984005263506,
+    "longitude": 60.378053290342436
+  },
+  "Kurgan": {
+    "name": "Kurgan",
+    "latitude": 55.450628069536876,
+    "longitude": 64.80900891687206
+  },
+  "Kurgan, Russia": {
+    "name": "Kurgan",
+    "latitude": 55.450628069536876,
+    "longitude": 64.80900891687206
+  },
+  "Kurgan, RUS": {
+    "name": "Kurgan",
+    "latitude": 55.450628069536876,
+    "longitude": 64.80900891687206
+  },
+  "Nenets": {
+    "name": "Nenets",
+    "latitude": 67.96509664340333,
+    "longitude": 54.69477852821126
+  },
+  "Nenets Autonomous Okrug": {
+    "name": "Nenets",
+    "latitude": 67.96509664340333,
+    "longitude": 54.69477852821126
+  },
+  "Nenets, Russia": {
+    "name": "Nenets",
+    "latitude": 67.96509664340333,
+    "longitude": 54.69477852821126
+  },
+  "Nenets, RUS": {
+    "name": "Nenets",
+    "latitude": 67.96509664340333,
+    "longitude": 54.69477852821126
+  },
+  "Yamal-Nenets": {
+    "name": "Yamal-Nenets",
+    "latitude": 66.95054489253162,
+    "longitude": 74.78408433855402
+  },
+  "Yamalo-Nenets Autonomous Okrug": {
+    "name": "Yamal-Nenets",
+    "latitude": 66.95054489253162,
+    "longitude": 74.78408433855402
+  },
+  "Yamal-Nenets, Russia": {
+    "name": "Yamal-Nenets",
+    "latitude": 66.95054489253162,
+    "longitude": 74.78408433855402
+  },
+  "Yamal-Nenets, RUS": {
+    "name": "Yamal-Nenets",
+    "latitude": 66.95054489253162,
+    "longitude": 74.78408433855402
+  },
+  "Komi": {
+    "name": "Komi",
+    "latitude": 64.04893975614725,
+    "longitude": 54.47485668692135
+  },
+  "Komi Republic": {
+    "name": "Komi",
+    "latitude": 64.04893975614725,
+    "longitude": 54.47485668692135
+  },
+  "Komi, Russia": {
+    "name": "Komi",
+    "latitude": 64.04893975614725,
+    "longitude": 54.47485668692135
+  },
+  "Komi, RUS": {
+    "name": "Komi",
+    "latitude": 64.04893975614725,
+    "longitude": 54.47485668692135
+  },
+  "Kirov": {
+    "name": "Kirov",
+    "latitude": 58.667815783467624,
+    "longitude": 49.826266235886024
+  },
+  "Kirov, Russia": {
+    "name": "Kirov",
+    "latitude": 58.667815783467624,
+    "longitude": 49.826266235886024
+  },
+  "Kirov, RUS": {
+    "name": "Kirov",
+    "latitude": 58.667815783467624,
+    "longitude": 49.826266235886024
+  },
+  "Mariy-El": {
+    "name": "Mariy-El",
+    "latitude": 56.58360179029264,
+    "longitude": 47.93890512319273
+  },
+  "Mari El Republic": {
+    "name": "Mariy-El",
+    "latitude": 56.58360179029264,
+    "longitude": 47.93890512319273
+  },
+  "Mariy-El, Russia": {
+    "name": "Mariy-El",
+    "latitude": 56.58360179029264,
+    "longitude": 47.93890512319273
+  },
+  "Mariy-El, RUS": {
+    "name": "Mariy-El",
+    "latitude": 56.58360179029264,
+    "longitude": 47.93890512319273
+  },
+  "Sverdlovsk": {
+    "name": "Sverdlovsk",
+    "latitude": 58.550167766003945,
+    "longitude": 61.52896797674153
+  },
+  "Sverdlovsk, Russia": {
+    "name": "Sverdlovsk",
+    "latitude": 58.550167766003945,
+    "longitude": 61.52896797674153
+  },
+  "Sverdlovsk, RUS": {
+    "name": "Sverdlovsk",
+    "latitude": 58.550167766003945,
+    "longitude": 61.52896797674153
+  },
+  "Udmurt": {
+    "name": "Udmurt",
+    "latitude": 57.165545814047675,
+    "longitude": 52.784055152745864
+  },
+  "Udmurt Republic": {
+    "name": "Udmurt",
+    "latitude": 57.165545814047675,
+    "longitude": 52.784055152745864
+  },
+  "Udmurt, Russia": {
+    "name": "Udmurt",
+    "latitude": 57.165545814047675,
+    "longitude": 52.784055152745864
+  },
+  "Udmurt, RUS": {
+    "name": "Udmurt",
+    "latitude": 57.165545814047675,
+    "longitude": 52.784055152745864
+  },
+  "Astrakhan'": {
+    "name": "Astrakhan'",
+    "latitude": 47.153882029531694,
+    "longitude": 47.290153130617554
+  },
+  "Astrakhan": {
+    "name": "Astrakhan'",
+    "latitude": 47.153882029531694,
+    "longitude": 47.290153130617554
+  },
+  "Astrakhan', Russia": {
+    "name": "Astrakhan'",
+    "latitude": 47.153882029531694,
+    "longitude": 47.290153130617554
+  },
+  "Astrakhan', RUS": {
+    "name": "Astrakhan'",
+    "latitude": 47.153882029531694,
+    "longitude": 47.290153130617554
+  },
+  "Chuvash": {
+    "name": "Chuvash",
+    "latitude": 55.49125135321193,
+    "longitude": 47.08920691568219
+  },
+  "Chuvash Republic": {
+    "name": "Chuvash",
+    "latitude": 55.49125135321193,
+    "longitude": 47.08920691568219
+  },
+  "Chuvash, Russia": {
+    "name": "Chuvash",
+    "latitude": 55.49125135321193,
+    "longitude": 47.08920691568219
+  },
+  "Chuvash, RUS": {
+    "name": "Chuvash",
+    "latitude": 55.49125135321193,
+    "longitude": 47.08920691568219
+  },
+  "Kalmyk": {
+    "name": "Kalmyk",
+    "latitude": 46.437767732776365,
+    "longitude": 45.32385032172596
+  },
+  "Republic of Kalmykia": {
+    "name": "Kalmyk",
+    "latitude": 46.437767732776365,
+    "longitude": 45.32385032172596
+  },
+  "Kalmyk, Russia": {
+    "name": "Kalmyk",
+    "latitude": 46.437767732776365,
+    "longitude": 45.32385032172596
+  },
+  "Kalmyk, RUS": {
+    "name": "Kalmyk",
+    "latitude": 46.437767732776365,
+    "longitude": 45.32385032172596
+  },
+  "Samara": {
+    "name": "Samara",
+    "latitude": 53.275545923186975,
+    "longitude": 50.456694815887424
+  },
+  "Samara, Russia": {
+    "name": "Samara",
+    "latitude": 53.275545923186975,
+    "longitude": 50.456694815887424
+  },
+  "Samara, RUS": {
+    "name": "Samara",
+    "latitude": 53.275545923186975,
+    "longitude": 50.456694815887424
+  },
+  "Orenburg": {
+    "name": "Orenburg",
+    "latitude": 52.011342730771986,
+    "longitude": 55.671521462042904
+  },
+  "Orenburg, Russia": {
+    "name": "Orenburg",
+    "latitude": 52.011342730771986,
+    "longitude": 55.671521462042904
+  },
+  "Orenburg, RUS": {
+    "name": "Orenburg",
+    "latitude": 52.011342730771986,
+    "longitude": 55.671521462042904
+  },
+  "Saratov": {
+    "name": "Saratov",
+    "latitude": 51.59405080884889,
+    "longitude": 46.8003272486922
+  },
+  "Saratov, Russia": {
+    "name": "Saratov",
+    "latitude": 51.59405080884889,
+    "longitude": 46.8003272486922
+  },
+  "Saratov, RUS": {
+    "name": "Saratov",
+    "latitude": 51.59405080884889,
+    "longitude": 46.8003272486922
+  },
+  "Tatarstan": {
+    "name": "Tatarstan",
+    "latitude": 55.36265541515435,
+    "longitude": 50.92100415757953
+  },
+  "Republic of Tatarstan": {
+    "name": "Tatarstan",
+    "latitude": 55.36265541515435,
+    "longitude": 50.92100415757953
+  },
+  "Tatarstan, Russia": {
+    "name": "Tatarstan",
+    "latitude": 55.36265541515435,
+    "longitude": 50.92100415757953
+  },
+  "Tatarstan, RUS": {
+    "name": "Tatarstan",
+    "latitude": 55.36265541515435,
+    "longitude": 50.92100415757953
+  },
+  "Ul'yanovsk": {
+    "name": "Ul'yanovsk",
+    "latitude": 53.895930727809,
+    "longitude": 47.94110507590745
+  },
+  "Ulyanovsk": {
+    "name": "Ul'yanovsk",
+    "latitude": 53.895930727809,
+    "longitude": 47.94110507590745
+  },
+  "Ul'yanovsk, Russia": {
+    "name": "Ul'yanovsk",
+    "latitude": 53.895930727809,
+    "longitude": 47.94110507590745
+  },
+  "Ul'yanovsk, RUS": {
+    "name": "Ul'yanovsk",
+    "latitude": 53.895930727809,
+    "longitude": 47.94110507590745
+  },
+  "Khanty-Mansiy": {
+    "name": "Khanty-Mansiy",
+    "latitude": 61.95259379810554,
+    "longitude": 70.465071408029
+  },
+  "Khanty-Mansi Autonomous Okrug": {
+    "name": "Khanty-Mansiy",
+    "latitude": 61.95259379810554,
+    "longitude": 70.465071408029
+  },
+  "Khanty-Mansiy, Russia": {
+    "name": "Khanty-Mansiy",
+    "latitude": 61.95259379810554,
+    "longitude": 70.465071408029
+  },
+  "Khanty-Mansiy, RUS": {
+    "name": "Khanty-Mansiy",
+    "latitude": 61.95259379810554,
+    "longitude": 70.465071408029
+  },
+  "Omsk": {
+    "name": "Omsk",
+    "latitude": 56.0792925114818,
+    "longitude": 73.35158834435704
+  },
+  "Omsk, Russia": {
+    "name": "Omsk",
+    "latitude": 56.0792925114818,
+    "longitude": 73.35158834435704
+  },
+  "Omsk, RUS": {
+    "name": "Omsk",
+    "latitude": 56.0792925114818,
+    "longitude": 73.35158834435704
+  },
+  "Tyumen'": {
+    "name": "Tyumen'",
+    "latitude": 57.66396099650497,
+    "longitude": 69.08393654753975
+  },
+  "Tyumen": {
+    "name": "Tyumen'",
+    "latitude": 57.66396099650497,
+    "longitude": 69.08393654753975
+  },
+  "Tyumen', Russia": {
+    "name": "Tyumen'",
+    "latitude": 57.66396099650497,
+    "longitude": 69.08393654753975
+  },
+  "Tyumen', RUS": {
+    "name": "Tyumen'",
+    "latitude": 57.66396099650497,
+    "longitude": 69.08393654753975
+  },
+  "Altay": {
+    "name": "Altay",
+    "latitude": 52.612847262786886,
+    "longitude": 82.5967326009756
+  },
+  "Altai Republic": {
+    "name": "Altay",
+    "latitude": 52.612847262786886,
+    "longitude": 82.5967326009756
+  },
+  "Altay, Russia": {
+    "name": "Altay",
+    "latitude": 52.612847262786886,
+    "longitude": 82.5967326009756
+  },
+  "Altay, RUS": {
+    "name": "Altay",
+    "latitude": 52.612847262786886,
+    "longitude": 82.5967326009756
+  },
+  "Gorno-Altay": {
+    "name": "Gorno-Altay",
+    "latitude": 50.721117492603135,
+    "longitude": 87.02758763787936
+  },
+  "Gorno-Altay, Russia": {
+    "name": "Gorno-Altay",
+    "latitude": 50.721117492603135,
+    "longitude": 87.02758763787936
+  },
+  "Gorno-Altay, RUS": {
+    "name": "Gorno-Altay",
+    "latitude": 50.721117492603135,
+    "longitude": 87.02758763787936
+  },
+  "Kemerovo": {
+    "name": "Kemerovo",
+    "latitude": 54.7663764161925,
+    "longitude": 87.23648651199427
+  },
+  "Kemerovo, Russia": {
+    "name": "Kemerovo",
+    "latitude": 54.7663764161925,
+    "longitude": 87.23648651199427
+  },
+  "Kemerovo, RUS": {
+    "name": "Kemerovo",
+    "latitude": 54.7663764161925,
+    "longitude": 87.23648651199427
+  },
+  "Khakass": {
+    "name": "Khakass",
+    "latitude": 53.34124740208609,
+    "longitude": 89.84188292707078
+  },
+  "Republic of Khakassia": {
+    "name": "Khakass",
+    "latitude": 53.34124740208609,
+    "longitude": 89.84188292707078
+  },
+  "Khakass, Russia": {
+    "name": "Khakass",
+    "latitude": 53.34124740208609,
+    "longitude": 89.84188292707078
+  },
+  "Khakass, RUS": {
+    "name": "Khakass",
+    "latitude": 53.34124740208609,
+    "longitude": 89.84188292707078
+  },
+  "Novosibirsk": {
+    "name": "Novosibirsk",
+    "latitude": 55.28950045829229,
+    "longitude": 79.77459518012667
+  },
+  "Novosibirsk, Russia": {
+    "name": "Novosibirsk",
+    "latitude": 55.28950045829229,
+    "longitude": 79.77459518012667
+  },
+  "Novosibirsk, RUS": {
+    "name": "Novosibirsk",
+    "latitude": 55.28950045829229,
+    "longitude": 79.77459518012667
+  },
+  "Chechnya": {
+    "name": "Chechnya",
+    "latitude": 43.30088075115988,
+    "longitude": 45.73580112339553
+  },
+  "Chechen Republic": {
+    "name": "Chechnya",
+    "latitude": 43.30088075115988,
+    "longitude": 45.73580112339553
+  },
+  "Chechnya, Russia": {
+    "name": "Chechnya",
+    "latitude": 43.30088075115988,
+    "longitude": 45.73580112339553
+  },
+  "Chechnya, RUS": {
+    "name": "Chechnya",
+    "latitude": 43.30088075115988,
+    "longitude": 45.73580112339553
+  },
+  "Dagestan": {
+    "name": "Dagestan",
+    "latitude": 43.00024357790706,
+    "longitude": 46.88198033895365
+  },
+  "Republic of Dagestan": {
+    "name": "Dagestan",
+    "latitude": 43.00024357790706,
+    "longitude": 46.88198033895365
+  },
+  "Dagestan, Russia": {
+    "name": "Dagestan",
+    "latitude": 43.00024357790706,
+    "longitude": 46.88198033895365
+  },
+  "Dagestan, RUS": {
+    "name": "Dagestan",
+    "latitude": 43.00024357790706,
+    "longitude": 46.88198033895365
+  },
+  "Irkutsk": {
+    "name": "Irkutsk",
+    "latitude": 57.004294646420334,
+    "longitude": 106.00687929045131
+  },
+  "Irkutsk, Russia": {
+    "name": "Irkutsk",
+    "latitude": 57.004294646420334,
+    "longitude": 106.00687929045131
+  },
+  "Irkutsk, RUS": {
+    "name": "Irkutsk",
+    "latitude": 57.004294646420334,
+    "longitude": 106.00687929045131
+  },
+  "Krasnoyarsk": {
+    "name": "Krasnoyarsk",
+    "latitude": 65.92969723464047,
+    "longitude": 95.34041210064605
+  },
+  "Krasnoyarsk Krai": {
+    "name": "Krasnoyarsk",
+    "latitude": 65.92969723464047,
+    "longitude": 95.34041210064605
+  },
+  "Krasnoyarsk, Russia": {
+    "name": "Krasnoyarsk",
+    "latitude": 65.92969723464047,
+    "longitude": 95.34041210064605
+  },
+  "Krasnoyarsk, RUS": {
+    "name": "Krasnoyarsk",
+    "latitude": 65.92969723464047,
+    "longitude": 95.34041210064605
+  },
+  "Tuva": {
+    "name": "Tuva",
+    "latitude": 51.591235509379246,
+    "longitude": 94.75953007504559
+  },
+  "Tuva Republic": {
+    "name": "Tuva",
+    "latitude": 51.591235509379246,
+    "longitude": 94.75953007504559
+  },
+  "Tuva, Russia": {
+    "name": "Tuva",
+    "latitude": 51.591235509379246,
+    "longitude": 94.75953007504559
+  },
+  "Tuva, RUS": {
+    "name": "Tuva",
+    "latitude": 51.591235509379246,
+    "longitude": 94.75953007504559
+  },
+  "Buryat": {
+    "name": "Buryat",
+    "latitude": 53.538610966962544,
+    "longitude": 109.23518170581227
+  },
+  "Republic of Buryatia": {
+    "name": "Buryat",
+    "latitude": 53.538610966962544,
+    "longitude": 109.23518170581227
+  },
+  "Buryat, Russia": {
+    "name": "Buryat",
+    "latitude": 53.538610966962544,
+    "longitude": 109.23518170581227
+  },
+  "Buryat, RUS": {
+    "name": "Buryat",
+    "latitude": 53.538610966962544,
+    "longitude": 109.23518170581227
+  },
+  "Amur": {
+    "name": "Amur",
+    "latitude": 53.36108530161111,
+    "longitude": 127.87915790261306
+  },
+  "Amur, Russia": {
+    "name": "Amur",
+    "latitude": 53.36108530161111,
+    "longitude": 127.87915790261306
+  },
+  "Amur, RUS": {
+    "name": "Amur",
+    "latitude": 53.36108530161111,
+    "longitude": 127.87915790261306
+  },
+  "Chita": {
+    "name": "Chita",
+    "latitude": 52.77130072022951,
+    "longitude": 115.98841485942607
+  },
+  "Zabaykalsky Krai": {
+    "name": "Chita",
+    "latitude": 52.77130072022951,
+    "longitude": 115.98841485942607
+  },
+  "Chita, Russia": {
+    "name": "Chita",
+    "latitude": 52.77130072022951,
+    "longitude": 115.98841485942607
+  },
+  "Chita, RUS": {
+    "name": "Chita",
+    "latitude": 52.77130072022951,
+    "longitude": 115.98841485942607
+  },
+  "Primor'ye": {
+    "name": "Primor'ye",
+    "latitude": 45.15173327698692,
+    "longitude": 134.63068851914127
+  },
+  "Primorsky Krai": {
+    "name": "Primor'ye",
+    "latitude": 45.15173327698692,
+    "longitude": 134.63068851914127
+  },
+  "Primor'ye, Russia": {
+    "name": "Primor'ye",
+    "latitude": 45.15173327698692,
+    "longitude": 134.63068851914127
+  },
+  "Primor'ye, RUS": {
+    "name": "Primor'ye",
+    "latitude": 45.15173327698692,
+    "longitude": 134.63068851914127
+  },
+  "Sakha (Yakutia)": {
+    "name": "Sakha (Yakutia)",
+    "latitude": 65.97373106176879,
+    "longitude": 129.17272276843335
+  },
+  "Sakha Republic": {
+    "name": "Sakha (Yakutia)",
+    "latitude": 65.97373106176879,
+    "longitude": 129.17272276843335
+  },
+  "Sakha (Yakutia), Russia": {
+    "name": "Sakha (Yakutia)",
+    "latitude": 65.97373106176879,
+    "longitude": 129.17272276843335
+  },
+  "Sakha (Yakutia), RUS": {
+    "name": "Sakha (Yakutia)",
+    "latitude": 65.97373106176879,
+    "longitude": 129.17272276843335
+  },
+  "Yevrey": {
+    "name": "Yevrey",
+    "latitude": 48.523106770674204,
+    "longitude": 132.26157660150068
+  },
+  "Jewish": {
+    "name": "Yevrey",
+    "latitude": 48.523106770674204,
+    "longitude": 132.26157660150068
+  },
+  "Yevrey, Russia": {
+    "name": "Yevrey",
+    "latitude": 48.523106770674204,
+    "longitude": 132.26157660150068
+  },
+  "Yevrey, RUS": {
+    "name": "Yevrey",
+    "latitude": 48.523106770674204,
+    "longitude": 132.26157660150068
+  },
+  "Khabarovsk": {
+    "name": "Khabarovsk",
+    "latitude": 54.41909147630578,
+    "longitude": 136.99142657577977
+  },
+  "Khabarovsk Krai": {
+    "name": "Khabarovsk",
+    "latitude": 54.41909147630578,
+    "longitude": 136.99142657577977
+  },
+  "Khabarovsk, Russia": {
+    "name": "Khabarovsk",
+    "latitude": 54.41909147630578,
+    "longitude": 136.99142657577977
+  },
+  "Khabarovsk, RUS": {
+    "name": "Khabarovsk",
+    "latitude": 54.41909147630578,
+    "longitude": 136.99142657577977
+  },
+  "Maga Buryatdan": {
+    "name": "Maga Buryatdan",
+    "latitude": 62.69200458960304,
+    "longitude": 153.78791635156972
+  },
+  "Magadan": {
+    "name": "Maga Buryatdan",
+    "latitude": 62.69200458960304,
+    "longitude": 153.78791635156972
+  },
+  "Maga Buryatdan, Russia": {
+    "name": "Maga Buryatdan",
+    "latitude": 62.69200458960304,
+    "longitude": 153.78791635156972
+  },
+  "Maga Buryatdan, RUS": {
+    "name": "Maga Buryatdan",
+    "latitude": 62.69200458960304,
+    "longitude": 153.78791635156972
+  },
+  "Sakhalin": {
+    "name": "Sakhalin",
+    "latitude": 49.88957567727257,
+    "longitude": 143.59691822996655
+  },
+  "Sakhalin, Russia": {
+    "name": "Sakhalin",
+    "latitude": 49.88957567727257,
+    "longitude": 143.59691822996655
+  },
+  "Sakhalin, RUS": {
+    "name": "Sakhalin",
+    "latitude": 49.88957567727257,
+    "longitude": 143.59691822996655
+  },
+  "Crimea": {
+    "name": "Crimea",
+    "latitude": 45.32953206844178,
+    "longitude": 34.36747393511499
+  },
+  "Autonomous Republic of Crimea": {
+    "name": "Crimea",
+    "latitude": 45.32953206844178,
+    "longitude": 34.36747393511499
+  },
+  "Crimea, Russia": {
+    "name": "Crimea",
+    "latitude": 45.32953206844178,
+    "longitude": 34.36747393511499
+  },
+  "Crimea, RUS": {
+    "name": "Crimea",
+    "latitude": 45.32953206844178,
+    "longitude": 34.36747393511499
+  },
+  "Perm'": {
+    "name": "Perm'",
+    "latitude": 59.06914891305858,
+    "longitude": 56.21934393964266
+  },
+  "Perm Krai": {
+    "name": "Perm'",
+    "latitude": 59.06914891305858,
+    "longitude": 56.21934393964266
+  },
+  "Perm', Russia": {
+    "name": "Perm'",
+    "latitude": 59.06914891305858,
+    "longitude": 56.21934393964266
+  },
+  "Perm', RUS": {
+    "name": "Perm'",
+    "latitude": 59.06914891305858,
+    "longitude": 56.21934393964266
+  },
+  "Kamchatka": {
+    "name": "Kamchatka",
+    "latitude": 58.6459451080957,
+    "longitude": 162.23773839542218
+  },
+  "Kamchatka Krai": {
+    "name": "Kamchatka",
+    "latitude": 58.6459451080957,
+    "longitude": 162.23773839542218
+  },
+  "Kamchatka, Russia": {
+    "name": "Kamchatka",
+    "latitude": 58.6459451080957,
+    "longitude": 162.23773839542218
+  },
+  "Kamchatka, RUS": {
+    "name": "Kamchatka",
+    "latitude": 58.6459451080957,
+    "longitude": 162.23773839542218
+  },
+  "Sevastopol": {
+    "name": "Sevastopol",
+    "latitude": 44.580008479715424,
+    "longitude": 33.639675393932
+  },
+  "Sevastopol, Russia": {
+    "name": "Sevastopol",
+    "latitude": 44.580008479715424,
+    "longitude": 33.639675393932
+  },
+  "Sevastopol, RUS": {
+    "name": "Sevastopol",
+    "latitude": 44.580008479715424,
+    "longitude": 33.639675393932
+  },
+  "Northern Cape": {
+    "name": "Northern Cape",
+    "latitude": -29.43750532618902,
+    "longitude": 21.405125748759723
+  },
+  "Northern Cape, South Africa": {
+    "name": "Northern Cape",
+    "latitude": -29.43750532618902,
+    "longitude": 21.405125748759723
+  },
+  "Northern Cape, ZAF": {
+    "name": "Northern Cape",
+    "latitude": -29.43750532618902,
+    "longitude": 21.405125748759723
+  },
+  "Western Cape": {
+    "name": "Western Cape",
+    "latitude": -33.0380255740371,
+    "longitude": 20.623906670324157
+  },
+  "Western Cape, South Africa": {
+    "name": "Western Cape",
+    "latitude": -33.0380255740371,
+    "longitude": 20.623906670324157
+  },
+  "Western Cape, ZAF": {
+    "name": "Western Cape",
+    "latitude": -33.0380255740371,
+    "longitude": 20.623906670324157
+  },
+  "North West": {
+    "name": "North West",
+    "latitude": -26.26457700737547,
+    "longitude": 25.51176171612852
+  },
+  "North West, South Africa": {
+    "name": "North West",
+    "latitude": -26.26457700737547,
+    "longitude": 25.51176171612852
+  },
+  "North West, ZAF": {
+    "name": "North West",
+    "latitude": -26.26457700737547,
+    "longitude": 25.51176171612852
+  },
+  "Free State": {
+    "name": "Free State",
+    "latitude": -28.59982024941153,
+    "longitude": 26.88025345317137
+  },
+  "Free State, South Africa": {
+    "name": "Free State",
+    "latitude": -28.59982024941153,
+    "longitude": 26.88025345317137
+  },
+  "Free State, ZAF": {
+    "name": "Free State",
+    "latitude": -28.59982024941153,
+    "longitude": 26.88025345317137
+  },
+  "Gauteng": {
+    "name": "Gauteng",
+    "latitude": -26.10682507759663,
+    "longitude": 28.121915733508782
+  },
+  "Gauteng, South Africa": {
+    "name": "Gauteng",
+    "latitude": -26.10682507759663,
+    "longitude": 28.121915733508782
+  },
+  "Gauteng, ZAF": {
+    "name": "Gauteng",
+    "latitude": -26.10682507759663,
+    "longitude": 28.121915733508782
+  },
+  "Mpumalanga": {
+    "name": "Mpumalanga",
+    "latitude": -25.87440368373662,
+    "longitude": 30.293375918409193
+  },
+  "Mpumalanga, South Africa": {
+    "name": "Mpumalanga",
+    "latitude": -25.87440368373662,
+    "longitude": 30.293375918409193
+  },
+  "Mpumalanga, ZAF": {
+    "name": "Mpumalanga",
+    "latitude": -25.87440368373662,
+    "longitude": 30.293375918409193
+  },
+  "Limpopo": {
+    "name": "Limpopo",
+    "latitude": -23.789529308287733,
+    "longitude": 29.28484122571621
+  },
+  "Limpopo, South Africa": {
+    "name": "Limpopo",
+    "latitude": -23.789529308287733,
+    "longitude": 29.28484122571621
+  },
+  "Limpopo, ZAF": {
+    "name": "Limpopo",
+    "latitude": -23.789529308287733,
+    "longitude": 29.28484122571621
+  },
+  "KwaZulu-Natal": {
+    "name": "KwaZulu-Natal",
+    "latitude": -28.715446705536202,
+    "longitude": 30.73156538416396
+  },
+  "KwaZulu-Natal, South Africa": {
+    "name": "KwaZulu-Natal",
+    "latitude": -28.715446705536202,
+    "longitude": 30.73156538416396
+  },
+  "KwaZulu-Natal, ZAF": {
+    "name": "KwaZulu-Natal",
+    "latitude": -28.715446705536202,
+    "longitude": 30.73156538416396
+  },
+  "Eastern Cape": {
+    "name": "Eastern Cape",
+    "latitude": -32.148877405904344,
+    "longitude": 26.46357509081409
+  },
+  "Eastern Cape, South Africa": {
+    "name": "Eastern Cape",
+    "latitude": -32.148877405904344,
+    "longitude": 26.46357509081409
+  },
+  "Eastern Cape, ZAF": {
+    "name": "Eastern Cape",
+    "latitude": -32.148877405904344,
+    "longitude": 26.46357509081409
+  },
+  "Maharashtra": {
+    "name": "Maharashtra",
+    "latitude": 19.461713453286254,
+    "longitude": 76.09939646443979
+  },
+  "Maharashtra, India": {
+    "name": "Maharashtra",
+    "latitude": 19.461713453286254,
+    "longitude": 76.09939646443979
+  },
+  "Maharashtra, IND": {
+    "name": "Maharashtra",
+    "latitude": 19.461713453286254,
+    "longitude": 76.09939646443979
+  }
+}
